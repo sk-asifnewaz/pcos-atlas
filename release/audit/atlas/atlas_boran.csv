@@ -1,0 +1,2 @@
+dataset,n_images,n_corrupt,n_unique_after_dedup,n_within_dup_excess,pct_within_dup,n_cross_split_pairs,metadata_only_auroc,metadata_only_auroc_sd,top_single_feature,top_single_auroc,max_pct_cross_dataset_overlap,verdict,label_note
+BORAN_TOKTAY,1924,0,1775,149,7.74,74,1.0,0.0,width,1.0,100.0,shortcut_flagged,"label semantics inverted vs rest of atlas: 0=infected, 1=notinfected"

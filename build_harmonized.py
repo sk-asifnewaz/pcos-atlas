@@ -580,7 +580,7 @@ cat = atlas[["modality", "dataset", "n_rows", "target", "fine_verdict",
              "paper_group", "verdict_reason"]].copy()
 cat["decision"] = cat["dataset"].map(lambda d: DECISION.get(d, ("unclassified", ""))[0])
 cat["decision_reason"] = cat["dataset"].map(lambda d: DECISION.get(d, ("unclassified", ""))[1])
-cat["licence"] = cat["dataset"].map(lambda d: COLLECTIONS[d]["licence"] if d in COLLECTIONS else "")
+cat["licence"] = cat["dataset"].map(lambda d: COLLECTIONS[d]["licence"] if d in COLLECTIONS else {"Kurdistan": "CC BY 4.0"}.get(d, ""))
 cat["licence_tier"] = cat["licence"].map(licence_tier)
 cat["release_channel"] = cat["licence_tier"].map(RELEASE_CHANNEL)
 cat["redistributable"] = cat["licence_tier"].isin(
@@ -593,30 +593,51 @@ cat.to_csv(HERE / "catalogue.csv", index=False)
 lic_rows = []
 for name, cfg in COLLECTIONS.items():
     tier = licence_tier(cfg["licence"])
+    may_rows = int(tier != "unknown_do_not_redistribute")
     lic_rows.append(dict(
         collection=name, licence=cfg["licence"], tier=tier,
         release_channel=RELEASE_CHANNEL[tier],
-        may_ship_rows=int(tier != "unknown_do_not_redistribute"),
+        may_ship_rows=may_rows,
         may_ship_images=0,
-        action=RELEASE_ACTION[tier],
+        action=(f"release rows under {cfg['licence']} with attribution"
+                if may_rows else "loader + row hashes only; no licence to redistribute"),
         attribution_required=1,
         commercial_use_allowed=int(tier == "permissive"),
+        release_decision_rows=may_rows,
+        release_decision_images=0,
+        release_note=(f"Rows released under {cfg['licence']}." if may_rows
+                      else "Licence unspecified; rows are not released. Loader and row hashes only."),
     ))
 for name in ["Borna", "researchworks", "Busakorn", "VanessaS", "impro_yvqsf"]:
     lic = {"Borna": "CC BY 4.0 License.", "researchworks": "CC BY 4.0",
            "Busakorn": "CC BY 4.0", "VanessaS": "Public Domain",
            "impro_yvqsf": "CC BY 4.0"}[name]
     tier = licence_tier(lic)
+    may_img = int(tier != "unknown_do_not_redistribute")
     lic_rows.append(dict(
         collection=name, licence=lic, tier=tier,
         release_channel=RELEASE_CHANNEL[tier],
         may_ship_rows=0,
-        may_ship_images=int(tier != "unknown_do_not_redistribute"),
-        action=("ship deduplicated image manifest with attribution"
-                if tier != "unknown_do_not_redistribute" else "manifest + hashes only"),
+        may_ship_images=may_img,
+        action=("release deduplicated image manifest with attribution"
+                if may_img else "manifest + hashes only"),
         attribution_required=1,
         commercial_use_allowed=int(tier == "permissive"),
+        release_decision_rows=0,
+        release_decision_images=may_img,
+        release_note=(f"Deduplicated image manifest released under {lic}."
+                      if may_img else "Image bytes are not released."),
     ))
+# Kurdistan is a secondary etiology track (CC BY 4.0), not part of COLLECTIONS/binary core.
+lic_rows.append(dict(
+    collection="Kurdistan", licence="CC BY 4.0", tier="permissive",
+    release_channel=RELEASE_CHANNEL["permissive"],
+    may_ship_rows=1, may_ship_images=0,
+    action="release rows under CC BY 4.0 with attribution",
+    attribution_required=1, commercial_use_allowed=1,
+    release_decision_rows=1, release_decision_images=0,
+    release_note="Rows released under CC BY 4.0; attribution required.",
+))
 pd.DataFrame(lic_rows).to_csv(HERE / "licence_manifest.csv", index=False)
 
 # --------------------------------------------------------------------------

@@ -1,7 +1,10 @@
 # PCOS-ATLAS — a provenance-verified, de-duplicated harmonised PCOS corpus
 
 Built from the 33 catalogue entries audited in this project. **33 entries → 27 distinct
-collections → 7 that survive verification → 4 that form a 1,267-record binary core.**
+collections → 23 PCOS-labelled → 21 content-clean → 17 surviving content audit → 4 that
+form the 1,267-record binary core.** Two further tabular collections are retained as
+criterion-level and etiology tracks, and one image collection (Borna) is retained as a
+validation set.
 
 This is not a "mega-dataset" assembled to raise an accuracy number. It is the subset of
 public PCOS data that survives a provenance audit, expressed in one schema, with every
@@ -116,9 +119,12 @@ uv run --with pandas --with numpy --with scikit-learn python baseline_loco.py
 `fetch.py --from-dir PATH` accepts files downloaded manually (needed for the two
 Mendeley sources). Kaggle sources need the Kaggle CLI and credentials.
 
-The repository does **not** contain the data. `core/`, `sources/` and
-`_downloads/` are gitignored; committing them would publish the corpus, which
-two source licences prohibit.
+The repository does **not** contain the full corpus. `core/`, `sources/` and
+`_downloads/` are gitignored because they include collections whose licences prohibit
+redistribution (hasaanrana) or because they are intermediate artifacts. The permitted
+source data are in the top-level `release/` folder: row-level tables for Kottarathil,
+Chaabouni, Gawron, Sahil Koli, and Kurdistan, plus deduplicated image manifests for
+Borna, researchworks, Busakorn, VanessaS, and impro_yvqsf. See `release/README.md`.
 
 ### Why long format is the primary table
 

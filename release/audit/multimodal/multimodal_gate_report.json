@@ -1,0 +1,212 @@
+{
+  "check1_join_integrity": {
+    "status": "FAIL",
+    "notes": [
+      "Claimed patient-level association does not hold between filenames and table keys."
+    ],
+    "n_images": 9996,
+    "n_images_with_patient_key": 9996,
+    "pct_images_with_patient_key": 100.0,
+    "n_distinct_image_patients": 3110,
+    "images_per_patient": {
+      "min": 1,
+      "max": 4,
+      "mean": 3.21
+    },
+    "n_patients_with_multiple_images": 2620,
+    "clinical_table": "clinical_data_a (1).csv",
+    "clinical_id_column": "Patient File No.",
+    "n_clinical_rows": 4333,
+    "n_clinical_ids": 4333,
+    "n_image_patients_matched": 2111,
+    "n_image_patients_unmatched": 999,
+    "n_clinical_ids_without_images": 2222,
+    "join_match_rate_pct": 67.88,
+    "clinical_label_column": "PCOS (Y/N)"
+  },
+  "check2_tautology": {
+    "status": "FAIL_PREPROCESSING_SUSPECT",
+    "notes": [
+      "Near-perfect recovery without a Rotterdam-named top feature."
+    ],
+    "top_feature": "Avg. F size (L) (mm)",
+    "max_purity": 0.9667,
+    "base_rate": 0.6047,
+    "top_lift": 0.362,
+    "auroc_shallow_tree": 0.9947,
+    "n_features_lift_gt_02": 19
+  },
+  "check3_duplicates": {
+    "status": "FAIL_DUPLICATES",
+    "notes": [
+      "94.74% of images are near-duplicates of another image."
+    ],
+    "n_images_hashed": 9996,
+    "n_corrupt": 0,
+    "n_near_dup_groups": 435,
+    "n_within_dup_excess": 9470,
+    "pct_within_dup": 94.74,
+    "n_unique_after_dedup": 526,
+    "sample_groups": [
+      [
+        "healthy_0001.jpg",
+        "healthy_0246.jpg",
+        "healthy_0489.jpg",
+        "healthy_0733.jpg",
+        "healthy_0977.jpg"
+      ],
+      [
+        "healthy_0002.jpg",
+        "healthy_0247.jpg",
+        "healthy_0490.jpg",
+        "healthy_0734.jpg",
+        "healthy_0978.jpg"
+      ],
+      [
+        "healthy_0003.jpg",
+        "healthy_0248.jpg",
+        "healthy_0491.jpg",
+        "healthy_0735.jpg",
+        "healthy_0979.jpg"
+      ],
+      [
+        "healthy_0004.jpg",
+        "healthy_0249.jpg",
+        "healthy_0492.jpg",
+        "healthy_0736.jpg",
+        "healthy_0980.jpg"
+      ],
+      [
+        "healthy_0005.jpg",
+        "healthy_0188.jpg",
+        "healthy_0250.jpg",
+        "healthy_0433.jpg",
+        "healthy_0493.jpg"
+      ],
+      [
+        "healthy_0006.jpg",
+        "healthy_0251.jpg",
+        "healthy_0494.jpg",
+        "healthy_0738.jpg",
+        "healthy_0982.jpg"
+      ],
+      [
+        "healthy_0007.jpg",
+        "healthy_0252.jpg",
+        "healthy_0495.jpg",
+        "healthy_0739.jpg",
+        "healthy_0983.jpg"
+      ],
+      [
+        "healthy_0008.jpg",
+        "healthy_0253.jpg",
+        "healthy_0496.jpg",
+        "healthy_0740.jpg",
+        "healthy_0984.jpg"
+      ],
+      [
+        "healthy_0009.jpg",
+        "healthy_0254.jpg",
+        "healthy_0497.jpg",
+        "healthy_0741.jpg",
+        "healthy_0985.jpg"
+      ],
+      [
+        "healthy_0010.jpg",
+        "healthy_0145.jpg",
+        "healthy_0255.jpg",
+        "healthy_0390.jpg",
+        "healthy_0498.jpg"
+      ]
+    ]
+  },
+  "check3_split_leakage": {
+    "status": "NOT_APPLICABLE",
+    "notes": [
+      "No multi-split layout; nothing to leak across."
+    ],
+    "splits_detected": [
+      "default"
+    ]
+  },
+  "check4_image_provenance": {
+    "status": "NOTE",
+    "notes": [
+      "Some export signatures present: sequential bulk-export filename numbering"
+    ],
+    "n_distinct_resolutions": 7,
+    "top_resolutions": [
+      {
+        "size": [
+          256,
+          256
+        ],
+        "n": 5534
+      },
+      {
+        "size": [
+          233,
+          216
+        ],
+        "n": 1598
+      },
+      {
+        "size": [
+          280,
+          259
+        ],
+        "n": 1401
+      },
+      {
+        "size": [
+          300,
+          300
+        ],
+        "n": 671
+      },
+      {
+        "size": [
+          320,
+          320
+        ],
+        "n": 343
+      }
+    ],
+    "dominant_resolution_pct": 55.36,
+    "n_distinct_jpeg_quant_tables": 3,
+    "dominant_quant_table_pct": 184466.67,
+    "sequential_filename_fraction": 100.0,
+    "filename_numbering": {
+      "min": 1,
+      "max": 3110,
+      "n_distinct": 3110
+    },
+    "flags": [
+      "sequential bulk-export filename numbering"
+    ]
+  },
+  "check5_license": {
+    "status": "FAIL_LICENSE_UNKNOWN",
+    "notes": [
+      "License is Unknown. The dataset cannot be redistributed in a data descriptor regardless of technical quality.",
+      "No publication or DOI; provenance is unverifiable."
+    ],
+    "provenance": {
+      "kaggle_ref": "dataset12345678910/pcos-ultrasoung-image-and-clinical-feature-dataset",
+      "owner": "DATA_SET12345_678910",
+      "license": "Unknown",
+      "publication": null,
+      "doi": null,
+      "downloads": 18,
+      "kernels": 0,
+      "votes": 0,
+      "versions": 3,
+      "last_updated": "2026-08-09",
+      "usability_rating": 0.294,
+      "total_bytes": 286491506
+    }
+  },
+  "overall_gate": "REJECTED",
+  "n_fail": 4,
+  "n_suspect": 0
+}

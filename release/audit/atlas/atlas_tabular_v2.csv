@@ -1,0 +1,17 @@
+dataset,n_rows,n_cols,target,target_present,target_nunique,base_rate,n_duplicate_rows,pct_duplicate_rows,top_purity_feature,top_purity_value,top_lift_feature,top_lift_value,n_features_lift_gt_02,n_plausibility_flags,synthetic_auroc,max_purity_observed,synthetic_verdict
+Samiksha_Dalvi,1000,6,PCOS_Diagnosis,True,2,0.801,0,0.0,Age,0.801,Age,0.0,0,0,0.996,0.801,high AUROC via real signal (not synthetic)
+Ankush_Panday,120000,17,Diagnosis,True,2,0.8950416666666666,0,0.0,Acne Severity,0.8951,Country,0.0,0,0,0.4993,0.8951,not obviously synthetic
+Michael_Mendiola_Sy,468,52,PCOS_Diagnosis,True,2,0.5555555555555556,0,0.0,Fasting_Glucose_mg_dL,0.609,Fasting_Glucose_mg_dL,0.0534,10,17,0.4984,0.609,not obviously synthetic
+Kottarathil_full,541,45,PCOS (Y/N),True,2,0.6728280961182994,0,0.0,Follicle No. (R),0.8392,Follicle No. (R),0.1664,8,8,0.9391,0.8392,elevated signal
+Kottarathil_infertil,541,6,PCOS (Y/N),True,2,0.6728280961182994,0,0.0,  I   beta-HCG(mIU/mL),0.6728,  I   beta-HCG(mIU/mL),0.0,0,0,0.5771,0.6728,not obviously synthetic
+hasaanrana,173,36,PCOS,True,3,0.7745664739884393,0,0.0,Hyperandrogenism,0.8671,Hyperandrogenism,0.0925,5,0,,0.8671,
+Sahil_Koli,465,16,Have you been diagnosed with PCOS/PCOD?,True,2,0.7806451612903226,1,0.215,Are your periods regular ?,0.8452,Are your periods regular ?,0.0645,2,2,0.8402,0.8452,not obviously synthetic
+Saba_Zafar_Sheet2,320,24,Phenotype,True,2,0.5,0,0.0,No. Ovarian Cysts,1.0,No. Ovarian Cysts,0.5,20,3,1.0,1.0,likely synthetic
+Chaabouni,88,21,SOPK,True,2,0.5113636363636364,0,0.0,E2,0.8605,E2,0.3605,20,5,0.9373,0.8605,elevated signal
+MD_Abdul_Kaium,684,33,PCOS,True,2,0.7616959064327485,8,1.17,Period_type,0.8465,Period_type,0.0848,11,2,0.9727,0.8465,high AUROC via real signal (not synthetic)
+Kurdistan,242,9,Etiology (Primary Diagnosis),True,9,0.19008264462809918,0,0.0,Duration (Months),0.4463,Duration (Months),0.2562,4,0,,0.4463,
+Shaurya_Srivastava,2000,19,PCOS,True,2,0.817,0,0.0,Period_Regularity,0.8235,Period_Regularity,0.0065,0,0,0.7899,0.8235,not obviously synthetic
+Puspita_UserProfile,2000,14,pcos_diagnosed,True,2,0.918,0,0.0,exercise_frequency,0.9245,state,0.0,0,0,0.5991,0.9245,not obviously synthetic
+Lucas_Souza_Soares,3000,6,PCOS_Diagnosis,True,2,0.8,0,0.0,Antral_Follicle_Count,1.0,Antral_Follicle_Count,0.2,3,1,1.0,1.0,likely synthetic
+Gawron,160,62,_pcos_multi,True,4,0.5125,0,0.0,TPOAb [IU/ml],0.7658,TPOAb [IU/ml],0.2468,20,12,,0.7658,
+Talukder,212,50,pcos_diagnosis_cat,True,2,0.5047169811320755,0,0.0,polycystic_ovaries,0.9057,polycystic_ovaries,0.4009,20,1,1.0,0.9057,high AUROC via real signal (not synthetic)

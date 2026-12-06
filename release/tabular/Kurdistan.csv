@@ -1,0 +1,243 @@
+Patient_ID,Age,Status (M/S),Weight (kg),Etiology (Primary Diagnosis),Clinical Symptoms,Duration (Months),Lab Results (with Normal Ranges),Associated Conditions
+P1,29,Married,67,Hyperprolactinemia,Abdominal pain,2,Prolactin: 34.27 ng/mL,PCO on U/S
+P2,31,Married,70,Hyperprolactinemia,"Back pain, severe bleeding",3,Prolactin: 642.6 ng/mL,PCO
+P3,44,Married,75,Hyperprolactinemia,"Night sweats, galactorrhea",4,Prolactin: 35.17 ng/mL,Fibroids
+P4,22,Single,60,Hyperprolactinemia,"Headaches, amenorrhea",3,Prolactin: 35.0 ng/mL,Not avialble 
+P5,40,Married,70,Hyperprolactinemia,"Fatigue, Vit D deficiency",2,Prolactin: 23.72 ng/mL,Not avialble 
+P6,27,Married,61,Hyperprolactinemia,"Back pain, fatigue",1.5,Prolactin: 23.7 ng/mL,Not avialble 
+P7,27,Married,62,Thyroid Dysfunction,Pelvic pain,3.5,TSH: 11.1 μIU/mL; Anti-TPO: 186 IU/ml,Hypothyroidism
+P8,38,Married,72,Thyroid Dysfunction,"Hair thinning, fatigue",2,TSH: 6.8 μIU/mL,Hypothyroidism
+P9,34,Married,68,Thyroid Dysfunction,Not avialble ,2,TSH: 1.37 μIU/mL; Estradiol: 25 pg/mL; T4: 78.5,Possible thyroiditis
+P10,45,Married,76,Ovarian Insufficiency,Hot flushes,4,FSH: 52.04 mIU/mL; LH: 49.39 mIU/mL,Menopause/OI
+P11,23,Single,59,Ovarian Insufficiency,"Headaches, migraines",3,FSH: 54.40 mIU/mL; LH: 42.98 mIU/mL,Resistant Ovary
+P12,48,Married,77,Ovarian Insufficiency,Mood swings,12,FSH: 45.3 mIU/mL; LH: 32.1 mIU/mL,Established Menopause
+P13,15,Single,56,Ovarian Insufficiency,Primary amenorrhea,Since menarche,FSH: 90 mIU/mL; LH: 40 mIU/mL,Hypoplastic uterus
+P14,17,Single,58,Ovarian Insufficiency,Primary amenorrhea,Since menarche,FSH: 70 mIU/mL; LH: 30 mIU/mL,Small ovaries
+P15,25,Single,60,PCOS,Irregular cycles,2,LH: 10.59 mIU/mL,PCO (on Metformin)
+P16,29,Married,64,PCOS,Irregular cycles,3,Prolactin: 34.27 ng/ml,PCO confirmed
+P17,19,Single,58,PCOS,Abdominal pain,2,Testosterone: 0.414 ng/ml,PCO on U/S
+P18,25,Single,64,PCOS,"Weight gain, acne",3,Testosterone: 1.35 ng/ml; AMH: 6.2 ng/ml,PCO morphology
+P19,26,Married,59,Low AMH (DOR),Delayed cycles,2.5,AMH: 0.07 ng/mL,Diminished Ovarian Reserve
+P20,21,Single,56,Low AMH (DOR),Night sweats,3,AMH: 0.007 ng/mL,Severe DOR
+P21,21,Single,57,Low AMH (DOR),Fatigue,2,AMH: 1.58 ng/mL,DOR
+P22,30,Married,67,Hypoestrogenism,Bone pain,3,Estradiol: 8 pg/mL; FSH: 2.1; LH: 0.9,Hypoestrogenism
+P23,40,Married,73,Low Testosterone,Fatigue,2,Testosterone: 0.16 ng/ml,Isolated low T
+P24,26,Married,63,Low Testosterone,Back pain,2,Testosterone: 0.85 nmol/L,Borderline T
+P25,28,Married,65,Hypoestrogenism ,"Bone pain, Low libido ",6,Estradiol (E2): 16 (30-400 pg/mL),Osteopenia risk
+P27,32,Married,68,Hyperprolactinemia,"Galactorrhea, Vision blur",4,,Pituitary Microadenoma
+P28,19,Single,54,Thyroid Dysfunction,"Fatigue, Cold intolerance",6,"TSH: 12.5 μIU/mL (N: 0.4-4.0), T4: 0.6 ng/dL (N: 0.8-1.8)",Hashimoto's Disease
+P29,39,Married,82,Ovarian Insufficiency,"Hot flushes, Dryness",9,"FSH: 65.2 mIU/mL (N: <10), LH: 42.1 mIU/mL (N: <10)",Early Menopause
+P30,21,Single,65,PCOS,"Weight gain, Hair loss",3,Testosterone: 0.95 ng/mL (N: 0.1-0.75),Metabolic Syndrome
+P31,28,Married,60,Hyperprolactinemia,Breast tenderness,2.5,Prolactin: 48.2 ng/mL (N: 4-23),Stress-induced Elevation
+P32,26,Single,78,Thyroid Dysfunction,Sudden weight gain,4,"TSH: 0.1 μIU/mL (N: 0.4-4.0), T3: 4.5 pg/mL (N: 2.0-4.4)",Graves' Disease
+P33,35,Married,71,Ovarian Insufficiency,"Night sweats, Mood swings",12,"FSH: 78.4 mIU/mL (N: <10), LH: 35.8 mIU/mL (N: <10)",Premature Ovarian Failure
+P34,23,Single,59,Hypothalamic Amenorrhea,"Low energy, Hair thinning",8,"GnRH: Low, Estrogen: 15 pg/mL (N: 30-400)",Low BMI / Excessive Exercise
+P35,30,Married,66,PCOS,Irregular spotting,5,"AMH: 8.4 ng/mL (N: 1.5-4.0), LH: 11.2 mIU/mL",Polycystic Ovaries on U/S
+P36,24,Single,72,PCOS,"Acne, Hirsutism, Irregular cycles",5,LH: 14.2 (2-10 mIU/mL); FSH: 5.1 (3-10 mIU/mL),Insulin Resistance
+P37,32,Married,68,Hyperprolactinemia,"Galactorrhea, Vision blur",4,Prolactin: 85.4 (4-23 ng/mL),Pituitary Microadenoma
+P38,19,Single,54,Thyroid Dysfunction,"Fatigue, Cold intolerance",6,TSH: 12.5 (0.4-4.0 μIU/mL); T4: 0.6 (0.8-1.8 ng/dL),Hashimoto's Disease
+P39,39,Married,82,Ovarian Insufficiency,"Hot flushes, Vaginal Dryness",9,FSH: 65.2 (<10 mIU/mL); LH: 42.1 (<10 mIU/mL),Early Menopause
+P40,21,Single,65,Low AMH (DOR),"Scanty periods, Anxiety",3,AMH: 0.45 (1.5-4.0 ng/mL),Diminished Ovarian Reserve
+P41,28,Married,60,Hypoestrogenism,"Bone pain, Low libido",7,Estradiol (E2): 15 (30-400 pg/mL),Osteopenia risk
+P42,26,Single,78,PCOS,"Weight gain, Hair loss",4,Testosterone: 0.95 (0.1-0.75 ng/mL),Metabolic Syndrome
+P43,35,Married,71,Hyperprolactinemia,"Headache, Breast tenderness",2,Prolactin: 48.2 (4-23 ng/mL),Stress-induced elevation
+P44,42,Married,74,Ovarian Insufficiency,"Night sweats, Mood swings",12,FSH: 54.0 (<10 mIU/mL); LH: 38.5 (<10 mIU/mL),Premature Ovarian Failure
+P45,23,Single,52,Low Testosterone,"Extreme fatigue, Muscle weakness",5,Testosterone: 0.05 (0.1-0.75 ng/mL),Adrenal insufficiency
+P46,30,Married,66,Thyroid Dysfunction,"Heart palpitations, Weight loss",3,TSH: 0.1 (0.4-4.0 μIU/mL); T3: 2.8 (0.8-2.0 ng/mL),Hyperthyroidism
+P47,25,Single,85,PCOS,"Acanthosis nigricans, Hirsutism",6,LH/FSH Ratio: 3.1 (Normal <2),Obesity (Class I)
+P48,33,Married,63,Low AMH (DOR),Difficulty conceiving,8,AMH: 0.72 (1.5-4.0 ng/mL),Endometriosis
+P49,20,Single,58,Hypoestrogenism,"Sleep disturbance, Dry skin",4,Estradiol (E2): 19 (30-400 pg/mL),Excessive exercise
+P50,29,Married,69,Hyperprolactinemia,"Milky discharge, Amenorrhea",5,Prolactin: 112.0 (4-23 ng/mL),Prolactinoma
+P51,37,Married,75,Thyroid Dysfunction,"Swelling in neck, Constipation",4,TSH: 8.4 (0.4-4.0 μIU/mL),Iodine Deficiency
+P52,22,Single,61,PCOS,"Severe acne, Oily skin",3,DHEAS: 450 (148-407 μg/dL),Hyperandrogenism
+P53,31,Married,57,Low AMH (DOR),Shorter cycles then absence,7,AMH: 0.21 (1.5-4.0 ng/mL),Post-surgical (Ovarian cyst)
+P54,27,Single,70,Hyperprolactinemia,"Blurred vision, Amenorrhea",6,Prolactin: 65.5 (4-23 ng/mL),Medication-induced
+P55,36,Married,80,Low Testosterone,"Low energy, Thinning hair",5,Testosterone: 0.08 (0.1-0.75 ng/mL),Chronic Stress
+P56,24,Single,78,PCOS,"Acne, Hirsutism, Irregular periods",5,"LH: 16.2 mIU/mL, FSH: 4.8 mIU/mL (N: 2-10)",Insulin Resistance
+P57,31,Married,65,Hyperprolactinemia,"Galactorrhea, Headaches",4,Prolactin: 95.4 ng/mL (N: 4-23),Pituitary Microadenoma
+P58,39,Married,60,Ovarian Insufficiency,"Hot flushes, Vaginal dryness",10,"FSH: 72.5 mIU/mL, LH: 45.1 mIU/mL (N: <10)",Premature Menopause
+P59,28,Married,72,Thyroid Dysfunction,"Fatigue, Weight gain, Constipation",6,"TSH: 14.2 μIU/mL (N: 0.4-4.0), T4: 0.5 ng/dL (N: 0.8-1.8)",Hashimoto's Thyroiditis
+P60,35,Married,68,Low AMH (DOR),Difficulty conceiving,8,AMH: 0.45 ng/mL (N: 1.5-4.0),Endometriosis
+P61,22,Single,54,Hypoestrogenism,"Low bone density, Sleep loss",3,Estradiol (E2): 15 pg/mL (N: 30-400),Excessive Exercise / Low BMI
+P62,27,Single,82,PCOS,"Rapid weight gain, Hair thinning",4,Testosterone: 0.98 ng/mL (N: 0.1-0.75),Metabolic Syndrome
+P63,33,Married,64,Hyperprolactinemia,"Breast tenderness, Vision blur",2,Prolactin: 55.0 ng/mL (N: 4-23),Chronic Stress
+P64,41,Married,70,Ovarian Insufficiency,"Night sweats, Mood swings",12,FSH: 58.4 mIU/mL (N: <10),Family history of POI
+P65,25,Single,58,Low Testosterone,"Muscle weakness, Low libido",6,Testosterone: 0.04 ng/mL (N: 0.1-0.75),Adrenal insufficiency
+P66,30,Married,67,Thyroid Dysfunction,"Palpitations, Anxiety",3,"TSH: 0.05 μIU/mL (N: 0.4-4.0), T3: 3.1 ng/mL (N: 0.8-2.0)",Graves' Disease
+P67,19,Single,52,PCOS,"Severe acne, Pelvic pain",5,LH/FSH Ratio: 3.2 (N: <2),Hirsutism
+P68,37,Married,75,Low AMH (DOR),Shortened menstrual cycles,7,AMH: 0.62 ng/mL (N: 1.5-4.0),Previous Ovarian Surgery
+P69,26,Married,61,Hyperprolactinemia,"Headache, Galactorrhea",4,Prolactin: 120.5 ng/mL (N: 4-23),Prolactinoma
+P70,43,Married,77,Ovarian Insufficiency,"Cognitive fog, Hot flushes",18,FSH: 85.0 mIU/mL (N: <10),Established Menopause
+P71,21,Single,59,Thyroid Dysfunction,"Cold intolerance, Dry skin",5,TSH: 18.3 μIU/mL (N: 0.4-4.0),Secondary Hypothyroidism
+P72,29,Single,88,PCOS,"Acanthosis nigricans, Obesity",6,Insulin: 22 μIU/mL (N: 2-10),Type 2 Diabetes risk
+P73,32,Married,66,Hypoestrogenism,"Painful intercourse, Low energy",3,E2: 20 pg/mL (N: 30-400),Severe Vitamin D Deficiency
+P74,24,Single,63,Hyperprolactinemia,"Amenorrhea, Mood changes",5,Prolactin: 42.8 ng/mL (N: 4-23),Medication side effect
+P75,38,Married,71,Low AMH (DOR),Infertility,9,AMH: 0.21 ng/mL (N: 1.5-4.0),Advanced Maternal Age
+P76,40,Married,69,Ovarian Insufficiency,"Sleep disturbance, Anxiety",11,FSH: 61.2 mIU/mL (N: <10),Premature Ovarian Failure
+P77,23,Single,55,Low Testosterone,"Lethargy, Poor concentration",4,Testosterone: 0.08 ng/mL (N: 0.1-0.75),Chronic Kidney Disease
+P78,28,Married,80,PCOS,"Excess body hair, Weight gain",3,LH: 18.5 mIU/mL (N: 2-10),Fatty Liver (NAFLD)
+P79,34,Married,62,Thyroid Dysfunction,"Brittle nails, Hair loss",5,TSH: 11.5 μIU/mL (N: 0.4-4.0),Goiter
+P80,20,Single,50,Hypoestrogenism,Absent menses since 4 months,4,E2: 12 pg/mL (N: 30-400),Anorexia Nervosa
+P81,36,Married,74,Low AMH (DOR),Failed IVF attempt,10,AMH: 0.55 ng/mL (N: 1.5-4.0),Pelvic Inflammatory Disease
+P82,31,Married,67,Hyperprolactinemia,"Milky discharge, Headache",3,Prolactin: 68.3 ng/mL (N: 4-23),Stress-induced elevation
+P83,25,Single,84,PCOS,"Irregular cycles, Acne",7,Testosterone: 1.1 ng/mL (N: 0.1-0.75),Hyperinsulinemia
+P84,44,Married,73,Ovarian Insufficiency,Night sweats,14,FSH: 92.4 mIU/mL (N: <10),Early Menopause
+P85,27,Single,60,Thyroid Dysfunction,"Slow heart rate, Fatigue",6,TSH: 22.0 μIU/mL (N: 0.4-4.0),Iodine Deficiency
+P85,24,Single,66,PCOS,"Acne, Hirsutism",4,LH: 16.2 mIU/mL (2-10); FSH: 5.4 mIU/mL (3-10),Insulin Resistance
+P86,31,Married,72,Hyperprolactinemia,"Galactorrhea, Headache",5,Prolactin: 88.5 ng/mL (4-23),Pituitary Microadenoma
+P87,38,Married,68,Ovarian Insufficiency,"Hot flushes, Insomnia",8,FSH: 72.4 mIU/mL (<10); LH: 38.2 mIU/mL (<10),Premature Ovarian Failure
+P88,22,Single,54,Thyroid Dysfunction,"Cold intolerance, Fatigue",6,TSH: 14.2 μIU/mL (0.4-4.0); T4: 0.5 ng/dL (0.8-1.8),Hashimoto's Thyroiditis
+P89,35,Married,78,Low AMH (DOR),"Infertility, Light periods",10,AMH: 0.18 ng/mL (1.5-4.0),Endometriosis
+P90,19,Single,48,Hypoestrogenism,"Amenorrhea, Bone pain",7,E2: 15 pg/mL (30-400),Anorexia Nervosa
+P91,27,Married,60,Low Testosterone,"Low libido, Fatigue",4,Testosterone: 0.06 ng/mL (0.1-0.75),Chronic Stress
+P92,29,Single,85,PCOS,"Weight gain, Irregular menses",3,LH: 14.8 mIU/mL (2-10); Testo: 0.92 ng/mL (0.1-0.75),Fatty Liver (NAFLD)
+P93,33,Married,64,Hyperprolactinemia,"Vision blur, Amenorrhea",6,Prolactin: 105.0 ng/mL (4-23),Medication Side Effect
+P94,41,Married,70,Ovarian Insufficiency,"Vaginal dryness, Mood swings",12,FSH: 85.1 mIU/mL (<10); LH: 45.3 mIU/mL (<10),Established Menopause
+P95,25,Single,59,Thyroid Dysfunction,"Hair loss, Weight gain",5,TSH: 18.5 μIU/mL (0.4-4.0); Anti-TPO: 240 IU/ml,Hypothyroidism
+P96,36,Married,74,Low AMH (DOR),Primary Infertility,9,AMH: 0.35 ng/mL (1.5-4.0),Previous Ovarian Surgery
+P97,21,Single,45,Hypoestrogenism,Delayed puberty signs,14,E2: 10 pg/mL (30-400); FSH: 1.2 mIU/mL (Low),Excessive Exercise
+P98,30,Married,82,PCOS,"Hirsutism, Pelvic pain",4,LH: 19.1 mIU/mL (2-10); FSH: 6.1 mIU/mL (3-10),Metabolic Syndrome
+P99,28,Married,67,Hyperprolactinemia,Breast tenderness,3,Prolactin: 55.4 ng/mL (4-23),Polycystic Ovaries
+P100,39,Married,71,Ovarian Insufficiency,"Night sweats, Anxiety",11,FSH: 68.9 mIU/mL (<10); LH: 33.7 mIU/mL (<10),Early Menopause
+P101,23,Single,62,Thyroid Dysfunction,"Palpitations, Weight loss",2,TSH: 0.01 μIU/mL (0.4-4.0); T3: 5.8 pg/mL (2.3-4.2),Hyperthyroidism (Graves)
+P102,34,Married,65,Low AMH (DOR),Recurrent miscarriage,8,AMH: 0.42 ng/mL (1.5-4.0),Advanced Ovarian Aging
+P103,20,Single,52,Low Testosterone,"Weakness, Muscle loss",5,Testosterone: 0.05 ng/mL (0.1-0.75),Adrenal Insufficiency
+P104,32,Married,88,PCOS,"Heavy spotting, Acne",6,Testo: 1.1 ng/mL (0.1-0.75); LH: 20.2 mIU/mL (2-10),Type 2 Diabetes
+P105,26,Single,58,Hyperprolactinemia,"Headaches, Amenorrhea",4,Prolactin: 120.2 ng/mL (4-23),Prolactinoma
+P106,42,Married,75,Ovarian Insufficiency,Sleep disturbance,15,FSH: 92.4 mIU/mL (<10); LH: 49.1 mIU/mL (<10),Osteopenia
+P107,37,Married,69,Low AMH (DOR),Short menstrual cycles,7,AMH: 0.22 ng/mL (1.5-4.0),Vitamin D Deficiency
+P108,24,Single,90,PCOS,Excessive body hair,5,LH: 17.5 mIU/mL (2-10); FSH: 4.8 mIU/mL (3-10),Obstructive Sleep Apnea
+P109,31,Married,63,Thyroid Dysfunction,"Constipation, Dry skin",4,TSH: 10.8 μIU/mL (0.4-4.0); T4: 0.7 ng/dL (0.8-1.8),Goiter
+P110,18,Single,50,Hypoestrogenism,Primary Amenorrhea,Since Menarche,E2: 18 pg/mL (30-400); LH/FSH: Low,Kallmann Syndrome
+P111,35,Married,73,Hyperprolactinemia,"Milky discharge, Stress",3,Prolactin: 48.6 ng/mL (4-23),Chronic Kidney Disease
+P112,29,Single,61,Low AMH (DOR),Delayed menstruation,6,AMH: 0.55 ng/mL (1.5-4.0),Autoimmune Disorder
+P113,40,Married,77,Ovarian Insufficiency,Emotional lability,10,FSH: 75.2 mIU/mL (<10); LH: 40.8 mIU/mL (<10),High Blood Pressure
+P114,22,Single,55,Low Testosterone,"Low energy, Hair thinning",4,Testosterone: 0.08 ng/mL (0.1-0.75),Malnutrition
+P115,27,Married,84,PCOS,"Acne, Dark skin patches",5,LH: 15.9 mIU/mL (2-10); Testo: 0.88 ng/mL (0.1-0.75),Acanthosis Nigricans
+P116,33,Married,66,Thyroid Dysfunction,"Hoarse voice, Fatigue",8,TSH: 22.1 μIU/mL (0.4-4.0); Anti-TPO: 310 IU/ml,Myxedema
+P117,38,Married,70,Hyperprolactinemia,Loss of libido,4,Prolactin: 72.3 ng/mL (4-23),Antipsychotic Meds
+P118,25,Single,49,Hypoestrogenism,Frequent fractures,9,E2: 20 pg/mL (30-400),Celiac Disease
+P119,36,Married,79,PCOS,"Infertility, Weight gain",3,LH: 18.2 mIU/mL (2-10); FSH: 5.2 mIU/mL (3-10),Dyslipidemia
+P120,43,Married,72,Ovarian Insufficiency,Severe hot flushes,18,FSH: 105.6 mIU/mL (<10); LH: 58.2 mIU/mL (<10),Post-chemotherapy
+P121,28,Married,78,PCOS,"Acne, Irregular periods",4,LH: 16.2 mIU/mL (N: 2-10); FSH: 5.4 mIU/mL (N: 3-10),Insulin Resistance
+P122,34,Married,65,Hyperprolactinemia,"Galactorrhea, Headache",3,Prolactin: 88.5 ng/mL (N: 4-23),Pituitary Microadenoma
+P123,22,Single,52,Thyroid Dysfunction,"Cold intolerance, Fatigue",5,TSH: 14.2 μIU/mL (N: 0.4-4.0); T4: 0.5 ng/dL (N: 0.8-1.8),Hashimoto’s Thyroiditis
+P124,39,Married,69,Ovarian Insufficiency,"Hot flushes, Mood swings",8,FSH: 72.4 mIU/mL (N: <10); LH: 38.6 mIU/mL (N: <10),Early Menopause
+P125,26,Single,61,Low AMH (DOR),Short cycles before stop,6,AMH: 0.42 ng/mL (N: 1.5-4.0),Vitamin D Deficiency
+P126,19,Single,48,Hypoestrogenism,Delayed puberty,Since Menarche,E2: 15 pg/mL (N: 30-400); LH: 1.2 mIU/mL (N: 2-10),Underweight / Nutrition deficit
+P127,31,Married,85,PCOS,"Hirsutism, Weight gain",5,Testosterone: 1.1 ng/mL (N: 0.1-0.75),Metabolic Syndrome
+P128,27,Married,63,Hyperprolactinemia,"Vision blur, Amenorrhea",4,Prolactin: 112.0 ng/mL (N: 4-23),Macroadenoma
+P129,42,Married,74,Ovarian Insufficiency,"Night sweats, Insomnia",11,FSH: 85.0 mIU/mL (N: <10); LH: 44.2 mIU/mL (N: <10),Osteopenia
+P130,24,Single,55,Low Testosterone,"Low libido, Fatigue",3,Testosterone: 0.05 ng/mL (N: 0.1-0.75),Chronic Stress
+P131,30,Married,72,Thyroid Dysfunction,"Weight gain, Constipation",6,TSH: 18.5 μIU/mL (N: 0.4-4.0); T4: 0.4 ng/dL (N: 0.8-1.8),Goiter
+P132,25,Single,88,PCOS,Scalp hair thinning,4,LH/FSH ratio: 3.1 (N: ~1:1),Fatty Liver (NAFLD)
+P133,33,Married,60,Hyperprolactinemia,Breast tenderness,2,Prolactin: 45.3 ng/mL (N: 4-23),Stress-induced elevation
+P134,37,Married,66,Low AMH (DOR),Difficulty conceiving,7,AMH: 0.28 ng/mL (N: 1.5-4.0),Previous Ovarian Surgery
+P135,21,Single,50,Hypoestrogenism,Amenorrhea,12,E2: 12 pg/mL (N: 30-400),Excessive Exercise
+P136,45,Married,79,Ovarian Insufficiency,Hot flushes,14,FSH: 98.2 mIU/mL (N: <10); LH: 51.0 mIU/mL (N: <10),Established Menopause
+P137,29,Single,64,Thyroid Dysfunction,"Palpitations, Anxiety",3,TSH: 0.01 μIU/mL (N: 0.4-4.0),Graves' Disease
+P138,32,Married,92,PCOS,"Severe acne, Hirsutism",5,Testosterone: 1.4 ng/mL (N: 0.1-0.75),Type 2 Diabetes
+P139,20,Single,58,Hyperprolactinemia,Milky discharge,4,Prolactin: 67.8 ng/mL (N: 4-23),Hypothalamic Dysfunction
+P140,35,Married,71,Low AMH (DOR),Scanty periods,6,AMH: 0.65 ng/mL (N: 1.5-4.0),Endometriosis
+P141,23,Single,54,Low Testosterone,"Depression, Muscle weakness",4,Testosterone: 0.07 ng/mL (N: 0.1-0.75),Adrenal Insufficiency
+P142,41,Married,76,Ovarian Insufficiency,Vaginal dryness,9,FSH: 66.4 mIU/mL (N: <10); LH: 33.1 mIU/mL (N: <10),Dyslipidemia
+P143,28,Married,68,Thyroid Dysfunction,"Dry skin, Hair loss",5,TSH: 9.8 μIU/mL (N: 0.4-4.0),Iron Deficiency Anemia
+P144,26,Single,82,PCOS,"Irregular cycles, Obesity",4,LH: 19.1 mIU/mL (N: 2-10),Sleep Apnea
+P145,38,Married,63,Hyperprolactinemia,"Headache, Amenorrhea",3,Prolactin: 52.4 ng/mL (N: 4-23),Chronic Kidney Disease
+P146,18,Single,45,Hypoestrogenism,Primary Amenorrhea,Since Menarche,LH: 0.8 mIU/mL (N: 2-10); FSH: 1.1 mIU/mL (N: 3-10),Kallmann Syndrome
+P147,34,Married,70,Low AMH (DOR),Reduced fertility,5,AMH: 0.49 ng/mL (N: 1.5-4.0),Smoking history
+P148,30,Single,75,PCOS,Excess body hair,6,DHEAS: 450 μg/dL (N: 80-340),Hirsutism
+P149,27,Married,59,Thyroid Dysfunction,"Brittle nails, Fatigue",4,T4: 0.6 ng/dL (N: 0.8-1.8); TSH: 11.2 μIU/mL (N: 0.4-4.0),Mild Anemia
+P150,43,Married,77,Ovarian Insufficiency,Night sweats,10,FSH: 77.0 mIU/mL (N: <10),Hypertension
+P151,22,Single,62,Hyperprolactinemia,Galactorrhea,2,Prolactin: 39.5 ng/mL (N: 4-23),Medication-induced
+P152,36,Married,84,PCOS,"Weight gain, Infertility",8,LH: 14.8 mIU/mL (N: 2-10),Glucose Intolerance
+P153,25,Single,56,Low Testosterone,Lack of energy,3,Testosterone: 0.09 ng/mL (N: 0.1-0.75),Autoimmune Disorder
+P154,31,Married,67,Low AMH (DOR),Short cycle length,4,AMH: 0.72 ng/mL (N: 1.5-4.0),Pelvic Inflammatory Disease
+P155,40,Married,73,Thyroid Dysfunction,Swelling in neck,5,TSH: 25.0 μIU/mL (N: 0.4-4.0),Nodular Goiter
+P156,29,Single,53,Hypoestrogenism,"Bone pain, Amenorrhea",7,E2: 19 pg/mL (N: 30-400),Anorexia Nervosa
+P157,33,Married,79,PCOS,"Oily skin, Hirsutism",4,LH: 13.5 mIU/mL (N: 2-10),High Cholesterol
+P158,26,Married,61,Hyperprolactinemia,Emotional lability,3,Prolactin: 58.2 ng/mL (N: 4-23),Microadenoma
+P159,44,Married,70,Ovarian Insufficiency,Hot flushes,12,FSH: 102 mIU/mL (N: <10),Premature Aging
+P160,23,Single,57,Thyroid Dysfunction,Lethargy,6,TSH: 13.4 μIU/mL (N: 0.4-4.0),Chronic Fatigue
+P161,35,Married,66,Low AMH (DOR),Poor ovarian response,5,AMH: 0.35 ng/mL (N: 1.5-4.0),History of Salpingitis
+P161,28,Married,74,PCOS,"Acne, Hirsutism",5,"LH: 15.2 mIU/mL (N: 2-10), FSH: 4.8 mIU/mL (N: 3-10)",Hyperinsulinemia
+P162,34,Married,68,Hyperprolactinemia,Galactorrhea,4,Prolactin: 88.5 ng/mL (N: 4-23),Microadenoma
+P163,22,Single,55,Thyroid Dysfunction,"Fatigue, Weight gain",3,"TSH: 12.4 μIU/mL (N: 0.4-4.0), T4: 0.7 ng/dL (N: 0.8-1.8)",Hashimoto’s Disease
+P164,41,Married,70,Ovarian Insufficiency,Hot flushes,8,"FSH: 68.2 mIU/mL (N: <10), LH: 39.5 mIU/mL (N: <10)",Premature Menopause
+P165,26,Single,62,Low AMH (DOR),Scanty periods,6,AMH: 0.35 ng/mL (N: 1.5-4.0),Diminished Ovarian Reserve
+P166,30,Married,85,PCOS,Irregular cycles,4,Testosterone: 0.98 ng/mL (N: 0.1-0.75),Metabolic Syndrome
+P167,24,Single,58,Hypoestrogenism,Vaginal dryness,7,Estradiol: 12 pg/mL (N: 30-400),Low BMI related
+P168,31,Married,72,Low Testosterone,"Low libido, Fatigue",5,Testosterone: 0.08 ng/mL (N: 0.1-0.75),Adrenal insufficiency
+P169,29,Single,66,Hyperprolactinemia,Headaches,3,Prolactin: 45.2 ng/mL (N: 4-23),Stress-induced
+P170,37,Married,78,Thyroid Dysfunction,Hair thinning,4.5,"TSH: 0.12 μIU/mL (N: 0.4-4.0), T3: 2.8 ng/mL (N: 0.8-2.0)",Graves' Disease
+P171,19,Single,52,PCOS,Excessive hair growth,9,LH/FSH Ratio: 3.2 (N: <2),Hirsutism
+P172,43,Married,75,Ovarian Insufficiency,Night sweats,12,FSH: 92.1 mIU/mL (N: <10),Established Menopause
+P173,32,Married,69,Low AMH (DOR),Secondary Infertility,6,AMH: 0.15 ng/mL (N: 1.5-4.0),Post-surgical (Cystectomy)
+P174,27,Single,60,Hyperprolactinemia,Vision blur,4,Prolactin: 110.4 ng/mL (N: 4-23),Pituitary Macroadenoma
+P175,23,Single,54,Hypoestrogenism,Weak bones,5,Estradiol: 15 pg/mL (N: 30-400),Vitamin D Deficiency
+P176,35,Married,88,PCOS,"Obesity, Acne",8,Insulin (fasting): 28 μU/mL (N: <25),Acanthosis Nigricans
+P177,31,Married,64,Thyroid Dysfunction,"Brittle nails, Cold",3,TSH: 9.8 μIU/mL (N: 0.4-4.0),Subclinical Hypothyroidism
+P178,20,Single,59,Low Testosterone,Muscle weakness,4,Testosterone: 0.07 ng/mL (N: 0.1-0.75),Autoimmune Oophoritis
+P179,39,Married,71,Ovarian Insufficiency,Mood swings,10,FSH: 55.4 mIU/mL (N: <10),Ovarian Failure
+P180,28,Single,65,Low AMH (DOR),Short cycles,5,AMH: 0.62 ng/mL (N: 1.5-4.0),Endometriosis
+P181,25,Married,73,PCOS,Weight gain,6,LH: 16.8 mIU/mL (N: 2-10),Fatty Liver (NAFLD)
+P182,33,Married,67,Hyperprolactinemia,Breast tenderness,2,Prolactin: 38.6 ng/mL (N: 4-23),Medication Side Effect
+P183,42,Married,79,Thyroid Dysfunction,Swollen neck,4,Anti-TPO: 450 IU/mL (N: <35),Goiter
+P184,21,Single,56,Hypoestrogenism,Anxiety,7,Estradiol: 18 pg/mL (N: 30-400),Anorexia Nervosa
+P185,30,Married,63,Low AMH (DOR),Infertility,9,AMH: 0.44 ng/mL (N: 1.5-4.0),Genetic predisposition
+P186,29,Single,82,PCOS,Facial hair,5,DHEAS: 480 μg/dL (N: 80-340),Polycystic Ovaries on U/S
+P187,36,Married,70,Hyperprolactinemia,Headaches,3,Prolactin: 52.1 ng/mL (N: 4-23),Chronic Insomnia
+P188,18,Single,50,Low Testosterone,Lack of energy,6,Testosterone: 0.09 ng/mL (N: 0.1-0.75),Pituitary dysfunction
+P189,45,Married,76,Ovarian Insufficiency,Dry skin,11,FSH: 74.2 mIU/mL (N: <10),Early Climacteric
+P190,26,Married,61,Thyroid Dysfunction,Sluggishness,4,TSH: 15.2 μIU/mL (N: 0.4-4.0),Myxedema
+P191,31,Single,68,Low AMH (DOR),Pelvic pain,8,AMH: 0.58 ng/mL (N: 1.5-4.0),Chronic PID
+P192,24,Married,77,PCOS,Heavy spotting,5,LH: 12.5 mIU/mL (N: 2-10),Glucose Intolerance
+P193,38,Married,72,Hyperprolactinemia,Galactorrhea,4,Prolactin: 41.3 ng/mL (N: 4-23),Hypothalamic stress
+P194,22,Single,53,Hypoestrogenism,Hair loss,6,Estradiol: 22 pg/mL (N: 30-400),Malnutrition
+P195,34,Married,69,Low AMH (DOR),Poor egg quality,7,AMH: 0.29 ng/mL (N: 1.5-4.0),History of Chemotherapy
+P196,27,Single,84,PCOS,"Acne, Weight gain",4,LH: 18.2 mIU/mL (N: 2-10),Sleep Apnea
+P197,40,Married,75,Ovarian Insufficiency,Palpitations,9,FSH: 85.0 mIU/mL (N: <10),Cardiovascular risk
+P198,32,Married,66,Thyroid Dysfunction,Depression,5,TSH: 10.5 μIU/mL (N: 0.4-4.0),Clinical Depression
+P199,23,Single,57,Low Testosterone,Muscle loss,3,Testosterone: 0.11 ng/mL (N: 0.1-0.75),Ovarian dysgenesis
+P200,35,Married,81,PCOS,Infertility,6,Testosterone: 1.1 ng/mL (N: 0.1-0.75),Dyslipidemia
+P201,29,Married,60,Hyperprolactinemia,Amenorrhea,2,Prolactin: 48.9 ng/mL (N: 4-23),Idiopathic
+P202,28,Married,74,PCOS,"Hirsutism, Acne",5,"LH: 15.2 mIU/mL (N: 2-10), FSH: 4.8 mIU/mL (N: 3-10)",Insulin Resistance
+P203,33,Married,68,Hyperprolactinemia,"Galactorrhea, Headache",4,Prolactin: 82.5 ng/mL (N: 4-23),Pituitary Microadenoma
+P204,21,Single,55,Thyroid Dysfunction,"Fatigue, Cold intolerance",3,TSH: 12.8 μIU/mL (N: 0.4-4.0),Hashimoto's Thyroiditis
+P205,39,Married,72,Ovarian Insufficiency,"Hot flushes, Night sweats",10,"FSH: 68.4 mIU/mL (N: <10), LH: 35.1 mIU/mL (N: <10)",Premature Ovarian Failure
+P206,25,Single,60,Low AMH (DOR),Irregular periods,6,AMH: 0.45 ng/mL (N: 1.5-4.0),Diminished Ovarian Reserve
+P207,30,Married,78,Hypoestrogenism,Vaginal dryness,7,Estradiol: 12.0 pg/mL (N: 30-400),Hypothalamic Amenorrhea
+P208,24,Single,52,Low Testosterone,"Low libido, Fatigue",4,Testosterone: 0.08 ng/mL (N: 0.1-0.75),Adrenal Insufficiency
+P209,27,Married,85,PCOS,"Weight gain, Hair loss",4.5,Testosterone: 1.1 ng/mL (N: 0.1-0.75),Metabolic Syndrome
+P210,31,Married,65,Hyperprolactinemia,"Vision blur, Dizziness",3,Prolactin: 95.0 ng/mL (N: 4-23),Chronic Stress
+P211,22,Single,58,Thyroid Dysfunction,"Constipation, Dry skin",5,TSH: 15.2 μIU/mL (N: 0.4-4.0),Hypothyroidism
+P212,42,Married,70,Ovarian Insufficiency,"Mood swings, Insomnia",11,FSH: 75.3 mIU/mL (N: <10),Early Menopause
+P213,26,Single,63,Low AMH (DOR),Short cycles before stop,8,AMH: 0.62 ng/mL (N: 1.5-4.0),Endometriosis
+P214,29,Married,75,Hypoestrogenism,"Bone pain, Fatigue",6,Estradiol: 15.4 pg/mL (N: 30-400),Osteopenia
+P215,23,Single,50,Low Testosterone,Muscle weakness,5,Testosterone: 0.05 ng/mL (N: 0.1-0.75),Pituitary dysfunction
+P216,34,Married,82,PCOS,Acanthosis nigricans,4,LH: 13.8 mIU/mL (N: 2-10),Fatty Liver (NAFLD)
+P217,28,Single,66,Hyperprolactinemia,Breast tenderness,2.5,Prolactin: 45.6 ng/mL (N: 4-23),Medication-induced
+P218,19,Single,54,Thyroid Dysfunction,Hair thinning,4,TSH: 10.5 μIU/mL (N: 0.4-4.0),Iodine deficiency
+P219,45,Married,77,Ovarian Insufficiency,Dyspareunia,12,FSH: 88.0 mIU/mL (N: <10),Established Menopause
+P220,32,Married,61,Low AMH (DOR),Infertility,9,AMH: 0.38 ng/mL (N: 1.5-4.0),Pelvic Inflammatory Disease
+P221,24,Single,59,Hypoestrogenism,Severe anxiety,3.5,Estradiol: 18.0 pg/mL (N: 30-400),Eating Disorder (Anorexia)
+P222,27,Single,48,Low Testosterone,Lack of motivation,6,Testosterone: 0.09 ng/mL (N: 0.1-0.75),Chronic Kidney Disease
+P223,30,Married,88,PCOS,Heavy spotting,5,LH: 16.5 mIU/mL (N: 2-10),Type 2 Diabetes
+P224,36,Married,70,Hyperprolactinemia,Galactorrhea,3,Prolactin: 58.2 ng/mL (N: 4-23),Hypothalamic stress
+P225,20,Single,56,Thyroid Dysfunction,Weight gain,4,TSH: 8.9 μIU/mL (N: 0.4-4.0),Goiter
+P226,38,Married,69,Ovarian Insufficiency,Memory lapses,7,FSH: 55.2 mIU/mL (N: <10),Autoimmune Oophoritis
+P227,29,Single,64,Low AMH (DOR),Pelvic pain,10,AMH: 0.51 ng/mL (N: 1.5-4.0),Ovarian Cystectomy history
+P228,33,Married,73,Hypoestrogenism,Sleep disturbance,4,Estradiol: 20.1 pg/mL (N: 30-400),Excessive Exercise
+P229,25,Married,53,Low Testosterone,Thinning hair,5,Testosterone: 0.07 ng/mL (N: 0.1-0.75),Malnutrition
+P230,22,Single,79,PCOS,"Oily skin, Acne",6,LH: 14.0 mIU/mL (N: 2-10),Polycystic Ovaries on U/S
+P231,40,Married,81,Hyperprolactinemia,Chronic headache,4,Prolactin: 70.4 ng/mL (N: 4-23),Empty Sella Syndrome
+P232,31,Single,67,Thyroid Dysfunction,Depression,5.5,TSH: 14.1 μIU/mL (N: 0.4-4.0),Subclinical Hypothyroidism
+P233,44,Married,76,Ovarian Insufficiency,Hot flushes,11,FSH: 92.5 mIU/mL (N: <10),Premature Aging
+P234,27,Married,62,Low AMH (DOR),Scanty periods,8,AMH: 0.42 ng/mL (N: 1.5-4.0),Smoking history
+P235,35,Single,59,Hypoestrogenism,Fatigue,3,Estradiol: 22.5 pg/mL (N: 30-400),Post-pill Amenorrhea
+P236,18,Single,55,Low Testosterone,Delayed puberty signs,12,Testosterone: 0.04 ng/mL (N: 0.1-0.75),Turner Syndrome (Mosaic)
+P237,30,Married,90,PCOS,Infertility,4,LH: 18.2 mIU/mL (N: 2-10),Obstructive Sleep Apnea
+P238,26,Single,60,Hyperprolactinemia,Nipple discharge,2,Prolactin: 39.8 ng/mL (N: 4-23),Chest wall trauma
+P239,37,Married,71,Thyroid Dysfunction,Sluggishness,6,TSH: 11.9 μIU/mL (N: 0.4-4.0),Myxedema
+P240,41,Married,74,Ovarian Insufficiency,Vaginal atrophy,10,FSH: 72.1 mIU/mL (N: <10),Fragile X Premutation
+P241,23,Single,57,Low AMH (DOR),Anxiety about fertility,5,AMH: 0.59 ng/mL (N: 1.5-4.0),Chronic PID history

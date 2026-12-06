@@ -1,0 +1,154 @@
+{
+  "Anagha_Choudhari": {
+    "n_images": 3846,
+    "n_clusters": 1619,
+    "largest_cluster": 12,
+    "pct_in_non_singleton_clusters": 99.97,
+    "plain_5fold": [
+      1.0,
+      0.0
+    ],
+    "group_aware_5fold": [
+      1.0,
+      0.0
+    ],
+    "deduplicated_5fold": [
+      1.0,
+      0.0
+    ],
+    "inflation_plain_minus_grouped": 0.0
+  },
+  "Borna": {
+    "n_images": 301,
+    "n_clusters": 295,
+    "largest_cluster": 2,
+    "pct_in_non_singleton_clusters": 3.99,
+    "plain_5fold": [
+      0.7381,
+      0.0453
+    ],
+    "group_aware_5fold": [
+      0.7277,
+      0.0423
+    ],
+    "deduplicated_5fold": [
+      0.7432,
+      0.0321
+    ],
+    "inflation_plain_minus_grouped": 0.0104
+  },
+  "Busakorn": {
+    "n_images": 834,
+    "n_clusters": 270,
+    "largest_cluster": 6,
+    "pct_in_non_singleton_clusters": 99.64,
+    "plain_5fold": [
+      0.9599,
+      0.0051
+    ],
+    "group_aware_5fold": [
+      0.9562,
+      0.0188
+    ],
+    "deduplicated_5fold": [
+      0.9546,
+      0.0353
+    ],
+    "inflation_plain_minus_grouped": 0.0037
+  },
+  "Shweta_2000": {
+    "n_images": 1987,
+    "n_clusters": 1672,
+    "largest_cluster": 6,
+    "pct_in_non_singleton_clusters": 26.82,
+    "plain_5fold": [
+      0.9997,
+      0.0002
+    ],
+    "group_aware_5fold": [
+      0.9997,
+      0.0002
+    ],
+    "deduplicated_5fold": [
+      0.9995,
+      0.0002
+    ],
+    "inflation_plain_minus_grouped": 0.0
+  },
+  "VanessaS": {
+    "n_images": 958,
+    "n_clusters": 566,
+    "largest_cluster": 92,
+    "pct_in_non_singleton_clusters": 49.79,
+    "plain_5fold": [
+      0.9996,
+      0.0007
+    ],
+    "group_aware_5fold": [
+      0.9996,
+      0.0006
+    ],
+    "deduplicated_5fold": [
+      0.9999,
+      0.0003
+    ],
+    "inflation_plain_minus_grouped": 0.0
+  },
+  "ibadeus": {
+    "n_images": 11784,
+    "n_clusters": 1766,
+    "largest_cluster": 333,
+    "pct_in_non_singleton_clusters": 95.74,
+    "plain_5fold": [
+      1.0,
+      0.0
+    ],
+    "group_aware_5fold": [
+      1.0,
+      0.0
+    ],
+    "deduplicated_5fold": [
+      1.0,
+      0.0
+    ],
+    "inflation_plain_minus_grouped": 0.0
+  },
+  "impro_yvqsf": {
+    "n_images": 216,
+    "n_clusters": 209,
+    "largest_cluster": 2,
+    "pct_in_non_singleton_clusters": 6.48,
+    "plain_5fold": [
+      0.9139,
+      0.1018
+    ],
+    "group_aware_5fold": [
+      0.8771,
+      0.0675
+    ],
+    "deduplicated_5fold": [
+      0.9211,
+      0.0896
+    ],
+    "inflation_plain_minus_grouped": 0.0368
+  },
+  "researchworks": {
+    "n_images": 3806,
+    "n_clusters": 3624,
+    "largest_cluster": 6,
+    "pct_in_non_singleton_clusters": 8.83,
+    "plain_5fold": [
+      0.8678,
+      0.0106
+    ],
+    "group_aware_5fold": [
+      0.8688,
+      0.0163
+    ],
+    "deduplicated_5fold": [
+      0.867,
+      0.0055
+    ],
+    "inflation_plain_minus_grouped": -0.001
+  }
+}

@@ -1,0 +1,778 @@
+{
+  "Samiksha_Dalvi": {
+    "n_rows": 1000,
+    "n_cols": 5,
+    "target": "PCOS_Diagnosis",
+    "binary": true,
+    "single_feature_auroc_top5": [
+      [
+        "Menstrual_Irregularity",
+        0.7934,
+        1000,
+        2
+      ],
+      [
+        "BMI",
+        0.7714,
+        1000,
+        170
+      ],
+      [
+        "Testosterone_Level(ng/dL)",
+        0.6445,
+        1000,
+        577
+      ],
+      [
+        "Antral_Follicle_Count",
+        0.6354,
+        1000,
+        25
+      ],
+      [
+        "Age",
+        0.5469,
+        1000,
+        28
+      ]
+    ],
+    "max_single_feature_auroc": 0.7934,
+    "max_single_feature_name": "Menstrual_Irregularity",
+    "n_features_auroc_ge_095": 0,
+    "missingness_only": {
+      "probe": "missingness_only",
+      "auroc": 0.5,
+      "sd": 0.0,
+      "label_shuffle_control": 0.5,
+      "n": 1000
+    },
+    "values_only": {
+      "probe": "values_only",
+      "auroc": 0.9955,
+      "sd": 0.0018,
+      "label_shuffle_control": 0.5425,
+      "n": 1000
+    },
+    "values_plus_missingness": {
+      "probe": "values_plus_missingness",
+      "auroc": 0.9939,
+      "sd": 0.002,
+      "label_shuffle_control": 0.5429,
+      "n": 1000
+    },
+    "minimal_feature_subset": [
+      {
+        "size": 1,
+        "best_combo": [
+          "Menstrual_Irregularity"
+        ],
+        "auroc": 0.7934
+      },
+      {
+        "size": 2,
+        "best_combo": [
+          "BMI",
+          "Menstrual_Irregularity"
+        ],
+        "auroc": 0.9276
+      },
+      {
+        "size": 3,
+        "best_combo": [
+          "BMI",
+          "Menstrual_Irregularity",
+          "Testosterone_Level(ng/dL)"
+        ],
+        "auroc": 0.9709
+      }
+    ]
+  },
+  "Ankush_Panday": {
+    "n_rows": 120000,
+    "n_cols": 16,
+    "target": "Diagnosis",
+    "missingness_only": {
+      "probe": "missingness_only",
+      "auroc": 0.5,
+      "sd": 0.0,
+      "label_shuffle_control": 0.5,
+      "n": 120000
+    },
+    "values_only": {
+      "probe": "values_only",
+      "auroc": 0.5028,
+      "sd": 0.0057,
+      "label_shuffle_control": 0.4953,
+      "n": 120000
+    },
+    "values_plus_missingness": {
+      "probe": "values_plus_missingness",
+      "auroc": 0.5012,
+      "sd": 0.0052,
+      "label_shuffle_control": 0.4969,
+      "n": 120000
+    },
+    "single_feature_auroc_top5": [
+      [
+        "Age",
+        0.5019
+      ],
+      [
+        "Lifestyle Score",
+        0.5016
+      ],
+      [
+        "Undiagnosed PCOS Likelihood",
+        0.5011
+      ]
+    ],
+    "max_single_feature_auroc": 0.5019,
+    "max_single_feature_name": "Age"
+  },
+  "Mendiola_Sy": {
+    "n_rows": 468,
+    "n_cols": 51,
+    "target": "PCOS_Diagnosis",
+    "binary": true,
+    "single_feature_auroc_top5": [
+      [
+        "Waist_Hip_Ratio",
+        0.5693,
+        468,
+        31
+      ],
+      [
+        "Triglycerides_mg_dL",
+        0.5477,
+        468,
+        205
+      ],
+      [
+        "Fasting_Insulin_uIU_mL",
+        0.5409,
+        468,
+        427
+      ],
+      [
+        "Menstrual_Cycle_Length_days",
+        0.539,
+        468,
+        37
+      ],
+      [
+        "Blood_Pressure_Systolic",
+        0.5362,
+        468,
+        65
+      ]
+    ],
+    "max_single_feature_auroc": 0.5693,
+    "max_single_feature_name": "Waist_Hip_Ratio",
+    "n_features_auroc_ge_095": 0,
+    "missingness_only": {
+      "probe": "missingness_only",
+      "auroc": 0.5,
+      "sd": 0.0,
+      "label_shuffle_control": 0.5,
+      "n": 468
+    },
+    "values_only": {
+      "probe": "values_only",
+      "auroc": 0.4879,
+      "sd": 0.0604,
+      "label_shuffle_control": 0.5386,
+      "n": 468
+    },
+    "values_plus_missingness": {
+      "probe": "values_plus_missingness",
+      "auroc": 0.4713,
+      "sd": 0.0227,
+      "label_shuffle_control": 0.5042,
+      "n": 468
+    }
+  },
+  "Kottarathil": {
+    "n_rows": 541,
+    "n_cols": 44,
+    "target": "PCOS (Y/N)",
+    "binary": true,
+    "single_feature_auroc_top5": [
+      [
+        "Follicle No. (R)",
+        0.8852,
+        541,
+        20
+      ],
+      [
+        "Follicle No. (L)",
+        0.856,
+        541,
+        21
+      ],
+      [
+        "Skin darkening (Y/N)",
+        0.7338,
+        541,
+        2
+      ],
+      [
+        "Weight gain(Y/N)",
+        0.7278,
+        541,
+        2
+      ],
+      [
+        "hair growth(Y/N)",
+        0.7208,
+        541,
+        2
+      ]
+    ],
+    "max_single_feature_auroc": 0.8852,
+    "max_single_feature_name": "Follicle No. (R)",
+    "n_features_auroc_ge_095": 0,
+    "missingness_only": {
+      "probe": "missingness_only",
+      "auroc": 0.4958,
+      "sd": 0.0057,
+      "label_shuffle_control": 0.5028,
+      "n": 541
+    },
+    "values_only": {
+      "probe": "values_only",
+      "auroc": 0.9506,
+      "sd": 0.0231,
+      "label_shuffle_control": 0.4357,
+      "n": 541
+    },
+    "values_plus_missingness": {
+      "probe": "values_plus_missingness",
+      "auroc": 0.9483,
+      "sd": 0.0235,
+      "label_shuffle_control": 0.4479,
+      "n": 541
+    }
+  },
+  "hasaanrana": {
+    "n_rows": 172,
+    "n_cols": 35,
+    "target": "PCOS",
+    "missingness_only": {
+      "probe": "missingness_only",
+      "auroc": 0.5,
+      "sd": 0.0,
+      "label_shuffle_control": 0.5,
+      "n": 172
+    },
+    "values_only": {
+      "probe": "values_only",
+      "auroc": 0.6092,
+      "sd": 0.0891,
+      "label_shuffle_control": 0.4696,
+      "n": 172
+    },
+    "values_plus_missingness": {
+      "probe": "values_plus_missingness",
+      "auroc": 0.5853,
+      "sd": 0.0841,
+      "label_shuffle_control": 0.4508,
+      "n": 172
+    },
+    "single_feature_auroc_top5": [
+      [
+        "Weight_kg",
+        0.6886
+      ],
+      [
+        "Diet_Sweets",
+        0.5783
+      ],
+      [
+        "Diet_Fruits",
+        0.56
+      ],
+      [
+        "Diet_Fried_Food",
+        0.5564
+      ],
+      [
+        "Diet_Multivitamin",
+        0.5497
+      ]
+    ],
+    "max_single_feature_auroc": 0.6886,
+    "max_single_feature_name": "Weight_kg"
+  },
+  "Sahil_Koli": {
+    "n_rows": 465,
+    "n_cols": 15,
+    "target": "Have you been diagnosed with PCOS/PCOD?",
+    "binary": true,
+    "single_feature_auroc_top5": [
+      [
+        "Are your periods regular ?",
+        0.7704,
+        465,
+        2
+      ],
+      [
+        "After how many months do you get your periods?\n(select 1- if every month/regular)",
+        0.7002,
+        465,
+        3
+      ],
+      [
+        "Do you have excessive body/facial hair growth ?",
+        0.6697,
+        465,
+        2
+      ],
+      [
+        "Are you noticing skin darkening recently?",
+        0.6354,
+        465,
+        2
+      ],
+      [
+        "Weight (in Kg)",
+        0.6349,
+        465,
+        62
+      ]
+    ],
+    "max_single_feature_auroc": 0.7704,
+    "max_single_feature_name": "Are your periods regular ?",
+    "n_features_auroc_ge_095": 0,
+    "missingness_only": {
+      "probe": "missingness_only",
+      "auroc": 0.5,
+      "sd": 0.0,
+      "label_shuffle_control": 0.5,
+      "n": 465
+    },
+    "values_only": {
+      "probe": "values_only",
+      "auroc": 0.8393,
+      "sd": 0.0528,
+      "label_shuffle_control": 0.5367,
+      "n": 465
+    },
+    "values_plus_missingness": {
+      "probe": "values_plus_missingness",
+      "auroc": 0.8449,
+      "sd": 0.0518,
+      "label_shuffle_control": 0.534,
+      "n": 465
+    }
+  },
+  "Saba_Zafar": {
+    "n_rows": 320,
+    "n_cols": 23,
+    "target": "Phenotype",
+    "binary": true,
+    "single_feature_auroc_top5": [
+      [
+        " ID",
+        1.0,
+        320,
+        320
+      ],
+      [
+        "Serum FSH",
+        0.9437,
+        320,
+        2
+      ],
+      [
+        "Serum LH",
+        0.9437,
+        320,
+        2
+      ],
+      [
+        "Menstrual Irregularity",
+        0.925,
+        320,
+        2
+      ],
+      [
+        "Blood Pressure",
+        0.675,
+        320,
+        2
+      ]
+    ],
+    "max_single_feature_auroc": 1.0,
+    "max_single_feature_name": " ID",
+    "n_features_auroc_ge_095": 1,
+    "missingness_only": {
+      "probe": "missingness_only",
+      "auroc": 0.8781,
+      "sd": 0.04,
+      "label_shuffle_control": 0.5373,
+      "n": 320
+    },
+    "values_only": {
+      "probe": "values_only",
+      "auroc": 1.0,
+      "sd": 0.0,
+      "label_shuffle_control": 0.4531,
+      "n": 320
+    },
+    "values_plus_missingness": {
+      "probe": "values_plus_missingness",
+      "auroc": 1.0,
+      "sd": 0.0,
+      "label_shuffle_control": 0.4713,
+      "n": 320
+    }
+  },
+  "Chaabouni": {
+    "n_rows": 88,
+    "n_cols": 20,
+    "target": "SOPK",
+    "binary": true,
+    "single_feature_auroc_top5": [
+      [
+        "E2",
+        0.931,
+        86,
+        76
+      ],
+      [
+        "PRL",
+        0.8171,
+        88,
+        75
+      ],
+      [
+        "SDHEA",
+        0.7309,
+        72,
+        35
+      ],
+      [
+        "LH",
+        0.6832,
+        88,
+        55
+      ],
+      [
+        "Testosterone",
+        0.6556,
+        88,
+        40
+      ]
+    ],
+    "max_single_feature_auroc": 0.931,
+    "max_single_feature_name": "E2",
+    "n_features_auroc_ge_095": 0,
+    "missingness_only": {
+      "probe": "missingness_only",
+      "auroc": 0.6556,
+      "sd": 0.1007,
+      "label_shuffle_control": 0.4579,
+      "n": 88
+    },
+    "values_only": {
+      "probe": "values_only",
+      "auroc": 0.954,
+      "sd": 0.0367,
+      "label_shuffle_control": 0.5698,
+      "n": 88
+    },
+    "values_plus_missingness": {
+      "probe": "values_plus_missingness",
+      "auroc": 0.9525,
+      "sd": 0.0595,
+      "label_shuffle_control": 0.5466,
+      "n": 88
+    }
+  },
+  "MD_Abdul_Kaium": {
+    "n_rows": 684,
+    "n_cols": 32,
+    "target": "PCOS",
+    "binary": true,
+    "single_feature_auroc_top5": [
+      [
+        "BMI(kg/m*m)",
+        0.7814,
+        684,
+        197
+      ],
+      [
+        "Weight(kg)",
+        0.754,
+        684,
+        73
+      ],
+      [
+        "Height(m)",
+        0.5384,
+        684,
+        33
+      ]
+    ],
+    "max_single_feature_auroc": 0.7814,
+    "max_single_feature_name": "BMI(kg/m*m)",
+    "n_features_auroc_ge_095": 0,
+    "missingness_only": {
+      "probe": "missingness_only",
+      "auroc": 0.5,
+      "sd": 0.0,
+      "label_shuffle_control": 0.5,
+      "n": 684
+    },
+    "values_only": {
+      "probe": "values_only",
+      "auroc": 0.7798,
+      "sd": 0.0618,
+      "label_shuffle_control": 0.5033,
+      "n": 684
+    },
+    "values_plus_missingness": {
+      "probe": "values_plus_missingness",
+      "auroc": 0.7758,
+      "sd": 0.0641,
+      "label_shuffle_control": 0.4971,
+      "n": 684
+    }
+  },
+  "Shaurya_Srivastava": {
+    "n_rows": 2000,
+    "n_cols": 18,
+    "target": "PCOS",
+    "missingness_only": {
+      "probe": "missingness_only",
+      "auroc": 0.5,
+      "sd": 0.0,
+      "label_shuffle_control": 0.5,
+      "n": 2000
+    },
+    "values_only": {
+      "probe": "values_only",
+      "auroc": 0.5149,
+      "sd": 0.0351,
+      "label_shuffle_control": 0.5189,
+      "n": 2000
+    },
+    "values_plus_missingness": {
+      "probe": "values_plus_missingness",
+      "auroc": 0.512,
+      "sd": 0.0376,
+      "label_shuffle_control": 0.5149,
+      "n": 2000
+    },
+    "single_feature_auroc_top5": [
+      [
+        "Sperm_Count_M_per_mL",
+        0.5317
+      ],
+      [
+        "Female_BMI",
+        0.5235
+      ],
+      [
+        "Male_BMI",
+        0.5206
+      ],
+      [
+        "Past_Pregnancies",
+        0.5179
+      ],
+      [
+        "Sleep_Quality",
+        0.509
+      ]
+    ],
+    "max_single_feature_auroc": 0.5317,
+    "max_single_feature_name": "Sperm_Count_M_per_mL"
+  },
+  "Puspita": {
+    "n_rows": 2000,
+    "n_cols": 13,
+    "target": "pcos_diagnosed",
+    "binary": true,
+    "single_feature_auroc_top5": [
+      [
+        "bmi",
+        0.6491,
+        2000,
+        191
+      ],
+      [
+        "age",
+        0.5329,
+        2000,
+        26
+      ],
+      [
+        "birth_control_use",
+        0.5244,
+        2000,
+        2
+      ],
+      [
+        "sleep_hours",
+        0.522,
+        2000,
+        56
+      ],
+      [
+        "caffeine_intake",
+        0.5122,
+        2000,
+        54
+      ]
+    ],
+    "max_single_feature_auroc": 0.6491,
+    "max_single_feature_name": "bmi",
+    "n_features_auroc_ge_095": 0,
+    "missingness_only": {
+      "probe": "missingness_only",
+      "auroc": 0.5349,
+      "sd": 0.0348,
+      "label_shuffle_control": 0.5113,
+      "n": 2000
+    },
+    "values_only": {
+      "probe": "values_only",
+      "auroc": 0.6153,
+      "sd": 0.0241,
+      "label_shuffle_control": 0.5328,
+      "n": 2000
+    },
+    "values_plus_missingness": {
+      "probe": "values_plus_missingness",
+      "auroc": 0.6278,
+      "sd": 0.0383,
+      "label_shuffle_control": 0.5057,
+      "n": 2000
+    }
+  },
+  "Lucas_Souza_Soares": {
+    "n_rows": 3000,
+    "n_cols": 5,
+    "target": "PCOS_Diagnosis",
+    "binary": true,
+    "single_feature_auroc_top5": [
+      [
+        "Antral_Follicle_Count",
+        1.0,
+        3000,
+        37
+      ],
+      [
+        "Testosterone_Level(ng/dL)",
+        0.9751,
+        3000,
+        746
+      ],
+      [
+        "Menstrual_Irregularity",
+        0.9442,
+        3000,
+        2
+      ],
+      [
+        "Age",
+        0.6681,
+        3000,
+        27
+      ],
+      [
+        "BMI",
+        0.6578,
+        3000,
+        264
+      ]
+    ],
+    "max_single_feature_auroc": 1.0,
+    "max_single_feature_name": "Antral_Follicle_Count",
+    "n_features_auroc_ge_095": 2,
+    "missingness_only": {
+      "probe": "missingness_only",
+      "auroc": 0.5,
+      "sd": 0.0,
+      "label_shuffle_control": 0.5,
+      "n": 3000
+    },
+    "values_only": {
+      "probe": "values_only",
+      "auroc": 1.0,
+      "sd": 0.0,
+      "label_shuffle_control": 0.4896,
+      "n": 3000
+    },
+    "values_plus_missingness": {
+      "probe": "values_plus_missingness",
+      "auroc": 1.0,
+      "sd": 0.0,
+      "label_shuffle_control": 0.4936,
+      "n": 3000
+    }
+  },
+  "Talukder": {
+    "n_rows": 212,
+    "n_cols": 49,
+    "target": "pcos_diagnosis_cat",
+    "binary": true,
+    "single_feature_auroc_top5": [
+      [
+        "polycystic_ovaries",
+        0.9049,
+        212,
+        2
+      ],
+      [
+        "hyperandrogenism",
+        0.8505,
+        212,
+        2
+      ],
+      [
+        "number_of_periods",
+        0.835,
+        212,
+        2
+      ],
+      [
+        "stress_total",
+        0.7655,
+        212,
+        19
+      ],
+      [
+        "dass18",
+        0.7419,
+        212,
+        4
+      ]
+    ],
+    "max_single_feature_auroc": 0.9049,
+    "max_single_feature_name": "polycystic_ovaries",
+    "n_features_auroc_ge_095": 0,
+    "missingness_only": {
+      "probe": "missingness_only",
+      "auroc": 0.5,
+      "sd": 0.0,
+      "label_shuffle_control": 0.5,
+      "n": 212
+    },
+    "values_only": {
+      "probe": "values_only",
+      "auroc": 1.0,
+      "sd": 0.0,
+      "label_shuffle_control": 0.4531,
+      "n": 212
+    },
+    "values_plus_missingness": {
+      "probe": "values_plus_missingness",
+      "auroc": 0.9986,
+      "sd": 0.0027,
+      "label_shuffle_control": 0.452,
+      "n": 212
+    }
+  }
+}

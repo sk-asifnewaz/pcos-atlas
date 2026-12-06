@@ -1,0 +1,27 @@
+{
+  "title": "PCOS-ATLAS: a provenance-verified, de-duplicated harmonised PCOS corpus and transfer benchmark",
+  "description": "<p>A harmonised corpus and leave-one-collection-out transfer benchmark built from 33 publicly available PCOS dataset entries.</p><p><b>Result.</b> The 33 entries resolve to 27 distinct collections: 23 carry a PCOS label, 21 remain content-clean, and 17 survive content audit. Four tabular collections pass all six inclusion rules and form a 1,267-record binary-label core across three countries (362 positive, 28.6%); a leave-one-collection-out transfer benchmark reaches a mean AUROC of 0.638, against within-dataset accuracies above 95% reported in the literature.</p><p><b>Data release.</b> Source data are released only where the licence permits it: row-level tables for Kottarathil (CC BY-NC-SA 4.0), Chaabouni (CC BY 4.0), Gawron (CC0 1.0), Sahil Koli (CC0), and Kurdistan (CC BY 4.0); deduplicated image manifests for Borna, researchworks, Busakorn, VanessaS, and impro_yvqsf. hasaanrana (licence unspecified) is loader-only; the multimodal dataset (licence unknown) is not redistributed.</p><p><b>Contents.</b> Released row-level tables and image manifests, harmonisation and verification code, source manifest with SHA-256 hashes, the 33-entry exclusion catalogue, the duplicate registry, leave-one-collection-out split definitions, the baseline, TableS1, the per-modality audit tables, per-file hashes, and the audit and figure-generation scripts. <code>fetch.py</code> verifies each source against the recorded SHA-256; <code>build_harmonized.py</code> regenerates the core tables and baseline; the audit scripts regenerate TableS1 and the figures.</p>",
+  "creators": [
+    { "name": "Newaz, Sk. Md. Asif" },
+    { "name": "Naboni, Shraboni Biswas" },
+    { "name": "Islam, Fahima" }
+  ],
+  "license": "CC-BY-NC-SA-4.0",
+  "upload_type": "software",
+  "access_right": "open",
+  "version": "1.2.0",
+  "publication_date": "2026-12-06",
+  "language": "eng",
+  "keywords": [
+    "polycystic ovary syndrome",
+    "PCOS",
+    "dataset audit",
+    "data provenance",
+    "dataset redundancy",
+    "shortcut learning",
+    "label leakage",
+    "benchmark",
+    "transfer learning"
+  ],
+  "notes": "The source datasets retain their original licences. Kottarathil (CC BY-NC-SA 4.0), Chaabouni (CC BY 4.0), Gawron (CC0 1.0), Sahil Koli (CC0), hasaanrana (unspecified, not redistributed), Kurdistan (CC BY 4.0). Cite each source collection when using this corpus. The Kottarathil rows carry CC BY-NC-SA 4.0, so any harmonised derivative that includes them must carry the same non-commercial ShareAlike licence."
+}

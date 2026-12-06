@@ -1,0 +1,11 @@
+dataset,type,n_images,n_corrupt,n_splits,splits,n_unique_after_dedup,n_within_dup_excess,pct_within_dup,n_cross_split_pairs,n_cross_split_imgs,pct_cross_split_overlap,n_label_rows,n_orphan_label_rows,n_images_without_label,n_label_files,n_boxes,n_polygons,n_malformed,class_ids
+Anagha_Choudhari,classification_with_splits,3856,30,2,test;train,3856,0,0.0,2577,3845,99.71,,,,,,,,
+ibadeus,classification_no_splits,11784,0,1,default,2454,9330,79.18,0,0,0.0,,,,,,,,
+PCOSGen_train,single_images_folder,3200,0,1,default,1760,1440,45.0,0,0,0.0,3201.0,1.0,0.0,,,,,
+PCOSGen_test,single_images_folder,1468,0,1,default,903,565,38.49,0,0,0.0,1468.0,0.0,0.0,,,,,
+Shweta_2000,classification_no_splits,1987,0,1,default,1755,232,11.68,0,0,0.0,,,,,,,,
+researchworks,detection,5437,0,3,test;train;valid,5256,181,3.33,187,330,6.07,,,,5437.0,5437.0,0.0,0.0,0;1
+Busakorn,detection,954,0,3,test;train;valid,411,543,56.92,15,17,1.78,,,,954.0,1104.0,0.0,0.0,0;1
+VanessaS,detection,1363,0,3,test;train;valid,1181,182,13.35,1088,450,33.02,,,,1363.0,1363.0,0.0,0.0,0;1
+impro_yvqsf,detection,302,0,3,test;train;valid,297,5,1.66,9,16,5.3,,,,302.0,1715.0,1183.0,0.0,0;1
+Borna,classification_no_splits,301,0,1,default,295,6,1.99,0,0,0.0,,,,,,,,

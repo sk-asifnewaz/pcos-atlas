@@ -1,0 +1,85 @@
+{
+  "row": {
+    "dataset": "BORAN_TOKTAY",
+    "n_images": 1924,
+    "n_corrupt": 0,
+    "n_unique_after_dedup": 1775,
+    "n_within_dup_excess": 149,
+    "pct_within_dup": 7.74,
+    "n_cross_split_pairs": 74,
+    "metadata_only_auroc": 1.0,
+    "metadata_only_auroc_sd": 0.0,
+    "top_single_feature": "width",
+    "top_single_auroc": 1.0,
+    "max_pct_cross_dataset_overlap": 100.0,
+    "verdict": "shortcut_flagged",
+    "label_note": "label semantics inverted vs rest of atlas: 0=infected, 1=notinfected"
+  },
+  "single_feature_auroc": {
+    "width": 1.0,
+    "height": 1.0,
+    "aspect_ratio": 1.0,
+    "file_size_kb": 0.9889,
+    "mean_r": 0.8791,
+    "mean_g": 0.8781,
+    "mean_b": 0.8906,
+    "std_brightness": 0.9504,
+    "corner_mean": 0.9043,
+    "corner_minus_center": 0.9496
+  },
+  "cross_dataset_pct": {
+    "Anagha_Choudhari": 100.0,
+    "Borna": 0.0,
+    "Busakorn": 1.98,
+    "ibadeus": 62.16,
+    "impro_yvqsf": 10.86,
+    "PCOSGen_test": 5.56,
+    "PCOSGen_train": 8.0,
+    "researchworks": 36.75,
+    "Shweta_2000": 99.95,
+    "VanessaS": 0.42
+  },
+  "sample_within_groups": [
+    [
+      "train::2",
+      "train::880"
+    ],
+    [
+      "train::431",
+      "train::6"
+    ],
+    [
+      "train::1423",
+      "train::9"
+    ],
+    [
+      "train::12",
+      "train::142"
+    ],
+    [
+      "train::19",
+      "train::717"
+    ],
+    [
+      "train::20",
+      "train::567"
+    ],
+    [
+      "train::23",
+      "train::595",
+      "train::972"
+    ],
+    [
+      "train::1059",
+      "train::26"
+    ],
+    [
+      "train::1314",
+      "train::35"
+    ],
+    [
+      "train::160",
+      "train::37"
+    ]
+  ]
+}

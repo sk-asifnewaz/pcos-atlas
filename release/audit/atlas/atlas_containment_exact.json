@@ -1,0 +1,74 @@
+{
+  "PCOSGen_train|PCOSGen_test": {
+    "pct_a_exact": 22.03,
+    "pct_b_exact": 32.15,
+    "n_a": 3200,
+    "n_b": 1468
+  },
+  "researchworks|Busakorn": {
+    "pct_a_exact": 0.07,
+    "pct_b_exact": 0.94,
+    "n_a": 5437,
+    "n_b": 954
+  },
+  "researchworks|VanessaS": {
+    "pct_a_exact": 0.0,
+    "pct_b_exact": 0.0,
+    "n_a": 5437,
+    "n_b": 1363
+  },
+  "researchworks|impro_yvqsf": {
+    "pct_a_exact": 0.09,
+    "pct_b_exact": 1.66,
+    "n_a": 5437,
+    "n_b": 302
+  },
+  "Busakorn|VanessaS": {
+    "pct_a_exact": 0.0,
+    "pct_b_exact": 0.0,
+    "n_a": 954,
+    "n_b": 1363
+  },
+  "Busakorn|impro_yvqsf": {
+    "pct_a_exact": 0.0,
+    "pct_b_exact": 0.0,
+    "n_a": 954,
+    "n_b": 302
+  },
+  "VanessaS|impro_yvqsf": {
+    "pct_a_exact": 0.0,
+    "pct_b_exact": 0.0,
+    "n_a": 1363,
+    "n_b": 302
+  },
+  "Anagha_Choudhari|Shweta_2000": {
+    "pct_a_exact": 99.97,
+    "pct_b_exact": 97.28,
+    "n_a": 3846,
+    "n_b": 1987
+  },
+  "Anagha_Choudhari|Borna": {
+    "pct_a_exact": 0.0,
+    "pct_b_exact": 0.0,
+    "n_a": 3846,
+    "n_b": 301
+  },
+  "Shweta_2000|Borna": {
+    "pct_a_exact": 0.0,
+    "pct_b_exact": 0.0,
+    "n_a": 1987,
+    "n_b": 301
+  },
+  "BORAN_TOKTAY|Anagha_Choudhari": {
+    "pct_a_exact": 100.0,
+    "pct_b_exact": 100.0,
+    "n_a": 1924,
+    "n_b": 3846
+  },
+  "BORAN_TOKTAY|Shweta_2000": {
+    "pct_a_exact": 99.95,
+    "pct_b_exact": 97.28,
+    "n_a": 1924,
+    "n_b": 1987
+  }
+}

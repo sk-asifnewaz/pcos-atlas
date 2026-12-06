@@ -1,0 +1,46 @@
+{
+  "PCOSGen_train": {
+    "n_mapped": 3200,
+    "class_balance": {
+      "0": 2838,
+      "1": 362
+    },
+    "probe": {
+      "geometry": {
+        "auroc": 0.767,
+        "sd": 0.0247
+      },
+      "intensity": {
+        "auroc": 0.8784,
+        "sd": 0.0262
+      },
+      "combined": {
+        "auroc": 0.8887,
+        "sd": 0.0164
+      }
+    },
+    "label_column": "Class label (whether polycsytic ovary is visible or not visible)"
+  },
+  "PCOSGen_test": {
+    "n_mapped": 1468,
+    "class_balance": {
+      "0": 919,
+      "1": 549
+    },
+    "probe": {
+      "geometry": {
+        "auroc": 0.703,
+        "sd": 0.0296
+      },
+      "intensity": {
+        "auroc": 0.9168,
+        "sd": 0.0078
+      },
+      "combined": {
+        "auroc": 0.9352,
+        "sd": 0.0107
+      }
+    },
+    "label_column": "Class label (whether polycsytic ovary is visible or not visible)"
+  }
+}

@@ -1,0 +1,11 @@
+dataset_a,dataset_b,family,n_a,n_b,n_a_matched,n_b_matched,pct_a_matched,pct_b_matched,verdict,pct_a_exact,pct_b_exact,pct_a_permissive,pct_b_permissive
+PCOSGen_train,PCOSGen_test,PCOSGen,3200,1468,1551,929,22.03,32.15,partial_overlap,22.03,32.15,48.47,63.28
+researchworks,Busakorn,detection,5437,954,39,73,0.07,0.94,partial_overlap,0.07,0.94,0.72,7.65
+researchworks,VanessaS,detection,5437,1363,2,2,0.0,0.0,negligible,0.0,0.0,0.04,0.15
+researchworks,impro_yvqsf,detection,5437,302,55,54,0.09,1.66,partial_overlap,0.09,1.66,1.01,17.88
+Busakorn,VanessaS,detection,954,1363,0,0,0.0,0.0,negligible,0.0,0.0,0.0,0.0
+Busakorn,impro_yvqsf,detection,954,302,15,5,0.0,0.0,negligible,0.0,0.0,1.57,1.66
+VanessaS,impro_yvqsf,detection,1363,302,1,1,0.0,0.0,negligible,0.0,0.0,0.07,0.33
+Anagha_Choudhari,Shweta_2000,classification,3846,1987,3845,1933,99.97,97.28,duplicate_subset,99.97,97.28,99.97,97.28
+Anagha_Choudhari,Borna,classification,3846,301,0,0,0.0,0.0,negligible,0.0,0.0,0.0,0.0
+Shweta_2000,Borna,classification,1987,301,0,0,0.0,0.0,negligible,0.0,0.0,0.0,0.0

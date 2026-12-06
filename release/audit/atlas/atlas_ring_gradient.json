@@ -1,0 +1,18 @@
+{
+  "inscribed": {
+    "full": 0.977,
+    "ring@0": 0.9103,
+    "ring@2": 0.9151,
+    "ring@4": 0.9243,
+    "ring@8": 0.9216,
+    "outer13_removed": 0.8789
+  },
+  "central80": {
+    "full": 0.9794,
+    "ring@0": 0.9379,
+    "ring@2": 0.9311,
+    "ring@4": 0.9179,
+    "ring@8": 0.9163,
+    "outer13_removed": 0.8764
+  }
+}

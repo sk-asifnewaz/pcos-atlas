@@ -1,0 +1,894 @@
+{
+  "shared_columns": [
+    [
+      "Patient File No.",
+      "Patient File No."
+    ],
+    [
+      "PCOS (Y/N)",
+      "PCOS (Y/N)"
+    ],
+    [
+      "Age (yrs)",
+      " Age (yrs)"
+    ],
+    [
+      "Weight (Kg)",
+      "Weight (Kg)"
+    ],
+    [
+      "Height(Cm)",
+      "Height(Cm) "
+    ],
+    [
+      "BMI",
+      "BMI"
+    ],
+    [
+      "Blood Group",
+      "Blood Group"
+    ],
+    [
+      "Pulse rate(bpm)",
+      "Pulse rate(bpm) "
+    ],
+    [
+      "RR (breaths/min)",
+      "RR (breaths/min)"
+    ],
+    [
+      "Hb(g/dl)",
+      "Hb(g/dl)"
+    ],
+    [
+      "Cycle(R/I)",
+      "Cycle(R/I)"
+    ],
+    [
+      "Cycle length(days)",
+      "Cycle length(days)"
+    ],
+    [
+      "Marraige Status (Yrs)",
+      "Marraige Status (Yrs)"
+    ],
+    [
+      "Pregnant(Y/N)",
+      "Pregnant(Y/N)"
+    ],
+    [
+      "I   beta-HCG(mIU/mL)",
+      "  I   beta-HCG(mIU/mL)"
+    ],
+    [
+      "II    beta-HCG(mIU/mL)",
+      "II    beta-HCG(mIU/mL)"
+    ],
+    [
+      "FSH(mIU/mL)",
+      "FSH(mIU/mL)"
+    ],
+    [
+      "LH(mIU/mL)",
+      "LH(mIU/mL)"
+    ],
+    [
+      "FSH/LH",
+      "FSH/LH"
+    ],
+    [
+      "Hip(inch)",
+      "Hip(inch)"
+    ],
+    [
+      "Waist(inch)",
+      "Waist(inch)"
+    ],
+    [
+      "Waist:Hip Ratio",
+      "Waist:Hip Ratio"
+    ],
+    [
+      "TSH (mIU/L)",
+      "TSH (mIU/L)"
+    ],
+    [
+      "AMH(ng/mL)",
+      "AMH(ng/mL)"
+    ],
+    [
+      "PRL(ng/mL)",
+      "PRL(ng/mL)"
+    ],
+    [
+      "Vit D3 (ng/mL)",
+      "Vit D3 (ng/mL)"
+    ],
+    [
+      "PRG(ng/mL)",
+      "PRG(ng/mL)"
+    ],
+    [
+      "RBS(mg/dl)",
+      "RBS(mg/dl)"
+    ],
+    [
+      "Weight gain(Y/N)",
+      "Weight gain(Y/N)"
+    ],
+    [
+      "hair growth(Y/N)",
+      "hair growth(Y/N)"
+    ],
+    [
+      "Skin darkening (Y/N)",
+      "Skin darkening (Y/N)"
+    ],
+    [
+      "Hair loss(Y/N)",
+      "Hair loss(Y/N)"
+    ],
+    [
+      "Pimples(Y/N)",
+      "Pimples(Y/N)"
+    ],
+    [
+      "Fast food (Y/N)",
+      "Fast food (Y/N)"
+    ],
+    [
+      "Reg.Exercise(Y/N)",
+      "Reg.Exercise(Y/N)"
+    ],
+    [
+      "BP _Systolic (mmHg)",
+      "BP _Systolic (mmHg)"
+    ],
+    [
+      "BP _Diastolic (mmHg)",
+      "BP _Diastolic (mmHg)"
+    ],
+    [
+      "Follicle No. (L)",
+      "Follicle No. (L)"
+    ],
+    [
+      "Follicle No. (R)",
+      "Follicle No. (R)"
+    ],
+    [
+      "Avg. F size (L) (mm)",
+      "Avg. F size (L) (mm)"
+    ],
+    [
+      "Avg. F size (R) (mm)",
+      "Avg. F size (R) (mm)"
+    ],
+    [
+      "Endometrium (mm)",
+      "Endometrium (mm)"
+    ]
+  ],
+  "plausibility": {
+    "multimodal_a": {
+      "n_columns_checked": 20,
+      "n_columns_flagged": 8,
+      "n_values_out_of_range": 16839,
+      "flags": {
+        "FSH(mIU/mL)": {
+          "expected_range": [
+            0.1,
+            200
+          ],
+          "n_below": 0,
+          "n_above": 694,
+          "min_observed": 0.21,
+          "max_observed": 1006.06
+        },
+        "LH(mIU/mL)": {
+          "expected_range": [
+            0.01,
+            200
+          ],
+          "n_below": 0,
+          "n_above": 180,
+          "min_observed": 0.02,
+          "max_observed": 697.08
+        },
+        "FSH/LH": {
+          "expected_range": [
+            0.05,
+            20
+          ],
+          "n_below": 644,
+          "n_above": 1813,
+          "min_observed": 0.0,
+          "max_observed": 34182.5
+        },
+        "Hip(inch)": {
+          "expected_range": [
+            60,
+            200
+          ],
+          "n_below": 4333,
+          "n_above": 0,
+          "min_observed": 26.0,
+          "max_observed": 48.0
+        },
+        "Waist(inch)": {
+          "expected_range": [
+            40,
+            200
+          ],
+          "n_below": 4048,
+          "n_above": 0,
+          "min_observed": 24.0,
+          "max_observed": 47.0
+        },
+        "Waist:Hip Ratio": {
+          "expected_range": [
+            0.3,
+            1.5
+          ],
+          "n_below": 0,
+          "n_above": 1,
+          "min_observed": 0.51,
+          "max_observed": 1.54
+        },
+        "Vit D3 (ng/mL)": {
+          "expected_range": [
+            0,
+            150
+          ],
+          "n_below": 0,
+          "n_above": 793,
+          "min_observed": 0.0,
+          "max_observed": 2166.95
+        },
+        "Weight gain(Y/N)": {
+          "expected_range": [
+            25,
+            200
+          ],
+          "n_below": 4333,
+          "n_above": 0,
+          "min_observed": 0.0,
+          "max_observed": 1.0
+        }
+      },
+      "n_columns_flagged_excl_false_positives": 5,
+      "n_values_out_of_range_excl_false_positives": 4125
+    },
+    "multimodal_b": {
+      "n_columns_checked": 20,
+      "n_columns_flagged": 8,
+      "n_values_out_of_range": 21955,
+      "flags": {
+        "FSH(mIU/mL)": {
+          "expected_range": [
+            0.1,
+            200
+          ],
+          "n_below": 0,
+          "n_above": 824,
+          "min_observed": 0.21,
+          "max_observed": 980.78
+        },
+        "LH(mIU/mL)": {
+          "expected_range": [
+            0.01,
+            200
+          ],
+          "n_below": 0,
+          "n_above": 250,
+          "min_observed": 0.02,
+          "max_observed": 569.93
+        },
+        "FSH/LH": {
+          "expected_range": [
+            0.05,
+            20
+          ],
+          "n_below": 872,
+          "n_above": 2353,
+          "min_observed": 0.0,
+          "max_observed": 40085.5
+        },
+        "Hip(inch)": {
+          "expected_range": [
+            60,
+            200
+          ],
+          "n_below": 5667,
+          "n_above": 0,
+          "min_observed": 26.0,
+          "max_observed": 48.0
+        },
+        "Waist(inch)": {
+          "expected_range": [
+            40,
+            200
+          ],
+          "n_below": 5303,
+          "n_above": 0,
+          "min_observed": 24.0,
+          "max_observed": 47.0
+        },
+        "Waist:Hip Ratio": {
+          "expected_range": [
+            0.3,
+            1.5
+          ],
+          "n_below": 0,
+          "n_above": 1,
+          "min_observed": 0.5,
+          "max_observed": 1.63
+        },
+        "Vit D3 (ng/mL)": {
+          "expected_range": [
+            0,
+            150
+          ],
+          "n_below": 0,
+          "n_above": 1018,
+          "min_observed": 0.0,
+          "max_observed": 2143.3
+        },
+        "Weight gain(Y/N)": {
+          "expected_range": [
+            25,
+            200
+          ],
+          "n_below": 5667,
+          "n_above": 0,
+          "min_observed": 0.0,
+          "max_observed": 1.0
+        }
+      },
+      "n_columns_flagged_excl_false_positives": 5,
+      "n_values_out_of_range_excl_false_positives": 5318
+    },
+    "kottarathil": {
+      "n_columns_checked": 19,
+      "n_columns_flagged": 8,
+      "n_values_out_of_range": 1610,
+      "flags": {
+        "FSH(mIU/mL)": {
+          "expected_range": [
+            0.1,
+            200
+          ],
+          "n_below": 0,
+          "n_above": 1,
+          "min_observed": 0.21,
+          "max_observed": 5052.0
+        },
+        "LH(mIU/mL)": {
+          "expected_range": [
+            0.01,
+            200
+          ],
+          "n_below": 0,
+          "n_above": 1,
+          "min_observed": 0.02,
+          "max_observed": 2018.0
+        },
+        "FSH/LH": {
+          "expected_range": [
+            0.05,
+            20
+          ],
+          "n_below": 1,
+          "n_above": 13,
+          "min_observed": 0.002145688801,
+          "max_observed": 1372.826087
+        },
+        "Hip(inch)": {
+          "expected_range": [
+            60,
+            200
+          ],
+          "n_below": 541,
+          "n_above": 0,
+          "min_observed": 26.0,
+          "max_observed": 48.0
+        },
+        "Waist(inch)": {
+          "expected_range": [
+            40,
+            200
+          ],
+          "n_below": 509,
+          "n_above": 0,
+          "min_observed": 24.0,
+          "max_observed": 47.0
+        },
+        "Vit D3 (ng/mL)": {
+          "expected_range": [
+            0,
+            150
+          ],
+          "n_below": 0,
+          "n_above": 2,
+          "min_observed": 0.0,
+          "max_observed": 6014.66
+        },
+        "PRG(ng/mL)": {
+          "expected_range": [
+            0,
+            50
+          ],
+          "n_below": 0,
+          "n_above": 1,
+          "min_observed": 0.047,
+          "max_observed": 85.0
+        },
+        "Weight gain(Y/N)": {
+          "expected_range": [
+            25,
+            200
+          ],
+          "n_below": 541,
+          "n_above": 0,
+          "min_observed": 0.0,
+          "max_observed": 1.0
+        }
+      },
+      "n_columns_flagged_excl_false_positives": 5,
+      "n_values_out_of_range_excl_false_positives": 19
+    }
+  },
+  "hormone_summary": {
+    "I   beta-HCG(mIU/mL)": {
+      "multimodal_a": {
+        "mean": 1682.841255481191,
+        "max": 13172.19,
+        "min": 1.3
+      },
+      "multimodal_b": {
+        "mean": 1677.4005611434618,
+        "max": 13567.26,
+        "min": 1.3
+      },
+      "kottarathil": {
+        "mean": 664.5492347504621,
+        "max": 32460.97,
+        "min": 1.3
+      }
+    },
+    "II    beta-HCG(mIU/mL)": {
+      "multimodal_a": {
+        "mean": 756.9865266558966,
+        "max": 6012.81,
+        "min": 0.99
+      },
+      "multimodal_b": {
+        "mean": 761.982641609317,
+        "max": 6874.65,
+        "min": 0.99
+      },
+      "kottarathil": {
+        "mean": 238.67047962962968,
+        "max": 25000.0,
+        "min": 0.99
+      }
+    },
+    "FSH(mIU/mL)": {
+      "multimodal_a": {
+        "mean": 74.63360027694438,
+        "max": 1006.06,
+        "min": 0.21
+      },
+      "multimodal_b": {
+        "mean": 70.82577907181931,
+        "max": 980.78,
+        "min": 0.21
+      },
+      "kottarathil": {
+        "mean": 14.601831792975974,
+        "max": 5052.0,
+        "min": 0.21
+      }
+    },
+    "LH(mIU/mL)": {
+      "multimodal_a": {
+        "mean": 27.91163627971382,
+        "max": 697.08,
+        "min": 0.02
+      },
+      "multimodal_b": {
+        "mean": 28.314212105170288,
+        "max": 569.93,
+        "min": 0.02
+      },
+      "kottarathil": {
+        "mean": 6.469918669131238,
+        "max": 2018.0,
+        "min": 0.02
+      }
+    },
+    "FSH/LH": {
+      "multimodal_a": {
+        "mean": 493.3127071313178,
+        "max": 34182.5,
+        "min": 0.0
+      },
+      "multimodal_b": {
+        "mean": 553.4737303688019,
+        "max": 40085.5,
+        "min": 0.0
+      },
+      "kottarathil": {
+        "mean": 6.904830820488356,
+        "max": 1372.826087,
+        "min": 0.002145688801
+      }
+    }
+  },
+  "ks_tests": {
+    "Age (yrs)": {
+      "ks": 0.03801719038817003,
+      "p": 0.43708772314290323
+    },
+    "Weight (Kg)": {
+      "ks": 0.08045582255083183,
+      "p": 0.0024444612390842084
+    },
+    "Height(Cm)": {
+      "ks": 0.08769648798521257,
+      "p": 0.0006947536622634393
+    },
+    "BMI": {
+      "ks": 0.04616839186691302,
+      "p": 0.216877287304511
+    },
+    "Blood Group": {
+      "ks": 0.01064898336414044,
+      "p": 0.9999999788612669
+    },
+    "Pulse rate(bpm)": {
+      "ks": 0.2311972273567467,
+      "p": 1.3655479297180011e-24
+    },
+    "RR (breaths/min)": {
+      "ks": 0.20150536044362288,
+      "p": 9.71668122873314e-19
+    },
+    "Hb(g/dl)": {
+      "ks": 0.12609537892791134,
+      "p": 1.424402522650595e-07
+    },
+    "Cycle(R/I)": {
+      "ks": 0.025387245841035133,
+      "p": 0.8863816753808101
+    },
+    "Cycle length(days)": {
+      "ks": 0.017213678373382613,
+      "p": 0.9974481028565416
+    },
+    "Marraige Status (Yrs)": {
+      "ks": 0.11049629629629631,
+      "p": 6.645454351557298e-06
+    },
+    "Pregnant(Y/N)": {
+      "ks": 0.00427634011090583,
+      "p": 1.0
+    },
+    "I   beta-HCG(mIU/mL)": {
+      "ks": 0.41705157116451014,
+      "p": 3.404462317629356e-81
+    },
+    "II    beta-HCG(mIU/mL)": {
+      "ks": 0.4474481481481482,
+      "p": 7.793997736672507e-94
+    },
+    "FSH(mIU/mL)": {
+      "ks": 0.37825157116451014,
+      "p": 2.2208067127708181e-66
+    },
+    "LH(mIU/mL)": {
+      "ks": 0.25680314232902035,
+      "p": 2.5806558003476183e-30
+    },
+    "FSH/LH": {
+      "ks": 0.4517018484288355,
+      "p": 7.056404003984154e-96
+    },
+    "Hip(inch)": {
+      "ks": 0.05283382624768951,
+      "p": 0.10972708659285836
+    },
+    "Waist(inch)": {
+      "ks": 0.05662125693160813,
+      "p": 0.07149140206648195
+    },
+    "Waist:Hip Ratio": {
+      "ks": 0.27587356746765246,
+      "p": 5.436129450592937e-35
+    },
+    "TSH (mIU/L)": {
+      "ks": 0.22406728280961183,
+      "p": 4.1383240705361194e-23
+    },
+    "AMH(ng/mL)": {
+      "ks": 0.16674074074074074,
+      "p": 6.451962045038821e-13
+    },
+    "PRL(ng/mL)": {
+      "ks": 0.10469168207024027,
+      "p": 2.3652288920582103e-05
+    },
+    "Vit D3 (ng/mL)": {
+      "ks": 0.19960628465804067,
+      "p": 2.1553521993324635e-18
+    },
+    "PRG(ng/mL)": {
+      "ks": 0.3379704251386322,
+      "p": 9.81876298238277e-53
+    },
+    "RBS(mg/dl)": {
+      "ks": 0.20949981515711635,
+      "p": 3.1187547693773614e-20
+    },
+    "Weight gain(Y/N)": {
+      "ks": 0.02612051756007394,
+      "p": 0.8652469392345326
+    },
+    "hair growth(Y/N)": {
+      "ks": 0.03133253234750455,
+      "p": 0.6821145618142099
+    },
+    "Skin darkening (Y/N)": {
+      "ks": 0.03716081330868759,
+      "p": 0.46610672609928894
+    },
+    "Hair loss(Y/N)": {
+      "ks": 0.015734935304990816,
+      "p": 0.9993819375567892
+    },
+    "Pimples(Y/N)": {
+      "ks": 0.017866358595194087,
+      "p": 0.9957318573345536
+    },
+    "Fast food (Y/N)": {
+      "ks": 0.02198518518518522,
+      "p": 0.9606067059303824
+    },
+    "Reg.Exercise(Y/N)": {
+      "ks": 0.003910536044362201,
+      "p": 1.0
+    },
+    "BP _Systolic (mmHg)": {
+      "ks": 0.2811632162661737,
+      "p": 2.371944868772583e-36
+    },
+    "BP _Diastolic (mmHg)": {
+      "ks": 0.39330295748613686,
+      "p": 6.29195864384007e-72
+    },
+    "Follicle No. (L)": {
+      "ks": 0.05672975970425137,
+      "p": 0.07058962851176458
+    },
+    "Follicle No. (R)": {
+      "ks": 0.06569463955637705,
+      "p": 0.02270938946898997
+    },
+    "Avg. F size (L) (mm)": {
+      "ks": 0.08638724584103513,
+      "p": 0.000879231635234921
+    },
+    "Avg. F size (R) (mm)": {
+      "ks": 0.11373234750462113,
+      "p": 3.0670989510824395e-06
+    },
+    "Endometrium (mm)": {
+      "ks": 0.07772809611829934,
+      "p": 0.003817701681176816
+    }
+  },
+  "matched_columns": [
+    "Age (yrs)",
+    "BMI",
+    "Blood Group",
+    "Cycle(R/I)",
+    "Cycle length(days)",
+    "Pregnant(Y/N)",
+    "Hip(inch)",
+    "Waist(inch)",
+    "Weight gain(Y/N)",
+    "hair growth(Y/N)",
+    "Skin darkening (Y/N)",
+    "Hair loss(Y/N)",
+    "Pimples(Y/N)",
+    "Fast food (Y/N)",
+    "Reg.Exercise(Y/N)",
+    "Follicle No. (L)"
+  ],
+  "binary_matched": [
+    "Pregnant(Y/N)",
+    "Weight gain(Y/N)",
+    "hair growth(Y/N)",
+    "Skin darkening (Y/N)",
+    "Hair loss(Y/N)",
+    "Pimples(Y/N)",
+    "Fast food (Y/N)",
+    "Reg.Exercise(Y/N)"
+  ],
+  "distance_results": {
+    "matched_incl_categorical_codes": {
+      "mean_nn_distance_mm": 2.7517882299023926,
+      "mean_nn_distance_kott_loo": 2.2514933376742152,
+      "ratio_to_self_distance": 1.2222058061894956,
+      "fraction_closer_than_kott_median_nn": 0.264,
+      "midpoint_ratio_mm": 0.8878022935163066,
+      "midpoint_ratio_kott_self": 0.8755799302103348,
+      "median_kott_loo_nn": 2.3110328990869626,
+      "columns_used": [
+        "Age (yrs)",
+        "BMI",
+        "Blood Group",
+        "Cycle(R/I)",
+        "Cycle length(days)",
+        "Pregnant(Y/N)",
+        "Hip(inch)",
+        "Waist(inch)",
+        "Weight gain(Y/N)",
+        "hair growth(Y/N)",
+        "Skin darkening (Y/N)",
+        "Hair loss(Y/N)",
+        "Pimples(Y/N)",
+        "Fast food (Y/N)",
+        "Reg.Exercise(Y/N)",
+        "Follicle No. (L)"
+      ]
+    },
+    "matched_drop_categorical_codes": {
+      "mean_nn_distance_mm": 2.350495971292828,
+      "mean_nn_distance_kott_loo": 1.8816828224687823,
+      "ratio_to_self_distance": 1.2491456813157062,
+      "fraction_closer_than_kott_median_nn": 0.2546,
+      "midpoint_ratio_mm": 0.9039431852479207,
+      "midpoint_ratio_kott_self": 0.8975929791972633,
+      "median_kott_loo_nn": 1.839098695727645,
+      "columns_used": [
+        "Age (yrs)",
+        "BMI",
+        "Cycle length(days)",
+        "Pregnant(Y/N)",
+        "Hip(inch)",
+        "Waist(inch)",
+        "Weight gain(Y/N)",
+        "hair growth(Y/N)",
+        "Skin darkening (Y/N)",
+        "Hair loss(Y/N)",
+        "Pimples(Y/N)",
+        "Fast food (Y/N)",
+        "Reg.Exercise(Y/N)",
+        "Follicle No. (L)"
+      ]
+    },
+    "all_numeric_incl_categorical_codes": {
+      "mean_nn_distance_mm": 12.594249524686843,
+      "mean_nn_distance_kott_loo": 4.787490721088959,
+      "ratio_to_self_distance": 2.6306577408513836,
+      "fraction_closer_than_kott_median_nn": 0.0622,
+      "midpoint_ratio_mm": 0.9114518410657056,
+      "midpoint_ratio_kott_self": 0.8628899832704406,
+      "median_kott_loo_nn": 4.544356482790263,
+      "columns_used": [
+        "Age (yrs)",
+        "Weight (Kg)",
+        "Height(Cm)",
+        "BMI",
+        "Blood Group",
+        "Pulse rate(bpm)",
+        "RR (breaths/min)",
+        "Hb(g/dl)",
+        "Cycle(R/I)",
+        "Cycle length(days)",
+        "Marraige Status (Yrs)",
+        "Pregnant(Y/N)",
+        "I   beta-HCG(mIU/mL)",
+        "II    beta-HCG(mIU/mL)",
+        "FSH(mIU/mL)",
+        "LH(mIU/mL)",
+        "FSH/LH",
+        "Hip(inch)",
+        "Waist(inch)",
+        "Waist:Hip Ratio",
+        "TSH (mIU/L)",
+        "AMH(ng/mL)",
+        "PRL(ng/mL)",
+        "Vit D3 (ng/mL)",
+        "PRG(ng/mL)",
+        "RBS(mg/dl)",
+        "Weight gain(Y/N)",
+        "hair growth(Y/N)",
+        "Skin darkening (Y/N)",
+        "Hair loss(Y/N)",
+        "Pimples(Y/N)",
+        "Fast food (Y/N)",
+        "Reg.Exercise(Y/N)",
+        "BP _Systolic (mmHg)",
+        "BP _Diastolic (mmHg)",
+        "Follicle No. (L)",
+        "Follicle No. (R)",
+        "Avg. F size (L) (mm)",
+        "Avg. F size (R) (mm)",
+        "Endometrium (mm)"
+      ]
+    },
+    "all_numeric_drop_categorical_codes": {
+      "mean_nn_distance_mm": 12.391692562978433,
+      "mean_nn_distance_kott_loo": 4.554520515614058,
+      "ratio_to_self_distance": 2.7207457998040736,
+      "fraction_closer_than_kott_median_nn": 0.0617,
+      "midpoint_ratio_mm": 0.9135168233627744,
+      "midpoint_ratio_kott_self": 0.8606513006507961,
+      "median_kott_loo_nn": 4.324256217538538,
+      "columns_used": [
+        "Age (yrs)",
+        "Weight (Kg)",
+        "Height(Cm)",
+        "BMI",
+        "Pulse rate(bpm)",
+        "RR (breaths/min)",
+        "Hb(g/dl)",
+        "Cycle length(days)",
+        "Marraige Status (Yrs)",
+        "Pregnant(Y/N)",
+        "I   beta-HCG(mIU/mL)",
+        "II    beta-HCG(mIU/mL)",
+        "FSH(mIU/mL)",
+        "LH(mIU/mL)",
+        "FSH/LH",
+        "Hip(inch)",
+        "Waist(inch)",
+        "Waist:Hip Ratio",
+        "TSH (mIU/L)",
+        "AMH(ng/mL)",
+        "PRL(ng/mL)",
+        "Vit D3 (ng/mL)",
+        "PRG(ng/mL)",
+        "RBS(mg/dl)",
+        "Weight gain(Y/N)",
+        "hair growth(Y/N)",
+        "Skin darkening (Y/N)",
+        "Hair loss(Y/N)",
+        "Pimples(Y/N)",
+        "Fast food (Y/N)",
+        "Reg.Exercise(Y/N)",
+        "BP _Systolic (mmHg)",
+        "BP _Diastolic (mmHg)",
+        "Follicle No. (L)",
+        "Follicle No. (R)",
+        "Avg. F size (L) (mm)",
+        "Avg. F size (R) (mm)",
+        "Endometrium (mm)"
+      ]
+    }
+  },
+  "split_stats_matched_drop_categorical": {
+    "subset_a": {
+      "mean_nn_distance_mm": 2.3471179882593263,
+      "ratio_to_self_distance": 1.2473504887395899,
+      "fraction_closer_than_kott_median_nn": 0.25455804292637896,
+      "midpoint_ratio_mm": 0.9055858289564762
+    },
+    "subset_b": {
+      "mean_nn_distance_mm": 2.353078784153983,
+      "ratio_to_self_distance": 1.2505182892974096,
+      "fraction_closer_than_kott_median_nn": 0.25463208046585495,
+      "midpoint_ratio_mm": 0.9026872164479963
+    }
+  },
+  "split_upper_all_numeric_drop_categorical": {
+    "subset_a": {
+      "ratio_upper_bound": 2.6093276372976595
+    },
+    "subset_b": {
+      "ratio_upper_bound": 2.805936358854769
+    }
+  }
+}

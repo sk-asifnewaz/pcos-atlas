@@ -1,0 +1,355 @@
+{
+  "Samiksha_Dalvi": {
+    "max_single_feature_auroc": 0.7934,
+    "max_single_feature_name": "Menstrual_Irregularity",
+    "top5": [
+      [
+        "Menstrual_Irregularity",
+        0.7934
+      ],
+      [
+        "BMI",
+        0.7714
+      ],
+      [
+        "Testosterone_Level(ng/dL)",
+        0.6445
+      ],
+      [
+        "Antral_Follicle_Count",
+        0.6354
+      ],
+      [
+        "Age",
+        0.5469
+      ]
+    ],
+    "n_identifier_columns_dropped": 0,
+    "identifier_columns": []
+  },
+  "Ankush_Panday": {
+    "max_single_feature_auroc": 0.5019,
+    "max_single_feature_name": "Age",
+    "top5": [
+      [
+        "Age",
+        0.5019
+      ],
+      [
+        "Lifestyle Score",
+        0.5016
+      ],
+      [
+        "Undiagnosed PCOS Likelihood",
+        0.5011
+      ]
+    ],
+    "n_identifier_columns_dropped": 0,
+    "identifier_columns": []
+  },
+  "Mendiola_Sy": {
+    "max_single_feature_auroc": 0.5693,
+    "max_single_feature_name": "Waist_Hip_Ratio",
+    "top5": [
+      [
+        "Waist_Hip_Ratio",
+        0.5693
+      ],
+      [
+        "Triglycerides_mg_dL",
+        0.5477
+      ],
+      [
+        "Fasting_Insulin_uIU_mL",
+        0.5409
+      ],
+      [
+        "Menstrual_Cycle_Length_days",
+        0.539
+      ],
+      [
+        "Blood_Pressure_Systolic",
+        0.5362
+      ]
+    ],
+    "n_identifier_columns_dropped": 0,
+    "identifier_columns": []
+  },
+  "Kottarathil": {
+    "max_single_feature_auroc": 0.8852,
+    "max_single_feature_name": "Follicle No. (R)",
+    "top5": [
+      [
+        "Follicle No. (R)",
+        0.8852
+      ],
+      [
+        "Follicle No. (L)",
+        0.856
+      ],
+      [
+        "Skin darkening (Y/N)",
+        0.7338
+      ],
+      [
+        "Weight gain(Y/N)",
+        0.7278
+      ],
+      [
+        "hair growth(Y/N)",
+        0.7208
+      ]
+    ],
+    "n_identifier_columns_dropped": 2,
+    "identifier_columns": [
+      "Sl. No",
+      "Patient File No."
+    ]
+  },
+  "hasaanrana": {
+    "max_single_feature_auroc": 0.6886,
+    "max_single_feature_name": "Weight_kg",
+    "top5": [
+      [
+        "Weight_kg",
+        0.6886
+      ],
+      [
+        "Diet_Sweets",
+        0.5783
+      ],
+      [
+        "Diet_Fruits",
+        0.56
+      ],
+      [
+        "Diet_Fried_Food",
+        0.5564
+      ],
+      [
+        "Diet_Multivitamin",
+        0.5497
+      ]
+    ],
+    "n_identifier_columns_dropped": 0,
+    "identifier_columns": []
+  },
+  "Sahil_Koli": {
+    "max_single_feature_auroc": 0.7704,
+    "max_single_feature_name": "Are your periods regular ?",
+    "top5": [
+      [
+        "Are your periods regular ?",
+        0.7704
+      ],
+      [
+        "After how many months do you get your periods?\n(select 1- if every month/regular)",
+        0.7002
+      ],
+      [
+        "Do you have excessive body/facial hair growth ?",
+        0.6697
+      ],
+      [
+        "Are you noticing skin darkening recently?",
+        0.6354
+      ],
+      [
+        "Weight (in Kg)",
+        0.6349
+      ]
+    ],
+    "n_identifier_columns_dropped": 0,
+    "identifier_columns": []
+  },
+  "Saba_Zafar": {
+    "max_single_feature_auroc": 0.9437,
+    "max_single_feature_name": "Serum FSH",
+    "top5": [
+      [
+        "Serum FSH",
+        0.9437
+      ],
+      [
+        "Serum LH",
+        0.9437
+      ],
+      [
+        "Menstrual Irregularity",
+        0.925
+      ],
+      [
+        "Blood Pressure",
+        0.675
+      ],
+      [
+        "Hirutism",
+        0.65
+      ]
+    ],
+    "n_identifier_columns_dropped": 1,
+    "identifier_columns": [
+      "ID"
+    ]
+  },
+  "Chaabouni": {
+    "max_single_feature_auroc": 0.931,
+    "max_single_feature_name": "E2",
+    "top5": [
+      [
+        "E2",
+        0.931
+      ],
+      [
+        "PRL",
+        0.8171
+      ],
+      [
+        "SDHEA",
+        0.7309
+      ],
+      [
+        "LH",
+        0.6832
+      ],
+      [
+        "Testosterone",
+        0.6556
+      ]
+    ],
+    "n_identifier_columns_dropped": 0,
+    "identifier_columns": []
+  },
+  "MD_Abdul_Kaium": {
+    "max_single_feature_auroc": 0.7814,
+    "max_single_feature_name": "BMI(kg/m*m)",
+    "top5": [
+      [
+        "BMI(kg/m*m)",
+        0.7814
+      ],
+      [
+        "Weight(kg)",
+        0.754
+      ],
+      [
+        "Height(m)",
+        0.5384
+      ]
+    ],
+    "n_identifier_columns_dropped": 0,
+    "identifier_columns": []
+  },
+  "Shaurya_Srivastava": {
+    "max_single_feature_auroc": 0.5317,
+    "max_single_feature_name": "Sperm_Count_M_per_mL",
+    "top5": [
+      [
+        "Sperm_Count_M_per_mL",
+        0.5317
+      ],
+      [
+        "Female_BMI",
+        0.5235
+      ],
+      [
+        "Male_BMI",
+        0.5206
+      ],
+      [
+        "Past_Pregnancies",
+        0.5179
+      ],
+      [
+        "Sleep_Quality",
+        0.509
+      ]
+    ],
+    "n_identifier_columns_dropped": 0,
+    "identifier_columns": []
+  },
+  "Puspita": {
+    "max_single_feature_auroc": 0.6491,
+    "max_single_feature_name": "bmi",
+    "top5": [
+      [
+        "bmi",
+        0.6491
+      ],
+      [
+        "age",
+        0.5329
+      ],
+      [
+        "birth_control_use",
+        0.5244
+      ],
+      [
+        "sleep_hours",
+        0.522
+      ],
+      [
+        "caffeine_intake",
+        0.5122
+      ]
+    ],
+    "n_identifier_columns_dropped": 0,
+    "identifier_columns": []
+  },
+  "Lucas_Souza_Soares": {
+    "max_single_feature_auroc": 1.0,
+    "max_single_feature_name": "Antral_Follicle_Count",
+    "top5": [
+      [
+        "Antral_Follicle_Count",
+        1.0
+      ],
+      [
+        "Testosterone_Level(ng/dL)",
+        0.9751
+      ],
+      [
+        "Menstrual_Irregularity",
+        0.9442
+      ],
+      [
+        "Age",
+        0.6681
+      ],
+      [
+        "BMI",
+        0.6578
+      ]
+    ],
+    "n_identifier_columns_dropped": 0,
+    "identifier_columns": []
+  },
+  "Talukder": {
+    "max_single_feature_auroc": 0.9049,
+    "max_single_feature_name": "polycystic_ovaries",
+    "top5": [
+      [
+        "polycystic_ovaries",
+        0.9049
+      ],
+      [
+        "hyperandrogenism",
+        0.8505
+      ],
+      [
+        "number_of_periods",
+        0.835
+      ],
+      [
+        "stress_total",
+        0.7655
+      ],
+      [
+        "dass18",
+        0.7419
+      ]
+    ],
+    "n_identifier_columns_dropped": 0,
+    "identifier_columns": []
+  }
+}

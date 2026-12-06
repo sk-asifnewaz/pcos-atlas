@@ -1,0 +1,141 @@
+{
+  "within": {
+    "Anagha_Choudhari": {
+      "n_matched": 120,
+      "n_unmatched": 120,
+      "ssim_aligned_mean": 0.7165,
+      "ssim_unaligned_mean": 0.7586,
+      "alignment_gain": -0.0421,
+      "ssim_unmatched_mean": 0.1046,
+      "separating_auc_aligned": 0.948,
+      "frac_aligned_below_0.80": 0.375
+    },
+    "Busakorn": {
+      "n_matched": 120,
+      "n_unmatched": 120,
+      "ssim_aligned_mean": 0.523,
+      "ssim_unaligned_mean": 0.9307,
+      "alignment_gain": -0.4077,
+      "ssim_unmatched_mean": 0.0515,
+      "separating_auc_aligned": 0.8462,
+      "frac_aligned_below_0.80": 0.525
+    },
+    "PCOSGen_test": {
+      "n_matched": 120,
+      "n_unmatched": 120,
+      "ssim_aligned_mean": 0.3282,
+      "ssim_unaligned_mean": 0.4772,
+      "alignment_gain": -0.1489,
+      "ssim_unmatched_mean": 0.1209,
+      "separating_auc_aligned": 0.8193,
+      "frac_aligned_below_0.80": 0.925
+    },
+    "PCOSGen_train": {
+      "n_matched": 120,
+      "n_unmatched": 120,
+      "ssim_aligned_mean": 0.2693,
+      "ssim_unaligned_mean": 0.3533,
+      "alignment_gain": -0.0839,
+      "ssim_unmatched_mean": 0.1124,
+      "separating_auc_aligned": 0.8565,
+      "frac_aligned_below_0.80": 0.9833
+    },
+    "Shweta_2000": {
+      "n_matched": 120,
+      "n_unmatched": 120,
+      "ssim_aligned_mean": 0.3007,
+      "ssim_unaligned_mean": 0.4046,
+      "alignment_gain": -0.1039,
+      "ssim_unmatched_mean": 0.1053,
+      "separating_auc_aligned": 0.8883,
+      "frac_aligned_below_0.80": 0.9583
+    },
+    "VanessaS": {
+      "n_matched": 120,
+      "n_unmatched": 120,
+      "ssim_aligned_mean": 0.18,
+      "ssim_unaligned_mean": 0.264,
+      "alignment_gain": -0.084,
+      "ssim_unmatched_mean": 0.0935,
+      "separating_auc_aligned": 0.7202,
+      "frac_aligned_below_0.80": 1.0
+    },
+    "ibadeus": {
+      "n_matched": 120,
+      "n_unmatched": 120,
+      "ssim_aligned_mean": 0.8079,
+      "ssim_unaligned_mean": 0.8266,
+      "alignment_gain": -0.0187,
+      "ssim_unmatched_mean": 0.1127,
+      "separating_auc_aligned": 0.9734,
+      "frac_aligned_below_0.80": 0.2583
+    },
+    "impro_yvqsf": {
+      "n_matched": 9,
+      "n_unmatched": 120,
+      "ssim_aligned_mean": 0.5507,
+      "ssim_unaligned_mean": 0.6381,
+      "alignment_gain": -0.0874,
+      "ssim_unmatched_mean": 0.0991,
+      "separating_auc_aligned": 0.8907,
+      "frac_aligned_below_0.80": 0.5556
+    },
+    "researchworks": {
+      "n_matched": 56,
+      "n_unmatched": 120,
+      "ssim_aligned_mean": 0.2887,
+      "ssim_unaligned_mean": 0.3922,
+      "alignment_gain": -0.1035,
+      "ssim_unmatched_mean": 0.0655,
+      "separating_auc_aligned": 0.9132,
+      "frac_aligned_below_0.80": 0.9286
+    }
+  },
+  "cross": {
+    "Shweta_2000->Anagha_Choudhari": {
+      "n": 120,
+      "ssim_aligned_mean": 0.9932,
+      "ssim_unaligned_mean": 0.9932,
+      "frac_aligned_below_0.80": 0.0083
+    },
+    "Anagha_Choudhari->Shweta_2000": {
+      "n": 120,
+      "ssim_aligned_mean": 0.9932,
+      "ssim_unaligned_mean": 0.9932,
+      "frac_aligned_below_0.80": 0.0083
+    },
+    "ibadeus->Anagha_Choudhari": {
+      "n": 120,
+      "ssim_aligned_mean": 0.7403,
+      "ssim_unaligned_mean": 0.7863,
+      "frac_aligned_below_0.80": 0.3583
+    },
+    "Busakorn->researchworks": {
+      "n": 5,
+      "ssim_aligned_mean": 0.4901,
+      "ssim_unaligned_mean": 0.7395,
+      "frac_aligned_below_0.80": 0.8
+    }
+  },
+  "by_distance": {
+    "0": {
+      "n": 240,
+      "ssim_aligned_mean": 0.9448,
+      "ssim_aligned_p05": 0.8834,
+      "frac_below_0.80": 0.0333
+    },
+    "1-2": {
+      "n": 240,
+      "ssim_aligned_mean": 0.2497,
+      "ssim_aligned_p05": 0.0849,
+      "frac_below_0.80": 1.0
+    },
+    "3-5": {
+      "n": 240,
+      "ssim_aligned_mean": 0.2779,
+      "ssim_aligned_p05": 0.0878,
+      "frac_below_0.80": 1.0
+    }
+  },
+  "threshold_sensitivity": {}
+}

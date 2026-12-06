@@ -1,0 +1,10 @@
+{
+  "n": 3000,
+  "dropped": 0,
+  "full": 0.8677,
+  "full_sd": 0.0253,
+  "ring0": 0.863,
+  "ring0_sd": 0.0273,
+  "interior": 0.8482,
+  "interior_sd": 0.0164
+}

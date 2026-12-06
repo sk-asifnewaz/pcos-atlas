@@ -1,0 +1,2126 @@
+{
+  "Samiksha_Dalvi": {
+    "metadata": {
+      "n_rows": 1000,
+      "n_cols": 6,
+      "target_present": true,
+      "target_dtype": "int64",
+      "target_nunique": 2,
+      "target_value_counts": {
+        "0": 801,
+        "1": 199
+      },
+      "base_rate": 0.801
+    },
+    "duplicates": {
+      "n_exact_duplicate_rows": 0,
+      "pct_exact_duplicate_rows": 0.0
+    },
+    "purity_top20_by_lift": {
+      "Age": {
+        "purity": 0.801,
+        "lift": 0.0,
+        "n_used": 1000
+      },
+      "BMI": {
+        "purity": 0.801,
+        "lift": 0.0,
+        "n_used": 1000
+      },
+      "Menstrual_Irregularity": {
+        "purity": 0.801,
+        "lift": 0.0,
+        "n_used": 1000
+      },
+      "Testosterone_Level(ng/dL)": {
+        "purity": 0.801,
+        "lift": 0.0,
+        "n_used": 1000
+      },
+      "Antral_Follicle_Count": {
+        "purity": 0.801,
+        "lift": 0.0,
+        "n_used": 1000
+      }
+    },
+    "plausibility": {},
+    "synthetic": {
+      "auroc_mean": 0.996,
+      "auroc_std": 0.0019,
+      "n_features": 5,
+      "max_purity_observed": 0.801,
+      "verdict": "high AUROC via real signal (not synthetic)"
+    }
+  },
+  "Ankush_Panday": {
+    "metadata": {
+      "n_rows": 120000,
+      "n_cols": 17,
+      "target_present": true,
+      "target_dtype": "str",
+      "target_nunique": 2,
+      "target_value_counts": {
+        "No": 107405,
+        "Yes": 12595
+      },
+      "base_rate": 0.8950416666666666
+    },
+    "duplicates": {
+      "n_exact_duplicate_rows": 0,
+      "pct_exact_duplicate_rows": 0.0
+    },
+    "purity_top20_by_lift": {
+      "Country": {
+        "purity": 0.895,
+        "lift": 0.0,
+        "n_used": 120000
+      },
+      "Age": {
+        "purity": 0.895,
+        "lift": 0.0,
+        "n_used": 120000
+      },
+      "BMI": {
+        "purity": 0.895,
+        "lift": 0.0,
+        "n_used": 120000
+      },
+      "Menstrual Regularity": {
+        "purity": 0.895,
+        "lift": 0.0,
+        "n_used": 120000
+      },
+      "Hirsutism": {
+        "purity": 0.895,
+        "lift": 0.0,
+        "n_used": 120000
+      },
+      "Acne Severity": {
+        "purity": 0.8951,
+        "lift": 0.0,
+        "n_used": 59915
+      },
+      "Insulin Resistance": {
+        "purity": 0.895,
+        "lift": 0.0,
+        "n_used": 120000
+      },
+      "Lifestyle Score": {
+        "purity": 0.895,
+        "lift": 0.0,
+        "n_used": 120000
+      },
+      "Stress Levels": {
+        "purity": 0.895,
+        "lift": 0.0,
+        "n_used": 120000
+      },
+      "Urban/Rural": {
+        "purity": 0.895,
+        "lift": 0.0,
+        "n_used": 120000
+      },
+      "Socioeconomic Status": {
+        "purity": 0.895,
+        "lift": 0.0,
+        "n_used": 120000
+      },
+      "Fertility Concerns": {
+        "purity": 0.895,
+        "lift": 0.0,
+        "n_used": 120000
+      },
+      "Ethnicity": {
+        "purity": 0.895,
+        "lift": 0.0,
+        "n_used": 120000
+      }
+    },
+    "plausibility": {},
+    "synthetic": {
+      "auroc_mean": 0.4993,
+      "auroc_std": 0.0043,
+      "n_features": 96,
+      "max_purity_observed": 0.8951,
+      "verdict": "not obviously synthetic"
+    }
+  },
+  "Michael_Mendiola_Sy": {
+    "metadata": {
+      "n_rows": 468,
+      "n_cols": 52,
+      "target_present": true,
+      "target_dtype": "int64",
+      "target_nunique": 2,
+      "target_value_counts": {
+        "0": 260,
+        "1": 208
+      },
+      "base_rate": 0.5555555555555556
+    },
+    "duplicates": {
+      "n_exact_duplicate_rows": 0,
+      "pct_exact_duplicate_rows": 0.0
+    },
+    "purity_top20_by_lift": {
+      "Fasting_Glucose_mg_dL": {
+        "purity": 0.609,
+        "lift": 0.0534,
+        "n_used": 468
+      },
+      "Hirsutism_Score_FG": {
+        "purity": 0.5919,
+        "lift": 0.0363,
+        "n_used": 468
+      },
+      "Total_Cholesterol_mg_dL": {
+        "purity": 0.5897,
+        "lift": 0.0342,
+        "n_used": 468
+      },
+      "Progesterone_ng_mL": {
+        "purity": 0.5855,
+        "lift": 0.0299,
+        "n_used": 468
+      },
+      "BMI": {
+        "purity": 0.5833,
+        "lift": 0.0278,
+        "n_used": 468
+      },
+      "Fasting_Insulin_uIU_mL": {
+        "purity": 0.5812,
+        "lift": 0.0256,
+        "n_used": 468
+      },
+      "TSH_uIU_mL": {
+        "purity": 0.5812,
+        "lift": 0.0256,
+        "n_used": 468
+      },
+      "Waist_Hip_Ratio": {
+        "purity": 0.5791,
+        "lift": 0.0235,
+        "n_used": 468
+      },
+      "Hip_Circumference_cm": {
+        "purity": 0.5769,
+        "lift": 0.0214,
+        "n_used": 468
+      },
+      "SHBG_nmol_L": {
+        "purity": 0.5769,
+        "lift": 0.0214,
+        "n_used": 468
+      },
+      "Blood_Pressure_Systolic": {
+        "purity": 0.5748,
+        "lift": 0.0192,
+        "n_used": 468
+      },
+      "LDL_mg_dL": {
+        "purity": 0.5748,
+        "lift": 0.0192,
+        "n_used": 468
+      },
+      "Menstrual_Cycle_Length_days": {
+        "purity": 0.5726,
+        "lift": 0.0171,
+        "n_used": 468
+      },
+      "Blood_Pressure_Diastolic": {
+        "purity": 0.5726,
+        "lift": 0.0171,
+        "n_used": 468
+      },
+      "Sleep_Hours": {
+        "purity": 0.5726,
+        "lift": 0.0171,
+        "n_used": 468
+      },
+      "HOMA_IR": {
+        "purity": 0.5726,
+        "lift": 0.0171,
+        "n_used": 468
+      },
+      "Ovary_Volume_Left_cm3": {
+        "purity": 0.5726,
+        "lift": 0.0171,
+        "n_used": 468
+      },
+      "Ovary_Volume_Right_cm3": {
+        "purity": 0.5726,
+        "lift": 0.0171,
+        "n_used": 468
+      },
+      "AST_U_L": {
+        "purity": 0.5726,
+        "lift": 0.0171,
+        "n_used": 468
+      },
+      "Hemoglobin_g_dL": {
+        "purity": 0.5726,
+        "lift": 0.0171,
+        "n_used": 468
+      }
+    },
+    "plausibility": {
+      "BMI": {
+        "expected_range": [
+          10,
+          70
+        ],
+        "n_below": 1,
+        "n_above": 0,
+        "min_observed": 9.95,
+        "max_observed": 39.34
+      },
+      "LH_mIU_mL": {
+        "expected_range": [
+          0.01,
+          200
+        ],
+        "n_below": 5,
+        "n_above": 0,
+        "min_observed": -8.04,
+        "max_observed": 21.59
+      },
+      "LH_FSH_Ratio": {
+        "expected_range": [
+          0.05,
+          20
+        ],
+        "n_below": 2,
+        "n_above": 0,
+        "min_observed": -0.26,
+        "max_observed": 3.65
+      },
+      "Free_Testosterone_pg_mL": {
+        "expected_range": [
+          0.01,
+          200
+        ],
+        "n_below": 5,
+        "n_above": 0,
+        "min_observed": -1.51,
+        "max_observed": 11.48
+      },
+      "DHEAS_ug_dL": {
+        "expected_range": [
+          0,
+          1000
+        ],
+        "n_below": 5,
+        "n_above": 0,
+        "min_observed": -56.0,
+        "max_observed": 514.0
+      },
+      "Prolactin_ng_mL": {
+        "expected_range": [
+          0,
+          200
+        ],
+        "n_below": 6,
+        "n_above": 0,
+        "min_observed": -5.32,
+        "max_observed": 36.77
+      },
+      "Estradiol_pg_mL": {
+        "expected_range": [
+          0,
+          500
+        ],
+        "n_below": 4,
+        "n_above": 0,
+        "min_observed": -18.6,
+        "max_observed": 132.5
+      },
+      "Progesterone_ng_mL": {
+        "expected_range": [
+          0,
+          50
+        ],
+        "n_below": 19,
+        "n_above": 0,
+        "min_observed": -1.61,
+        "max_observed": 5.03
+      },
+      "SHBG_nmol_L": {
+        "expected_range": [
+          0.1,
+          200
+        ],
+        "n_below": 1,
+        "n_above": 0,
+        "min_observed": -2.2,
+        "max_observed": 93.8
+      },
+      "Fasting_Insulin_uIU_mL": {
+        "expected_range": [
+          0,
+          100
+        ],
+        "n_below": 12,
+        "n_above": 0,
+        "min_observed": -3.76,
+        "max_observed": 36.29
+      },
+      "HOMA_IR": {
+        "expected_range": [
+          0,
+          30
+        ],
+        "n_below": 7,
+        "n_above": 0,
+        "min_observed": -2.02,
+        "max_observed": 8.22
+      },
+      "Triglycerides_mg_dL": {
+        "expected_range": [
+          10,
+          1000
+        ],
+        "n_below": 5,
+        "n_above": 0,
+        "min_observed": -64.0,
+        "max_observed": 305.0
+      },
+      "CRP_mg_L": {
+        "expected_range": [
+          0,
+          100
+        ],
+        "n_below": 37,
+        "n_above": 0,
+        "min_observed": -3.07,
+        "max_observed": 11.28
+      },
+      "ALT_U_L": {
+        "expected_range": [
+          0,
+          200
+        ],
+        "n_below": 4,
+        "n_above": 0,
+        "min_observed": -10.0,
+        "max_observed": 83.0
+      },
+      "AST_U_L": {
+        "expected_range": [
+          0,
+          200
+        ],
+        "n_below": 6,
+        "n_above": 0,
+        "min_observed": -10.0,
+        "max_observed": 76.0
+      },
+      "TSH_uIU_mL": {
+        "expected_range": [
+          0.001,
+          100
+        ],
+        "n_below": 6,
+        "n_above": 0,
+        "min_observed": -0.44,
+        "max_observed": 5.45
+      },
+      "Vitamin_D_ng_mL": {
+        "expected_range": [
+          0,
+          150
+        ],
+        "n_below": 4,
+        "n_above": 0,
+        "min_observed": -5.0,
+        "max_observed": 58.1
+      }
+    },
+    "synthetic": {
+      "auroc_mean": 0.4984,
+      "auroc_std": 0.0724,
+      "n_features": 51,
+      "max_purity_observed": 0.609,
+      "verdict": "not obviously synthetic"
+    }
+  },
+  "Kottarathil_full": {
+    "metadata": {
+      "n_rows": 541,
+      "n_cols": 45,
+      "target_present": true,
+      "target_dtype": "int64",
+      "target_nunique": 2,
+      "target_value_counts": {
+        "0": 364,
+        "1": 177
+      },
+      "base_rate": 0.6728280961182994
+    },
+    "duplicates": {
+      "n_exact_duplicate_rows": 0,
+      "pct_exact_duplicate_rows": 0.0
+    },
+    "purity_top20_by_lift": {
+      "Follicle No. (R)": {
+        "purity": 0.8392,
+        "lift": 0.1664,
+        "n_used": 541
+      },
+      "II    beta-HCG(mIU/mL)": {
+        "purity": 0.8041,
+        "lift": 0.1312,
+        "n_used": 541
+      },
+      "Follicle No. (L)": {
+        "purity": 0.8041,
+        "lift": 0.1312,
+        "n_used": 541
+      },
+      "hair growth(Y/N)": {
+        "purity": 0.7726,
+        "lift": 0.0998,
+        "n_used": 541
+      },
+      "Skin darkening (Y/N)": {
+        "purity": 0.7726,
+        "lift": 0.0998,
+        "n_used": 541
+      },
+      "Cycle(R/I)": {
+        "purity": 0.7449,
+        "lift": 0.0721,
+        "n_used": 541
+      },
+      "Weight gain(Y/N)": {
+        "purity": 0.7431,
+        "lift": 0.0702,
+        "n_used": 541
+      },
+      "Cycle length(days)": {
+        "purity": 0.732,
+        "lift": 0.0591,
+        "n_used": 541
+      },
+      "BMI": {
+        "purity": 0.6913,
+        "lift": 0.0185,
+        "n_used": 541
+      },
+      "Hip(inch)": {
+        "purity": 0.6876,
+        "lift": 0.0148,
+        "n_used": 541
+      },
+      "Weight (Kg)": {
+        "purity": 0.6839,
+        "lift": 0.0111,
+        "n_used": 541
+      },
+      "LH(mIU/mL)": {
+        "purity": 0.6802,
+        "lift": 0.0074,
+        "n_used": 541
+      },
+      "RR (breaths/min)": {
+        "purity": 0.6784,
+        "lift": 0.0055,
+        "n_used": 541
+      },
+      "FSH/LH": {
+        "purity": 0.6784,
+        "lift": 0.0055,
+        "n_used": 541
+      },
+      " Age (yrs)": {
+        "purity": 0.6765,
+        "lift": 0.0037,
+        "n_used": 541
+      },
+      "Waist(inch)": {
+        "purity": 0.6747,
+        "lift": 0.0018,
+        "n_used": 541
+      },
+      "Height(Cm) ": {
+        "purity": 0.6728,
+        "lift": 0.0,
+        "n_used": 541
+      },
+      "Blood Group": {
+        "purity": 0.6728,
+        "lift": 0.0,
+        "n_used": 541
+      },
+      "Pulse rate(bpm) ": {
+        "purity": 0.6728,
+        "lift": 0.0,
+        "n_used": 541
+      },
+      "Hb(g/dl)": {
+        "purity": 0.6728,
+        "lift": 0.0,
+        "n_used": 541
+      }
+    },
+    "plausibility": {
+      "FSH(mIU/mL)": {
+        "expected_range": [
+          0.1,
+          200
+        ],
+        "n_below": 0,
+        "n_above": 1,
+        "min_observed": 0.21,
+        "max_observed": 5052.0
+      },
+      "LH(mIU/mL)": {
+        "expected_range": [
+          0.01,
+          200
+        ],
+        "n_below": 0,
+        "n_above": 1,
+        "min_observed": 0.02,
+        "max_observed": 2018.0
+      },
+      "FSH/LH": {
+        "expected_range": [
+          0.05,
+          20
+        ],
+        "n_below": 1,
+        "n_above": 13,
+        "min_observed": 0.002145688801,
+        "max_observed": 1372.826087
+      },
+      "Hip(inch)": {
+        "expected_range": [
+          60,
+          200
+        ],
+        "n_below": 541,
+        "n_above": 0,
+        "min_observed": 26.0,
+        "max_observed": 48.0
+      },
+      "Waist(inch)": {
+        "expected_range": [
+          40,
+          200
+        ],
+        "n_below": 509,
+        "n_above": 0,
+        "min_observed": 24.0,
+        "max_observed": 47.0
+      },
+      "Vit D3 (ng/mL)": {
+        "expected_range": [
+          0,
+          150
+        ],
+        "n_below": 0,
+        "n_above": 2,
+        "min_observed": 0.0,
+        "max_observed": 6014.66
+      },
+      "PRG(ng/mL)": {
+        "expected_range": [
+          0,
+          50
+        ],
+        "n_below": 0,
+        "n_above": 1,
+        "min_observed": 0.047,
+        "max_observed": 85.0
+      },
+      "Weight gain(Y/N)": {
+        "expected_range": [
+          25,
+          200
+        ],
+        "n_below": 541,
+        "n_above": 0,
+        "min_observed": 0.0,
+        "max_observed": 1.0
+      }
+    },
+    "synthetic": {
+      "auroc_mean": 0.9391,
+      "auroc_std": 0.0081,
+      "n_features": 541,
+      "max_purity_observed": 0.8392,
+      "verdict": "elevated signal"
+    }
+  },
+  "Kottarathil_infertil": {
+    "metadata": {
+      "n_rows": 541,
+      "n_cols": 6,
+      "target_present": true,
+      "target_dtype": "int64",
+      "target_nunique": 2,
+      "target_value_counts": {
+        "0": 364,
+        "1": 177
+      },
+      "base_rate": 0.6728280961182994
+    },
+    "duplicates": {
+      "n_exact_duplicate_rows": 0,
+      "pct_exact_duplicate_rows": 0.0
+    },
+    "purity_top20_by_lift": {
+      "  I   beta-HCG(mIU/mL)": {
+        "purity": 0.6728,
+        "lift": 0.0,
+        "n_used": 541
+      },
+      "II    beta-HCG(mIU/mL)": {
+        "purity": 0.6728,
+        "lift": 0.0,
+        "n_used": 541
+      }
+    },
+    "plausibility": {},
+    "synthetic": {
+      "auroc_mean": 0.5771,
+      "auroc_std": 0.0368,
+      "n_features": 302,
+      "max_purity_observed": 0.6728,
+      "verdict": "not obviously synthetic"
+    }
+  },
+  "hasaanrana": {
+    "metadata": {
+      "n_rows": 173,
+      "n_cols": 36,
+      "target_present": true,
+      "target_dtype": "str",
+      "target_nunique": 3,
+      "target_value_counts": {
+        "No": 134,
+        "Yes": 38,
+        "No, Yes, not diagnosed by a doctor": 1
+      },
+      "base_rate": 0.7745664739884393
+    },
+    "duplicates": {
+      "n_exact_duplicate_rows": 0,
+      "pct_exact_duplicate_rows": 0.0
+    },
+    "purity_top20_by_lift": {
+      "Hyperandrogenism": {
+        "purity": 0.8671,
+        "lift": 0.0925,
+        "n_used": 173
+      },
+      "Insulin_Resistance": {
+        "purity": 0.8208,
+        "lift": 0.0462,
+        "n_used": 173
+      },
+      "PCOS_Medication": {
+        "purity": 0.815,
+        "lift": 0.0405,
+        "n_used": 173
+      },
+      "Conception_Difficulty": {
+        "purity": 0.8092,
+        "lift": 0.0347,
+        "n_used": 173
+      },
+      "Exercise_Type": {
+        "purity": 0.7977,
+        "lift": 0.0231,
+        "n_used": 173
+      },
+      "Diabetes": {
+        "purity": 0.7919,
+        "lift": 0.0173,
+        "n_used": 173
+      },
+      "Cardiovascular_Disease": {
+        "purity": 0.7919,
+        "lift": 0.0173,
+        "n_used": 173
+      },
+      "Age": {
+        "purity": 0.7861,
+        "lift": 0.0116,
+        "n_used": 173
+      },
+      "Weight_kg": {
+        "purity": 0.7861,
+        "lift": 0.0116,
+        "n_used": 173
+      },
+      "Childhood_Trauma": {
+        "purity": 0.7861,
+        "lift": 0.0116,
+        "n_used": 173
+      },
+      "Diet_Tea_Coffee": {
+        "purity": 0.7861,
+        "lift": 0.0116,
+        "n_used": 173
+      },
+      "Diet_Vegetables": {
+        "purity": 0.7803,
+        "lift": 0.0058,
+        "n_used": 173
+      },
+      "Height_ft": {
+        "purity": 0.7746,
+        "lift": 0.0,
+        "n_used": 173
+      },
+      "Marital_Status": {
+        "purity": 0.7746,
+        "lift": 0.0,
+        "n_used": 173
+      },
+      "Family_History_PCOS": {
+        "purity": 0.7746,
+        "lift": 0.0,
+        "n_used": 173
+      },
+      "Menstrual_Irregularity": {
+        "purity": 0.7746,
+        "lift": 0.0,
+        "n_used": 173
+      },
+      "Hormonal_Imbalance": {
+        "purity": 0.7746,
+        "lift": 0.0,
+        "n_used": 173
+      },
+      "Hirsutism": {
+        "purity": 0.7746,
+        "lift": 0.0,
+        "n_used": 173
+      },
+      "Mental_Health": {
+        "purity": 0.7746,
+        "lift": 0.0,
+        "n_used": 173
+      },
+      "Diet_Bread_Cereals": {
+        "purity": 0.7746,
+        "lift": 0.0,
+        "n_used": 173
+      }
+    },
+    "plausibility": {},
+    "synthetic": {
+      "skipped": "target has 3 distinct values (need binary)"
+    }
+  },
+  "Sahil_Koli": {
+    "metadata": {
+      "n_rows": 465,
+      "n_cols": 16,
+      "target_present": true,
+      "target_dtype": "int64",
+      "target_nunique": 2,
+      "target_value_counts": {
+        "0": 363,
+        "1": 102
+      },
+      "base_rate": 0.7806451612903226
+    },
+    "duplicates": {
+      "n_exact_duplicate_rows": 1,
+      "pct_exact_duplicate_rows": 0.215
+    },
+    "purity_top20_by_lift": {
+      "Are your periods regular ?": {
+        "purity": 0.8452,
+        "lift": 0.0645,
+        "n_used": 465
+      },
+      "After how many months do you get your periods?\n(select 1- if every month/regular)": {
+        "purity": 0.8258,
+        "lift": 0.0452,
+        "n_used": 465
+      },
+      "Can you tell us your blood group ?": {
+        "purity": 0.7828,
+        "lift": 0.0022,
+        "n_used": 465
+      },
+      "Age (in Years)": {
+        "purity": 0.7806,
+        "lift": 0.0,
+        "n_used": 465
+      },
+      "Weight (in Kg)": {
+        "purity": 0.7806,
+        "lift": 0.0,
+        "n_used": 465
+      },
+      "Height (in Cm / Feet)": {
+        "purity": 0.7806,
+        "lift": 0.0,
+        "n_used": 465
+      },
+      "Have you gained weight recently?": {
+        "purity": 0.7806,
+        "lift": 0.0,
+        "n_used": 465
+      },
+      "Do you have excessive body/facial hair growth ?": {
+        "purity": 0.7806,
+        "lift": 0.0,
+        "n_used": 465
+      },
+      "Are you noticing skin darkening recently?": {
+        "purity": 0.7806,
+        "lift": 0.0,
+        "n_used": 465
+      },
+      "Do have hair loss/hair thinning/baldness ?": {
+        "purity": 0.7806,
+        "lift": 0.0,
+        "n_used": 465
+      },
+      "Do you have pimples/acne on your face/jawline ?": {
+        "purity": 0.7806,
+        "lift": 0.0,
+        "n_used": 465
+      },
+      "Do you eat fast food regularly ?": {
+        "purity": 0.7806,
+        "lift": 0.0,
+        "n_used": 465
+      },
+      "Do you exercise on a regular basis ?": {
+        "purity": 0.7806,
+        "lift": 0.0,
+        "n_used": 465
+      },
+      "Do you experience mood swings ?": {
+        "purity": 0.7806,
+        "lift": 0.0,
+        "n_used": 465
+      },
+      "How long does your period last ? (in Days)\nexample- 1,2,3,4.....": {
+        "purity": 0.7806,
+        "lift": 0.0,
+        "n_used": 465
+      }
+    },
+    "plausibility": {
+      "Height (in Cm / Feet)": {
+        "expected_range": [
+          100,
+          220
+        ],
+        "n_below": 4,
+        "n_above": 0,
+        "min_observed": 4.0,
+        "max_observed": 186.0
+      },
+      "Have you gained weight recently?": {
+        "expected_range": [
+          25,
+          200
+        ],
+        "n_below": 465,
+        "n_above": 0,
+        "min_observed": 0.0,
+        "max_observed": 1.0
+      }
+    },
+    "synthetic": {
+      "auroc_mean": 0.8402,
+      "auroc_std": 0.0323,
+      "n_features": 15,
+      "max_purity_observed": 0.8452,
+      "verdict": "not obviously synthetic"
+    }
+  },
+  "Saba_Zafar_Sheet2": {
+    "metadata": {
+      "n_rows": 320,
+      "n_cols": 24,
+      "target_present": true,
+      "target_dtype": "int64",
+      "target_nunique": 2,
+      "target_value_counts": {
+        "1": 160,
+        "0": 160
+      },
+      "base_rate": 0.5
+    },
+    "duplicates": {
+      "n_exact_duplicate_rows": 0,
+      "pct_exact_duplicate_rows": 0.0
+    },
+    "purity_top20_by_lift": {
+      "No. Ovarian Cysts": {
+        "purity": 1.0,
+        "lift": 0.5,
+        "n_used": 320
+      },
+      " 1st Cyst Size Length (cm)": {
+        "purity": 1.0,
+        "lift": 0.5,
+        "n_used": 320
+      },
+      "1st Cyst Size Width (cm)": {
+        "purity": 1.0,
+        "lift": 0.5,
+        "n_used": 320
+      },
+      "Serum FSH": {
+        "purity": 0.9437,
+        "lift": 0.4437,
+        "n_used": 320
+      },
+      "Serum LH": {
+        "purity": 0.9437,
+        "lift": 0.4437,
+        "n_used": 320
+      },
+      "Menstrual Irregularity": {
+        "purity": 0.925,
+        "lift": 0.425,
+        "n_used": 320
+      },
+      "BMI": {
+        "purity": 0.8125,
+        "lift": 0.3125,
+        "n_used": 320
+      },
+      "Haplotype": {
+        "purity": 0.75,
+        "lift": 0.25,
+        "n_used": 320
+      },
+      "Education": {
+        "purity": 0.7405,
+        "lift": 0.2342,
+        "n_used": 316
+      },
+      "2nd Cyst Size Length (cm)": {
+        "purity": 1.0,
+        "lift": 0.196,
+        "n_used": 199
+      },
+      "2nd Cyst Size Width (cm)": {
+        "purity": 1.0,
+        "lift": 0.196,
+        "n_used": 199
+      },
+      "DENND1A \nG/A(rs10818854)": {
+        "purity": 0.6875,
+        "lift": 0.1875,
+        "n_used": 320
+      },
+      "Blood Pressure": {
+        "purity": 0.675,
+        "lift": 0.175,
+        "n_used": 320
+      },
+      "Hirutism": {
+        "purity": 0.65,
+        "lift": 0.15,
+        "n_used": 320
+      },
+      "Weight": {
+        "purity": 0.6312,
+        "lift": 0.1312,
+        "n_used": 320
+      },
+      "Age": {
+        "purity": 0.6125,
+        "lift": 0.1125,
+        "n_used": 320
+      },
+      "Height": {
+        "purity": 0.6,
+        "lift": 0.1,
+        "n_used": 320
+      },
+      "Marital Status": {
+        "purity": 0.5938,
+        "lift": 0.0938,
+        "n_used": 320
+      },
+      "DENND1A \nA/G (rs2479106)": {
+        "purity": 0.55,
+        "lift": 0.05,
+        "n_used": 320
+      },
+      "Diabetes": {
+        "purity": 0.5375,
+        "lift": 0.0375,
+        "n_used": 320
+      }
+    },
+    "plausibility": {
+      "Height": {
+        "expected_range": [
+          100,
+          220
+        ],
+        "n_below": 320,
+        "n_above": 0,
+        "min_observed": 4.1,
+        "max_observed": 5.9
+      },
+      "Serum FSH": {
+        "expected_range": [
+          0.1,
+          200
+        ],
+        "n_below": 178,
+        "n_above": 0,
+        "min_observed": 0.0,
+        "max_observed": 1.0
+      },
+      "Serum LH": {
+        "expected_range": [
+          0.01,
+          200
+        ],
+        "n_below": 178,
+        "n_above": 0,
+        "min_observed": 0.0,
+        "max_observed": 1.0
+      }
+    },
+    "synthetic": {
+      "auroc_mean": 1.0,
+      "auroc_std": 0.0,
+      "n_features": 280,
+      "max_purity_observed": 1.0,
+      "verdict": "likely synthetic"
+    }
+  },
+  "Chaabouni": {
+    "metadata": {
+      "n_rows": 88,
+      "n_cols": 21,
+      "target_present": true,
+      "target_dtype": "int64",
+      "target_nunique": 2,
+      "target_value_counts": {
+        "1": 45,
+        "0": 43
+      },
+      "base_rate": 0.5113636363636364
+    },
+    "duplicates": {
+      "n_exact_duplicate_rows": 0,
+      "pct_exact_duplicate_rows": 0.0
+    },
+    "purity_top20_by_lift": {
+      "E2": {
+        "purity": 0.8605,
+        "lift": 0.3605,
+        "n_used": 86
+      },
+      "PRL": {
+        "purity": 0.7614,
+        "lift": 0.25,
+        "n_used": 88
+      },
+      "SDHEA": {
+        "purity": 0.7222,
+        "lift": 0.2083,
+        "n_used": 72
+      },
+      "@17OHprog": {
+        "purity": 0.7011,
+        "lift": 0.1954,
+        "n_used": 87
+      },
+      "LH": {
+        "purity": 0.7045,
+        "lift": 0.1932,
+        "n_used": 88
+      },
+      "androstenedione": {
+        "purity": 0.6892,
+        "lift": 0.1892,
+        "n_used": 74
+      },
+      "Age": {
+        "purity": 0.6988,
+        "lift": 0.1807,
+        "n_used": 83
+      },
+      "HDLc": {
+        "purity": 0.6667,
+        "lift": 0.1494,
+        "n_used": 87
+      },
+      "Testosterone": {
+        "purity": 0.6364,
+        "lift": 0.125,
+        "n_used": 88
+      },
+      "total cholesterol": {
+        "purity": 0.6395,
+        "lift": 0.1163,
+        "n_used": 86
+      },
+      "Waist circumference": {
+        "purity": 0.6329,
+        "lift": 0.1139,
+        "n_used": 79
+      },
+      "BMI": {
+        "purity": 0.625,
+        "lift": 0.1136,
+        "n_used": 88
+      },
+      "LDLc": {
+        "purity": 0.6279,
+        "lift": 0.1047,
+        "n_used": 86
+      },
+      "triglycerides": {
+        "purity": 0.6163,
+        "lift": 0.093,
+        "n_used": 86
+      },
+      "HOMA_IR": {
+        "purity": 0.6092,
+        "lift": 0.092,
+        "n_used": 87
+      },
+      "GLU": {
+        "purity": 0.5904,
+        "lift": 0.0843,
+        "n_used": 83
+      },
+      "FSH": {
+        "purity": 0.5909,
+        "lift": 0.0795,
+        "n_used": 88
+      },
+      "@25OHVitD": {
+        "purity": 0.5854,
+        "lift": 0.061,
+        "n_used": 82
+      },
+      "diastolic blood pressure": {
+        "purity": 0.5402,
+        "lift": 0.0345,
+        "n_used": 87
+      },
+      "systolic blood pressure": {
+        "purity": 0.5287,
+        "lift": 0.023,
+        "n_used": 87
+      }
+    },
+    "plausibility": {
+      "GLU": {
+        "expected_range": [
+          40,
+          300
+        ],
+        "n_below": 83,
+        "n_above": 0,
+        "min_observed": 3.27,
+        "max_observed": 6.96
+      },
+      "total cholesterol": {
+        "expected_range": [
+          50,
+          500
+        ],
+        "n_below": 86,
+        "n_above": 0,
+        "min_observed": 2.84,
+        "max_observed": 7.07
+      },
+      "triglycerides": {
+        "expected_range": [
+          10,
+          1000
+        ],
+        "n_below": 86,
+        "n_above": 0,
+        "min_observed": 0.23,
+        "max_observed": 5.33
+      },
+      "HDLc": {
+        "expected_range": [
+          10,
+          120
+        ],
+        "n_below": 87,
+        "n_above": 0,
+        "min_observed": 0.51,
+        "max_observed": 2.3
+      },
+      "LDLc": {
+        "expected_range": [
+          10,
+          300
+        ],
+        "n_below": 86,
+        "n_above": 0,
+        "min_observed": 0.29909090909090974,
+        "max_observed": 5.511818181818182
+      }
+    },
+    "synthetic": {
+      "auroc_mean": 0.9373,
+      "auroc_std": 0.0713,
+      "n_features": 20,
+      "max_purity_observed": 0.8605,
+      "verdict": "elevated signal"
+    }
+  },
+  "MD_Abdul_Kaium": {
+    "metadata": {
+      "n_rows": 684,
+      "n_cols": 33,
+      "target_present": true,
+      "target_dtype": "int64",
+      "target_nunique": 2,
+      "target_value_counts": {
+        "1": 521,
+        "0": 163
+      },
+      "base_rate": 0.7616959064327485
+    },
+    "duplicates": {
+      "n_exact_duplicate_rows": 8,
+      "pct_exact_duplicate_rows": 1.17
+    },
+    "purity_top20_by_lift": {
+      "Period_type": {
+        "purity": 0.8465,
+        "lift": 0.0848,
+        "n_used": 684
+      },
+      "Hormonal_imbalance": {
+        "purity": 0.8173,
+        "lift": 0.0556,
+        "n_used": 684
+      },
+      "Family_background": {
+        "purity": 0.8056,
+        "lift": 0.0439,
+        "n_used": 684
+      },
+      "Prolactin_hormone": {
+        "purity": 0.8056,
+        "lift": 0.0439,
+        "n_used": 684
+      },
+      "Hemoglobin_level": {
+        "purity": 0.8041,
+        "lift": 0.0424,
+        "n_used": 684
+      },
+      "Cyst_ovary": {
+        "purity": 0.7982,
+        "lift": 0.0365,
+        "n_used": 684
+      },
+      "TSH_hormone": {
+        "purity": 0.7968,
+        "lift": 0.0351,
+        "n_used": 684
+      },
+      "LH_hormone": {
+        "purity": 0.7895,
+        "lift": 0.0278,
+        "n_used": 684
+      },
+      "Weight(kg)": {
+        "purity": 0.7895,
+        "lift": 0.0278,
+        "n_used": 684
+      },
+      "FSH_hormone": {
+        "purity": 0.7836,
+        "lift": 0.0219,
+        "n_used": 684
+      },
+      "BMI(kg/m*m)": {
+        "purity": 0.7822,
+        "lift": 0.0205,
+        "n_used": 684
+      },
+      "Gain_weight": {
+        "purity": 0.7778,
+        "lift": 0.0161,
+        "n_used": 684
+      },
+      "Losing_hair": {
+        "purity": 0.7632,
+        "lift": 0.0015,
+        "n_used": 684
+      },
+      "Diabetes_measurment": {
+        "purity": 0.7617,
+        "lift": 0.0,
+        "n_used": 684
+      },
+      "Overweight": {
+        "purity": 0.7617,
+        "lift": 0.0,
+        "n_used": 684
+      },
+      "Excess_facial_hair": {
+        "purity": 0.7617,
+        "lift": 0.0,
+        "n_used": 684
+      },
+      "Excess_body_hair": {
+        "purity": 0.7617,
+        "lift": 0.0,
+        "n_used": 684
+      },
+      " Dark_area": {
+        "purity": 0.7617,
+        "lift": 0.0,
+        "n_used": 684
+      },
+      "Pimple_face": {
+        "purity": 0.7617,
+        "lift": 0.0,
+        "n_used": 684
+      },
+      "Hormonal_acne_face": {
+        "purity": 0.7617,
+        "lift": 0.0,
+        "n_used": 684
+      }
+    },
+    "plausibility": {
+      "Height(m)": {
+        "expected_range": [
+          100,
+          220
+        ],
+        "n_below": 684,
+        "n_above": 0,
+        "min_observed": 0.0,
+        "max_observed": 1.9939
+      },
+      "BMI(kg/m*m)": {
+        "expected_range": [
+          10,
+          70
+        ],
+        "n_below": 5,
+        "n_above": 0,
+        "min_observed": 0.0,
+        "max_observed": 51.2
+      }
+    },
+    "synthetic": {
+      "auroc_mean": 0.9727,
+      "auroc_std": 0.0053,
+      "n_features": 50,
+      "max_purity_observed": 0.8465,
+      "verdict": "high AUROC via real signal (not synthetic)"
+    }
+  },
+  "Kurdistan": {
+    "metadata": {
+      "n_rows": 242,
+      "n_cols": 9,
+      "target_present": true,
+      "target_dtype": "str",
+      "target_nunique": 9,
+      "target_value_counts": {
+        "PCOS": 46,
+        "Hyperprolactinemia": 43,
+        "Thyroid Dysfunction": 37,
+        "Ovarian Insufficiency": 37,
+        "Low AMH (DOR)": 33,
+        "Hypoestrogenism": 24,
+        "Low Testosterone": 21,
+        "Hypothalamic Amenorrhea": 1
+      },
+      "base_rate": 0.19008264462809918
+    },
+    "duplicates": {
+      "n_exact_duplicate_rows": 0,
+      "pct_exact_duplicate_rows": 0.0
+    },
+    "purity_top20_by_lift": {
+      "Duration (Months)": {
+        "purity": 0.4463,
+        "lift": 0.2562,
+        "n_used": 242
+      },
+      "Weight (kg)": {
+        "purity": 0.4174,
+        "lift": 0.2273,
+        "n_used": 242
+      },
+      "Age": {
+        "purity": 0.4132,
+        "lift": 0.2231,
+        "n_used": 242
+      },
+      "Status (M/S)": {
+        "purity": 0.2355,
+        "lift": 0.0455,
+        "n_used": 242
+      }
+    },
+    "plausibility": {},
+    "synthetic": {
+      "skipped": "target has 8 distinct values (need binary)"
+    }
+  },
+  "Shaurya_Srivastava": {
+    "metadata": {
+      "n_rows": 2000,
+      "n_cols": 19,
+      "target_present": true,
+      "target_dtype": "str",
+      "target_nunique": 2,
+      "target_value_counts": {
+        "No": 1634,
+        "Yes": 366
+      },
+      "base_rate": 0.817
+    },
+    "duplicates": {
+      "n_exact_duplicate_rows": 0,
+      "pct_exact_duplicate_rows": 0.0
+    },
+    "purity_top20_by_lift": {
+      "Period_Regularity": {
+        "purity": 0.8235,
+        "lift": 0.0065,
+        "n_used": 2000
+      },
+      "Female_Age": {
+        "purity": 0.817,
+        "lift": 0.0,
+        "n_used": 2000
+      },
+      "Male_Age": {
+        "purity": 0.817,
+        "lift": 0.0,
+        "n_used": 2000
+      },
+      "Female_BMI": {
+        "purity": 0.817,
+        "lift": 0.0,
+        "n_used": 2000
+      },
+      "Male_BMI": {
+        "purity": 0.817,
+        "lift": 0.0,
+        "n_used": 2000
+      },
+      "Stress_Level": {
+        "purity": 0.817,
+        "lift": 0.0,
+        "n_used": 2000
+      },
+      "Sleep_Quality": {
+        "purity": 0.817,
+        "lift": 0.0,
+        "n_used": 2000
+      },
+      "Past_Pregnancies": {
+        "purity": 0.817,
+        "lift": 0.0,
+        "n_used": 2000
+      },
+      "Sperm_Count_M_per_mL": {
+        "purity": 0.817,
+        "lift": 0.0,
+        "n_used": 2000
+      },
+      "Sperm_Motility_Pct": {
+        "purity": 0.817,
+        "lift": 0.0,
+        "n_used": 2000
+      },
+      "Female_Smokes": {
+        "purity": 0.817,
+        "lift": 0.0,
+        "n_used": 2000
+      },
+      "Male_Smokes": {
+        "purity": 0.817,
+        "lift": 0.0,
+        "n_used": 2000
+      },
+      "Female_Alcohol": {
+        "purity": 0.817,
+        "lift": 0.0,
+        "n_used": 2000
+      },
+      "Male_Alcohol": {
+        "purity": 0.817,
+        "lift": 0.0,
+        "n_used": 2000
+      },
+      "Female_Exercise": {
+        "purity": 0.817,
+        "lift": 0.0,
+        "n_used": 2000
+      },
+      "Male_Exercise": {
+        "purity": 0.817,
+        "lift": 0.0,
+        "n_used": 2000
+      }
+    },
+    "plausibility": {},
+    "synthetic": {
+      "auroc_mean": 0.7899,
+      "auroc_std": 0.0441,
+      "n_features": 24,
+      "max_purity_observed": 0.8235,
+      "verdict": "not obviously synthetic"
+    }
+  },
+  "Puspita_UserProfile": {
+    "metadata": {
+      "n_rows": 2000,
+      "n_cols": 14,
+      "target_present": true,
+      "target_dtype": "int64",
+      "target_nunique": 2,
+      "target_value_counts": {
+        "0": 1836,
+        "1": 164
+      },
+      "base_rate": 0.918
+    },
+    "duplicates": {
+      "n_exact_duplicate_rows": 0,
+      "pct_exact_duplicate_rows": 0.0
+    },
+    "purity_top20_by_lift": {
+      "state": {
+        "purity": 0.918,
+        "lift": 0.0,
+        "n_used": 2000
+      },
+      "age": {
+        "purity": 0.918,
+        "lift": 0.0,
+        "n_used": 2000
+      },
+      "bmi": {
+        "purity": 0.918,
+        "lift": 0.0,
+        "n_used": 2000
+      },
+      "diet_quality": {
+        "purity": 0.918,
+        "lift": 0.0,
+        "n_used": 2000
+      },
+      "exercise_frequency": {
+        "purity": 0.9245,
+        "lift": 0.0,
+        "n_used": 1615
+      },
+      "sleep_hours": {
+        "purity": 0.918,
+        "lift": 0.0,
+        "n_used": 2000
+      },
+      "caffeine_intake": {
+        "purity": 0.918,
+        "lift": 0.0,
+        "n_used": 2000
+      },
+      "water_intake_liters": {
+        "purity": 0.918,
+        "lift": 0.0,
+        "n_used": 2000
+      },
+      "alcohol_consumption": {
+        "purity": 0.918,
+        "lift": 0.0,
+        "n_used": 2000
+      },
+      "smoking_status": {
+        "purity": 0.918,
+        "lift": 0.0,
+        "n_used": 2000
+      },
+      "birth_control_use": {
+        "purity": 0.918,
+        "lift": 0.0,
+        "n_used": 2000
+      },
+      "stress_score_baseline": {
+        "purity": 0.918,
+        "lift": 0.0,
+        "n_used": 2000
+      }
+    },
+    "plausibility": {},
+    "synthetic": {
+      "auroc_mean": 0.5991,
+      "auroc_std": 0.044,
+      "n_features": 64,
+      "max_purity_observed": 0.9245,
+      "verdict": "not obviously synthetic"
+    }
+  },
+  "Lucas_Souza_Soares": {
+    "metadata": {
+      "n_rows": 3000,
+      "n_cols": 6,
+      "target_present": true,
+      "target_dtype": "int64",
+      "target_nunique": 2,
+      "target_value_counts": {
+        "0": 2400,
+        "1": 600
+      },
+      "base_rate": 0.8
+    },
+    "duplicates": {
+      "n_exact_duplicate_rows": 0,
+      "pct_exact_duplicate_rows": 0.0
+    },
+    "purity_top20_by_lift": {
+      "Antral_Follicle_Count": {
+        "purity": 1.0,
+        "lift": 0.2,
+        "n_used": 3000
+      },
+      "Testosterone_Level(ng/dL)": {
+        "purity": 0.9453,
+        "lift": 0.1453,
+        "n_used": 3000
+      },
+      "Menstrual_Irregularity": {
+        "purity": 0.9107,
+        "lift": 0.1107,
+        "n_used": 3000
+      },
+      "BMI": {
+        "purity": 0.812,
+        "lift": 0.012,
+        "n_used": 3000
+      },
+      "Age": {
+        "purity": 0.8,
+        "lift": 0.0,
+        "n_used": 3000
+      }
+    },
+    "plausibility": {
+      "BMI": {
+        "expected_range": [
+          10,
+          70
+        ],
+        "n_below": 4,
+        "n_above": 0,
+        "min_observed": 8.5,
+        "max_observed": 44.7
+      }
+    },
+    "synthetic": {
+      "auroc_mean": 1.0,
+      "auroc_std": 0.0,
+      "n_features": 5,
+      "max_purity_observed": 1.0,
+      "verdict": "likely synthetic"
+    }
+  },
+  "Gawron": {
+    "metadata": {
+      "n_rows": 160,
+      "n_cols": 62,
+      "target_present": true,
+      "target_dtype": "str",
+      "target_nunique": 4,
+      "target_value_counts": {
+        "PCOS A": 82,
+        "PCOS D": 36,
+        "PCOS B": 23,
+        "none": 19
+      },
+      "base_rate": 0.5125
+    },
+    "duplicates": {
+      "n_exact_duplicate_rows": 0,
+      "pct_exact_duplicate_rows": 0.0
+    },
+    "purity_top20_by_lift": {
+      "TPOAb [IU/ml]": {
+        "purity": 0.7658,
+        "lift": 0.2468,
+        "n_used": 158
+      },
+      "PCOS A": {
+        "purity": 0.75,
+        "lift": 0.2375,
+        "n_used": 160
+      },
+      "PCOS D": {
+        "purity": 0.75,
+        "lift": 0.2375,
+        "n_used": 160
+      },
+      "Androgen criteria [0 - no, 1 - yes]": {
+        "purity": 0.7468,
+        "lift": 0.2278,
+        "n_used": 158
+      },
+      "Hiperandorgenemia [0 - no, 1 - yes]": {
+        "purity": 0.7152,
+        "lift": 0.1962,
+        "n_used": 158
+      },
+      "CRP [mg/l]": {
+        "purity": 0.7089,
+        "lift": 0.1899,
+        "n_used": 158
+      },
+      "IL-6 [pg/ml]": {
+        "purity": 0.7025,
+        "lift": 0.1835,
+        "n_used": 158
+      },
+      "PCOS B": {
+        "purity": 0.6687,
+        "lift": 0.1562,
+        "n_used": 160
+      },
+      "Testosterone [nmol/l]": {
+        "purity": 0.6709,
+        "lift": 0.1519,
+        "n_used": 158
+      },
+      "Ovary criterion [0 - no, 1 - yes]": {
+        "purity": 0.6646,
+        "lift": 0.1456,
+        "n_used": 158
+      },
+      "Policystic ovarian morphology [0 - no, 1 - yes]": {
+        "purity": 0.6582,
+        "lift": 0.1392,
+        "n_used": 158
+      },
+      "Policystic ovarian morphology [0 - no, 1 - yes].1": {
+        "purity": 0.6582,
+        "lift": 0.1392,
+        "n_used": 158
+      },
+      "HPOD": {
+        "purity": 0.6312,
+        "lift": 0.1188,
+        "n_used": 160
+      },
+      "FAI": {
+        "purity": 0.6203,
+        "lift": 0.1013,
+        "n_used": 158
+      },
+      "ALT [U/l]": {
+        "purity": 0.6013,
+        "lift": 0.0823,
+        "n_used": 158
+      },
+      "LH [mIU/ml]": {
+        "purity": 0.5633,
+        "lift": 0.0443,
+        "n_used": 158
+      },
+      "Estradiol [pmol/l]": {
+        "purity": 0.5633,
+        "lift": 0.0443,
+        "n_used": 158
+      },
+      "DHEA-S [umol/l]": {
+        "purity": 0.557,
+        "lift": 0.038,
+        "n_used": 158
+      },
+      "Right ovary volume [ml]": {
+        "purity": 0.5506,
+        "lift": 0.0316,
+        "n_used": 158
+      },
+      "Left ovary volume [ml]": {
+        "purity": 0.5506,
+        "lift": 0.0316,
+        "n_used": 158
+      }
+    },
+    "plausibility": {
+      "Average menstrual cycle length [days]": {
+        "expected_range": [
+          10,
+          60
+        ],
+        "n_below": 0,
+        "n_above": 52,
+        "min_observed": 19.5,
+        "max_observed": 619.0
+      },
+      "Miscarriages [n]": {
+        "expected_range": [
+          10,
+          60
+        ],
+        "n_below": 158,
+        "n_above": 0,
+        "min_observed": 0.0,
+        "max_observed": 1.0
+      },
+      "Estradiol [pmol/l]": {
+        "expected_range": [
+          0,
+          500
+        ],
+        "n_below": 0,
+        "n_above": 36,
+        "min_observed": 51.0,
+        "max_observed": 1587.0
+      },
+      "Prolactin [uIU/ml]": {
+        "expected_range": [
+          0,
+          200
+        ],
+        "n_below": 0,
+        "n_above": 129,
+        "min_observed": 54.0,
+        "max_observed": 496.0
+      },
+      "Fasting glucose [mmol/l]": {
+        "expected_range": [
+          40,
+          300
+        ],
+        "n_below": 158,
+        "n_above": 0,
+        "min_observed": 3.66,
+        "max_observed": 6.9
+      },
+      "Glucose 120' OGTT [mmol/l]": {
+        "expected_range": [
+          40,
+          300
+        ],
+        "n_below": 158,
+        "n_above": 0,
+        "min_observed": 2.72,
+        "max_observed": 11.22
+      },
+      "Insulin 120' OGTT [uU/ml]": {
+        "expected_range": [
+          0,
+          200
+        ],
+        "n_below": 0,
+        "n_above": 2,
+        "min_observed": 10.3,
+        "max_observed": 268.0
+      },
+      "Total cholesterol [mmol/l]": {
+        "expected_range": [
+          50,
+          500
+        ],
+        "n_below": 158,
+        "n_above": 0,
+        "min_observed": 2.4,
+        "max_observed": 6.6
+      },
+      "HDL cholesterol [mmol/l]": {
+        "expected_range": [
+          50,
+          500
+        ],
+        "n_below": 158,
+        "n_above": 0,
+        "min_observed": 0.91,
+        "max_observed": 3.0
+      },
+      "LDL cholesterol  [mmol/l]": {
+        "expected_range": [
+          50,
+          500
+        ],
+        "n_below": 158,
+        "n_above": 0,
+        "min_observed": 0.7,
+        "max_observed": 4.0
+      },
+      "Triglycerides [mmol/l]": {
+        "expected_range": [
+          10,
+          1000
+        ],
+        "n_below": 158,
+        "n_above": 0,
+        "min_observed": 0.33,
+        "max_observed": 2.29
+      },
+      "Hiperandorgenemia [0 - no, 1 - yes]": {
+        "expected_range": [
+          60,
+          200
+        ],
+        "n_below": 158,
+        "n_above": 0,
+        "min_observed": 0.0,
+        "max_observed": 1.0
+      }
+    },
+    "synthetic": {
+      "skipped": "target has 4 distinct values (need binary)"
+    }
+  },
+  "Talukder": {
+    "metadata": {
+      "n_rows": 212,
+      "n_cols": 50,
+      "target_present": true,
+      "target_dtype": "int64",
+      "target_nunique": 2,
+      "target_value_counts": {
+        "0": 107,
+        "1": 105
+      },
+      "base_rate": 0.5047169811320755
+    },
+    "duplicates": {
+      "n_exact_duplicate_rows": 0,
+      "pct_exact_duplicate_rows": 0.0
+    },
+    "purity_top20_by_lift": {
+      "polycystic_ovaries": {
+        "purity": 0.9057,
+        "lift": 0.4009,
+        "n_used": 212
+      },
+      "hyperandrogenism": {
+        "purity": 0.8491,
+        "lift": 0.3443,
+        "n_used": 212
+      },
+      "number_of_periods": {
+        "purity": 0.8349,
+        "lift": 0.3302,
+        "n_used": 212
+      },
+      "stress_total": {
+        "purity": 0.7547,
+        "lift": 0.25,
+        "n_used": 212
+      },
+      "dass18": {
+        "purity": 0.717,
+        "lift": 0.2123,
+        "n_used": 212
+      },
+      "anxiety_total": {
+        "purity": 0.7123,
+        "lift": 0.2075,
+        "n_used": 212
+      },
+      "depression_total": {
+        "purity": 0.7028,
+        "lift": 0.1981,
+        "n_used": 212
+      },
+      "dass12": {
+        "purity": 0.6698,
+        "lift": 0.1651,
+        "n_used": 212
+      },
+      "dass14": {
+        "purity": 0.6698,
+        "lift": 0.1651,
+        "n_used": 212
+      },
+      "dass20": {
+        "purity": 0.6651,
+        "lift": 0.1604,
+        "n_used": 212
+      },
+      "residential_area": {
+        "purity": 0.6604,
+        "lift": 0.1557,
+        "n_used": 212
+      },
+      "dass21": {
+        "purity": 0.6557,
+        "lift": 0.1509,
+        "n_used": 212
+      },
+      "isi6": {
+        "purity": 0.6415,
+        "lift": 0.1368,
+        "n_used": 212
+      },
+      "isi4": {
+        "purity": 0.6368,
+        "lift": 0.1321,
+        "n_used": 212
+      },
+      "dass15": {
+        "purity": 0.6321,
+        "lift": 0.1274,
+        "n_used": 212
+      },
+      "isi_total": {
+        "purity": 0.6321,
+        "lift": 0.1274,
+        "n_used": 212
+      },
+      "dass11": {
+        "purity": 0.6274,
+        "lift": 0.1226,
+        "n_used": 212
+      },
+      "dass8": {
+        "purity": 0.6179,
+        "lift": 0.1132,
+        "n_used": 212
+      },
+      "dass17": {
+        "purity": 0.6179,
+        "lift": 0.1132,
+        "n_used": 212
+      },
+      "isi7": {
+        "purity": 0.6179,
+        "lift": 0.1132,
+        "n_used": 212
+      }
+    },
+    "plausibility": {
+      "relationship_status": {
+        "expected_range": [
+          60,
+          200
+        ],
+        "n_below": 212,
+        "n_above": 0,
+        "min_observed": 1.0,
+        "max_observed": 3.0
+      }
+    },
+    "synthetic": {
+      "auroc_mean": 1.0,
+      "auroc_std": 0.0,
+      "n_features": 49,
+      "max_purity_observed": 0.9057,
+      "verdict": "high AUROC via real signal (not synthetic)"
+    }
+  }
+}

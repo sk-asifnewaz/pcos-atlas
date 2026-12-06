@@ -1,0 +1,3 @@
+dataset,n_images,class_counts,metadata_only_auroc,metadata_only_auroc_sd,binary_pcos_vs_normal_auroc,top_single_feature,top_single_auroc,n_features_auroc_gt_085,verdict
+Borna,301,"{1: 116, 0: 41, 2: 144}",0.7134,0.1004,0.8489,mean_b,0.7087,0,no_strong_shortcut
+Shweta_2000,1987,"{1: 805, 0: 1182}",0.9985,0.0029,,height,0.9985,10,shortcut_flagged

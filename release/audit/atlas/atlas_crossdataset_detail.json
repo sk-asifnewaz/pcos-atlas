@@ -1,0 +1,569 @@
+{
+  "PCOSGen_train__vs__PCOSGen_test": {
+    "n_a_matched": 1551,
+    "n_b_matched": 929,
+    "pct_a_matched": 48.47,
+    "pct_b_matched": 63.28,
+    "sample_pairs": [
+      {
+        "a": "100image94.jpg",
+        "b": "image10108.jpg",
+        "hamming": 4
+      },
+      {
+        "a": "103image0064.jpg",
+        "b": "image10044.jpg",
+        "hamming": 0
+      },
+      {
+        "a": "104image0086.jpg",
+        "b": "image11334.jpg",
+        "hamming": 0
+      },
+      {
+        "a": "108image0081.jpg",
+        "b": "image11465.jpg",
+        "hamming": 2
+      },
+      {
+        "a": "109image0071.jpg",
+        "b": "image11363.jpg",
+        "hamming": 0
+      },
+      {
+        "a": "109image0089.jpg",
+        "b": "image10040.jpg",
+        "hamming": 0
+      },
+      {
+        "a": "110image0069.jpg",
+        "b": "image11382.jpg",
+        "hamming": 0
+      },
+      {
+        "a": "110image0083.jpg",
+        "b": "image11419.jpg",
+        "hamming": 0
+      },
+      {
+        "a": "110image82.jpg",
+        "b": "image10124.jpg",
+        "hamming": 4
+      },
+      {
+        "a": "156image84.jpg",
+        "b": "image10124.jpg",
+        "hamming": 4
+      },
+      {
+        "a": "183image40.jpg",
+        "b": "image10127.jpg",
+        "hamming": 4
+      },
+      {
+        "a": "240image6.jpg",
+        "b": "image10139.jpg",
+        "hamming": 4
+      },
+      {
+        "a": "4image70.jpg",
+        "b": "image10148.jpg",
+        "hamming": 4
+      },
+      {
+        "a": "54image0079.jpg",
+        "b": "image11457.jpg",
+        "hamming": 0
+      },
+      {
+        "a": "56image0068.jpg",
+        "b": "image11240.jpg",
+        "hamming": 2
+      },
+      {
+        "a": "60image0063.jpg",
+        "b": "image11283.jpg",
+        "hamming": 0
+      },
+      {
+        "a": "60image0075.jpg",
+        "b": "image11413.jpg",
+        "hamming": 0
+      },
+      {
+        "a": "62image0077.jpg",
+        "b": "image11458.jpg",
+        "hamming": 0
+      },
+      {
+        "a": "63image0070.jpg",
+        "b": "image11425.jpg",
+        "hamming": 4
+      },
+      {
+        "a": "63image0103.jpg",
+        "b": "image11269.jpg",
+        "hamming": 2
+      }
+    ]
+  },
+  "researchworks__vs__Busakorn": {
+    "n_a_matched": 39,
+    "n_b_matched": 73,
+    "pct_a_matched": 0.72,
+    "pct_b_matched": 7.65,
+    "sample_pairs": [
+      {
+        "a": "img_0_1550_jpg.rf.bfaeb4c37baa57ceee03eca31d9a9e39.jpg",
+        "b": "80_jpg.rf.92a49ac2e9d0d5a0fd418942cf6c6954.jpg",
+        "hamming": 2
+      },
+      {
+        "a": "img_0_1550_jpg.rf.bfaeb4c37baa57ceee03eca31d9a9e39.jpg",
+        "b": "80_jpg.rf.2cc5c8af17bc3c88517d9fc8aa9b0129.jpg",
+        "hamming": 4
+      },
+      {
+        "a": "img_0_1550_jpg.rf.bfaeb4c37baa57ceee03eca31d9a9e39.jpg",
+        "b": "80_jpg.rf.da883161d8072d05822e134b0363d583.jpg",
+        "hamming": 4
+      },
+      {
+        "a": "img_0_1552_jpg.rf.5d628d3780811d655e737fa665e21204.jpg",
+        "b": "81_jpg.rf.f26f07b3016e51cf23020e6864b020e9.jpg",
+        "hamming": 4
+      },
+      {
+        "a": "img_0_1552_jpg.rf.5d628d3780811d655e737fa665e21204.jpg",
+        "b": "81_jpg.rf.cf903632b7d1f804123c6c5d7502123f.jpg",
+        "hamming": 4
+      },
+      {
+        "a": "img_0_1600_jpg.rf.d755bb3f6c1033097f2a8f879c9c2561.jpg",
+        "b": "85_jpg.rf.57bba87f3001772db9db79ec7c7ed181.jpg",
+        "hamming": 4
+      },
+      {
+        "a": "img_0_1609_jpg.rf.816bbaf72b986c65117b9e52d4f8d7bd.jpg",
+        "b": "86_jpg.rf.23ccc22913ab1f477720fdc7fbeabdae.jpg",
+        "hamming": 4
+      },
+      {
+        "a": "img_0_1611_jpg.rf.cd800b719652b2fc1852168c5d7553bb.jpg",
+        "b": "87_jpg.rf.7fb5ebb7cd5030696774a9d43eb8e353.jpg",
+        "hamming": 2
+      },
+      {
+        "a": "img_0_1611_jpg.rf.cd800b719652b2fc1852168c5d7553bb.jpg",
+        "b": "87_jpg.rf.044554a0bb5839bc560ae14f77eb9068.jpg",
+        "hamming": 2
+      },
+      {
+        "a": "img_0_1611_jpg.rf.cd800b719652b2fc1852168c5d7553bb.jpg",
+        "b": "87_jpg.rf.128b9a814be75d068f9d5c0609d28123.jpg",
+        "hamming": 4
+      },
+      {
+        "a": "img_0_1623_jpg.rf.f1cfee3dcca306c9eb42e0d0e011ba53.jpg",
+        "b": "89_jpg.rf.b05bd540516fc3440061b7b108b0bebf.jpg",
+        "hamming": 2
+      },
+      {
+        "a": "img_0_1623_jpg.rf.f1cfee3dcca306c9eb42e0d0e011ba53.jpg",
+        "b": "89_jpg.rf.659c1025c9d501f54d5199a5f9543d95.jpg",
+        "hamming": 2
+      },
+      {
+        "a": "img_0_1623_jpg.rf.f1cfee3dcca306c9eb42e0d0e011ba53.jpg",
+        "b": "89_jpg.rf.83dc006aceafb7b8bf481b6a2bf82d04.jpg",
+        "hamming": 4
+      },
+      {
+        "a": "img_0_1656_jpg.rf.36370f6ef19233f18b8c3d4e37d57329.jpg",
+        "b": "92_jpg.rf.3fb9325c0151ddfd2a016067a2fc867c.jpg",
+        "hamming": 4
+      },
+      {
+        "a": "img_0_1656_jpg.rf.36370f6ef19233f18b8c3d4e37d57329.jpg",
+        "b": "92_jpg.rf.3a6698f05c03f6d65d413a6c5754379c.jpg",
+        "hamming": 4
+      },
+      {
+        "a": "img_0_1656_jpg.rf.36370f6ef19233f18b8c3d4e37d57329.jpg",
+        "b": "92_jpg.rf.0d8ef7816225f75653274ea90e5e7b3c.jpg",
+        "hamming": 4
+      },
+      {
+        "a": "img_0_1656_jpg.rf.413942190906a3354708ff4f4d8910e6.jpg",
+        "b": "92_jpg.rf.3fb9325c0151ddfd2a016067a2fc867c.jpg",
+        "hamming": 2
+      },
+      {
+        "a": "img_0_1656_jpg.rf.413942190906a3354708ff4f4d8910e6.jpg",
+        "b": "92_jpg.rf.3a6698f05c03f6d65d413a6c5754379c.jpg",
+        "hamming": 2
+      },
+      {
+        "a": "img_0_1656_jpg.rf.413942190906a3354708ff4f4d8910e6.jpg",
+        "b": "92_jpg.rf.0d8ef7816225f75653274ea90e5e7b3c.jpg",
+        "hamming": 2
+      },
+      {
+        "a": "img_0_1656_jpg.rf.669384644a0efe1bae2e713c785d9abd.jpg",
+        "b": "92_jpg.rf.3a6698f05c03f6d65d413a6c5754379c.jpg",
+        "hamming": 4
+      }
+    ]
+  },
+  "researchworks__vs__VanessaS": {
+    "n_a_matched": 2,
+    "n_b_matched": 2,
+    "pct_a_matched": 0.04,
+    "pct_b_matched": 0.15,
+    "sample_pairs": [
+      {
+        "a": "img_0_2327_jpg.rf.7f22dbcc9d0e551512f9579af14e411b.jpg",
+        "b": "img_0_745_jpg.rf.e4b99190d0ae8dd85b9cd56f8c6069a5.jpg",
+        "hamming": 2
+      },
+      {
+        "a": "img_0_4961_jpg.rf.d87ff88ecb28ed740047287e1f866d21.jpg",
+        "b": "img_0_3484_jpg.rf.303d4664a3f0e495ab18b79d1aaf5784.jpg",
+        "hamming": 4
+      }
+    ]
+  },
+  "researchworks__vs__impro_yvqsf": {
+    "n_a_matched": 55,
+    "n_b_matched": 54,
+    "pct_a_matched": 1.01,
+    "pct_b_matched": 17.88,
+    "sample_pairs": [
+      {
+        "a": "img_0_1182_jpg.rf.6e5e1d8edb560a3163e03e1c687d6584.jpg",
+        "b": "img_0_1182_jpg.rf.b946640e53efbcb8dba188974d5b1bc7.jpg",
+        "hamming": 2
+      },
+      {
+        "a": "img_0_1234_jpg.rf.cb8d743dce6241b6b94afda37b068af9.jpg",
+        "b": "img_0_1234_jpg.rf.54dd936d8a030e84a94c9c550cd702eb.jpg",
+        "hamming": 0
+      },
+      {
+        "a": "img_0_1257_jpg.rf.9094ddd07836cec8b9200bfbbdd5e1ea.jpg",
+        "b": "img_0_1257_jpg.rf.f0d5c2d3742b091cdb7739385a9e0d01.jpg",
+        "hamming": 2
+      },
+      {
+        "a": "img_0_1287_jpg.rf.06481361ec35c10ae95923fc8dbef3b3.jpg",
+        "b": "img_0_1287_jpg.rf.dafe52f0b40fea2ec786289790f90221.jpg",
+        "hamming": 2
+      },
+      {
+        "a": "img_0_1287_jpg.rf.06481361ec35c10ae95923fc8dbef3b3.jpg",
+        "b": "img_0_8620_jpg.rf.23e67b30e7cdd1758503615c3e530d21.jpg",
+        "hamming": 4
+      },
+      {
+        "a": "img_0_372_jpg.rf.8bdbadf923724ee16ea82546b61d899e.jpg",
+        "b": "img_0_372_jpg.rf.4ce8ca80eeecb400931fef71d99495f9.jpg",
+        "hamming": 4
+      },
+      {
+        "a": "img_0_3965_jpg.rf.ebbdff645157d67888d9c659cd5cae74.jpg",
+        "b": "img_0_8394_jpg.rf.ef85b18d8a3b67161f6dee32017456a8.jpg",
+        "hamming": 2
+      },
+      {
+        "a": "img_0_475_jpg.rf.de37b89a010177d69db9108b2968e1fc.jpg",
+        "b": "img_0_475_jpg.rf.7f8accb3d20423a429c515ca6f8b79d8.jpg",
+        "hamming": 2
+      },
+      {
+        "a": "img_0_5209_jpg.rf.857f3e23fd7e10a4b4d53837164db294.jpg",
+        "b": "img_0_5209_jpg.rf.0d83d5c1ba1ca6d33329d3a589e54542.jpg",
+        "hamming": 2
+      },
+      {
+        "a": "img_0_5379_jpg.rf.c8bb6037fc1808ea8216d949b8dc63c5.jpg",
+        "b": "img_0_5379_jpg.rf.a664a45e3473a9e9f0c41c1c157e07ce.jpg",
+        "hamming": 2
+      },
+      {
+        "a": "img_0_5386_jpg.rf.e8ca79b7d593a0720acae98cb645ab86.jpg",
+        "b": "img_0_5386_jpg.rf.1390f788b606dfc012eaecf5cbc4cc94.jpg",
+        "hamming": 4
+      },
+      {
+        "a": "img_0_54_jpg.rf.fcfc82ce209803c44a2caa76321c7244.jpg",
+        "b": "testing5.rf.8b5d9edbd114434f80966b23cf165881.jpg",
+        "hamming": 4
+      },
+      {
+        "a": "img_0_5614_jpg.rf.a2d3744e8151e3a24a2fbff2d0b1f47a.jpg",
+        "b": "img_0_5290_jpg.rf.c5444d83613d48d5ef581347ecb54f14.jpg",
+        "hamming": 4
+      },
+      {
+        "a": "img_0_57_jpg.rf.0fe80530cf578524c46afcba71ad3e48.jpg",
+        "b": "testing9.rf.6287504298ae8f80fdf3c6a2d04d209a.jpg",
+        "hamming": 2
+      },
+      {
+        "a": "img_0_60_jpg.rf.80b999964307f574319c5f61dfe71bfd.jpg",
+        "b": "img_0_60_jpg.rf.7a38317906af16651146097f1f0fdbc9.jpg",
+        "hamming": 2
+      },
+      {
+        "a": "img_0_6536_jpg.rf.d25bf96817055a6e726e14222eed72f3.jpg",
+        "b": "img_0_9976_jpg.rf.8733d5ab07d6e42fb5aae06f0ba67ada.jpg",
+        "hamming": 4
+      },
+      {
+        "a": "img_0_712_jpg.rf.3b98d7236f152dc4649be24e818b2d48.jpg",
+        "b": "img_0_8718_jpg.rf.37ba19ce655f14bb74175bb8b183c8cc.jpg",
+        "hamming": 4
+      },
+      {
+        "a": "img_0_8032_jpg.rf.048fc2020f21886e6d0547f7db15c521.jpg",
+        "b": "img_0_8032_jpg.rf.0ba511d96b0bbad47ac020454bcf45b5.jpg",
+        "hamming": 2
+      },
+      {
+        "a": "img_0_8045_jpg.rf.77e7fc8abc76da330e14166f9dfbe8a8.jpg",
+        "b": "img_0_8045_jpg.rf.eb43da05cdf308622c0a7d4704a644c8.jpg",
+        "hamming": 4
+      },
+      {
+        "a": "img_0_8080_jpg.rf.0bb5b665268599b2ec594d433ab48404.jpg",
+        "b": "img_0_8080_jpg.rf.f2597170f23456882f5e62e01142bf2e.jpg",
+        "hamming": 4
+      }
+    ]
+  },
+  "Busakorn__vs__VanessaS": {
+    "n_a_matched": 0,
+    "n_b_matched": 0,
+    "pct_a_matched": 0.0,
+    "pct_b_matched": 0.0,
+    "sample_pairs": []
+  },
+  "Busakorn__vs__impro_yvqsf": {
+    "n_a_matched": 15,
+    "n_b_matched": 5,
+    "pct_a_matched": 1.57,
+    "pct_b_matched": 1.66,
+    "sample_pairs": [
+      {
+        "a": "718_jpg.rf.5627b56b61ace49513411bbcc277cf5e.jpg",
+        "b": "img_0_9094_jpg.rf.96eabf5ace1af49758ced11c26337736.jpg",
+        "hamming": 4
+      },
+      {
+        "a": "718_jpg.rf.cced8d8697258785ae8151702afb34df.jpg",
+        "b": "img_0_9094_jpg.rf.96eabf5ace1af49758ced11c26337736.jpg",
+        "hamming": 4
+      },
+      {
+        "a": "718_jpg.rf.db9f58f9128222112c45103694ffaae8.jpg",
+        "b": "img_0_9094_jpg.rf.96eabf5ace1af49758ced11c26337736.jpg",
+        "hamming": 4
+      },
+      {
+        "a": "723_jpg.rf.31663a3782399f1a28d4185f6178ddd9.jpg",
+        "b": "img_0_9143_jpg.rf.90fe780d6dbb386dd0e52006aea6772b.jpg",
+        "hamming": 4
+      },
+      {
+        "a": "723_jpg.rf.3c71474cd00a11c6753bf9bf093cb5ee.jpg",
+        "b": "img_0_9143_jpg.rf.90fe780d6dbb386dd0e52006aea6772b.jpg",
+        "hamming": 4
+      },
+      {
+        "a": "723_jpg.rf.7009a042965be004a0ab7b783c1188f8.jpg",
+        "b": "img_0_9143_jpg.rf.90fe780d6dbb386dd0e52006aea6772b.jpg",
+        "hamming": 4
+      },
+      {
+        "a": "758_jpg.rf.245b0ce8b5269ea16b23d7e59949365f.jpg",
+        "b": "img_0_9658_jpg.rf.b403004f8486061fab06812c66b31f23.jpg",
+        "hamming": 4
+      },
+      {
+        "a": "758_jpg.rf.6c411935215762dc14a32d3d6b433115.jpg",
+        "b": "img_0_9658_jpg.rf.b403004f8486061fab06812c66b31f23.jpg",
+        "hamming": 4
+      },
+      {
+        "a": "758_jpg.rf.c20122860df79e11584e7f0db1e27aa6.jpg",
+        "b": "img_0_9658_jpg.rf.b403004f8486061fab06812c66b31f23.jpg",
+        "hamming": 4
+      },
+      {
+        "a": "814_jpg.rf.46439934a9740582cf9b2f600537e316.jpg",
+        "b": "normal_31_jpg.rf.03f4b2e0150e91fc9e5e2fcd6a1d58f1.jpg",
+        "hamming": 4
+      },
+      {
+        "a": "814_jpg.rf.7f89138acfc9ce6d0a6440789a426011.jpg",
+        "b": "normal_31_jpg.rf.03f4b2e0150e91fc9e5e2fcd6a1d58f1.jpg",
+        "hamming": 4
+      },
+      {
+        "a": "814_jpg.rf.dec07ae674b7c95d68948e45bb987a50.jpg",
+        "b": "normal_31_jpg.rf.03f4b2e0150e91fc9e5e2fcd6a1d58f1.jpg",
+        "hamming": 4
+      },
+      {
+        "a": "825_jpg.rf.4773623aaadc6b6ffa910cce4d11a002.jpg",
+        "b": "normal_5_jpg.rf.76f0cf157f20ff8a08aa20a193a3e2dc.jpg",
+        "hamming": 4
+      },
+      {
+        "a": "825_jpg.rf.7230612fc8dafb1d9813b5284a094872.jpg",
+        "b": "normal_5_jpg.rf.76f0cf157f20ff8a08aa20a193a3e2dc.jpg",
+        "hamming": 4
+      },
+      {
+        "a": "825_jpg.rf.c29c4535d56ce7a06daafd9456774bc4.jpg",
+        "b": "normal_5_jpg.rf.76f0cf157f20ff8a08aa20a193a3e2dc.jpg",
+        "hamming": 4
+      }
+    ]
+  },
+  "VanessaS__vs__impro_yvqsf": {
+    "n_a_matched": 1,
+    "n_b_matched": 1,
+    "pct_a_matched": 0.07,
+    "pct_b_matched": 0.33,
+    "sample_pairs": [
+      {
+        "a": "img_0_5157_jpg.rf.cb4ddfaa98ec3478b19220b13e4721fb.jpg",
+        "b": "img_0_9089_jpg.rf.cb318d2c05d42d70f3ea34bca9d8809f.jpg",
+        "hamming": 4
+      }
+    ]
+  },
+  "Anagha_Choudhari__vs__Shweta_2000": {
+    "n_a_matched": 3845,
+    "n_b_matched": 1933,
+    "pct_a_matched": 99.97,
+    "pct_b_matched": 97.28,
+    "sample_pairs": [
+      {
+        "a": "img1.jpg",
+        "b": "img1.jpg",
+        "hamming": 0
+      },
+      {
+        "a": "img1.jpg",
+        "b": "img6.jpg",
+        "hamming": 0
+      },
+      {
+        "a": "img10.jpg",
+        "b": "img10.jpg",
+        "hamming": 0
+      },
+      {
+        "a": "img10.jpg",
+        "b": "img3.jpg",
+        "hamming": 0
+      },
+      {
+        "a": "img10.jpg",
+        "b": "img7.jpg",
+        "hamming": 0
+      },
+      {
+        "a": "img2.jpg",
+        "b": "img4.jpg",
+        "hamming": 0
+      },
+      {
+        "a": "img2.jpg",
+        "b": "img8.jpg",
+        "hamming": 0
+      },
+      {
+        "a": "img2.jpg",
+        "b": "img2.jpg",
+        "hamming": 0
+      },
+      {
+        "a": "img3.jpg",
+        "b": "img10.jpg",
+        "hamming": 0
+      },
+      {
+        "a": "img3.jpg",
+        "b": "img3.jpg",
+        "hamming": 0
+      },
+      {
+        "a": "img3.jpg",
+        "b": "img7.jpg",
+        "hamming": 0
+      },
+      {
+        "a": "img4.jpg",
+        "b": "img4.jpg",
+        "hamming": 0
+      },
+      {
+        "a": "img4.jpg",
+        "b": "img8.jpg",
+        "hamming": 0
+      },
+      {
+        "a": "img4.jpg",
+        "b": "img2.jpg",
+        "hamming": 0
+      },
+      {
+        "a": "img5.jpg",
+        "b": "img5.jpg",
+        "hamming": 0
+      },
+      {
+        "a": "img6.jpg",
+        "b": "img1.jpg",
+        "hamming": 0
+      },
+      {
+        "a": "img6.jpg",
+        "b": "img6.jpg",
+        "hamming": 0
+      },
+      {
+        "a": "img7.jpg",
+        "b": "img10.jpg",
+        "hamming": 0
+      },
+      {
+        "a": "img7.jpg",
+        "b": "img3.jpg",
+        "hamming": 0
+      },
+      {
+        "a": "img7.jpg",
+        "b": "img7.jpg",
+        "hamming": 0
+      }
+    ]
+  },
+  "Anagha_Choudhari__vs__Borna": {
+    "n_a_matched": 0,
+    "n_b_matched": 0,
+    "pct_a_matched": 0.0,
+    "pct_b_matched": 0.0,
+    "sample_pairs": []
+  },
+  "Shweta_2000__vs__Borna": {
+    "n_a_matched": 0,
+    "n_b_matched": 0,
+    "pct_a_matched": 0.0,
+    "pct_b_matched": 0.0,
+    "sample_pairs": []
+  }
+}

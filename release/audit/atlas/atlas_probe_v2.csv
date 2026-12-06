@@ -1,0 +1,14 @@
+dataset,n_rows,n_cols,target,binary,max_single_feature_auroc,max_single_feature_name
+Samiksha_Dalvi,1000,5,PCOS_Diagnosis,True,0.7934,Menstrual_Irregularity
+Ankush_Panday,120000,16,Diagnosis,True,,
+Mendiola_Sy,468,51,PCOS_Diagnosis,True,0.5693,Waist_Hip_Ratio
+Kottarathil,541,44,PCOS (Y/N),True,0.8852,Follicle No. (R)
+hasaanrana,173,35,PCOS,False,,
+Sahil_Koli,465,15,Have you been diagnosed with PCOS/PCOD?,True,0.7704,Are your periods regular ?
+Saba_Zafar,320,23,Phenotype,True,1.0, ID
+Chaabouni,88,20,SOPK,True,0.931,E2
+MD_Abdul_Kaium,684,32,PCOS,True,0.7814,BMI(kg/m*m)
+Shaurya_Srivastava,2000,18,PCOS,True,,
+Puspita,2000,13,pcos_diagnosed,True,0.6491,bmi
+Lucas_Souza_Soares,3000,5,PCOS_Diagnosis,True,1.0,Antral_Follicle_Count
+Talukder,212,49,pcos_diagnosis_cat,True,0.9049,polycystic_ovaries

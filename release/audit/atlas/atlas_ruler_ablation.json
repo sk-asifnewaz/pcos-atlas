@@ -1,0 +1,26 @@
+{
+  "dataset": "ibadeus",
+  "n_images_balanced": 3000,
+  "grid": "64x64",
+  "share_of_squared_mean_difference_in_border_ring": 0.9486,
+  "border_ring_definition": "outer 20% margin on each side",
+  "ablation": {
+    "full": {
+      "auroc": 0.9924,
+      "sd": 0.0024
+    },
+    "border_masked": {
+      "auroc": 0.9696,
+      "sd": 0.0083
+    },
+    "centre_masked": {
+      "auroc": 0.9898,
+      "sd": 0.0023
+    },
+    "summary_stats": {
+      "auroc": 0.9782,
+      "sd": 0.0013,
+      "note": "mean, std, corner_mean, corner_minus_center"
+    }
+  }
+}
