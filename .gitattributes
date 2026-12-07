@@ -1,0 +1,2 @@
+# Preserve exact bytes; release checksums are SHA-256 over the committed files.
+* -text

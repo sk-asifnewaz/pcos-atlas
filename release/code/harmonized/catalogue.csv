@@ -1,4 +1,4 @@
-﻿"modality","dataset","n_rows","target","fine_verdict","paper_group","verdict_reason","decision","decision_reason","licence","licence_tier","release_channel","redistributable"
+"modality","dataset","n_rows","target","fine_verdict","paper_group","verdict_reason","decision","decision_reason","licence","licence_tier","release_channel","redistributable"
 "tabular","Samiksha_Dalvi","1000","PCOS_Diagnosis","nonlinear_synthetic","label_derived_or_synthetic","AUROC 0.996 but every feature has lift 0.0 — AND-rule signature","excluded","R3 nonlinear synthetic (AND-rule signature)","","unknown_do_not_redistribute","fetch_only","0"
 "tabular","Ankush_Panday","120000","Diagnosis","low_signal","low_signal_or_corrupted","AUROC 0.499 — features and label uncorrelated","excluded","R1 label uncorrelated with features (AUROC 0.50)","","unknown_do_not_redistribute","fetch_only","0"
 "tabular","Michael_Mendiola_Sy","468","PCOS_Diagnosis","low_signal_corrupted","low_signal_or_corrupted","AUROC 0.498; 16 of 52 columns contain physiologically impossible negative values","excluded","R4 16 of 52 columns carry impossible negative values","","unknown_do_not_redistribute","fetch_only","0"

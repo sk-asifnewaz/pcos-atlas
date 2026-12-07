@@ -1,4 +1,4 @@
-﻿"dataset","licence","source_url","cluster_id","representative_path","split","label","n_files_in_cluster","phash"
+"dataset","licence","source_url","cluster_id","representative_path","split","label","n_files_in_cluster","phash"
 "Borna","CC BY 4.0 License.","https://github.com/HananSaadat/ovarian_ultrasound_dataset","Borna-000001","ovarian_ultrasound_dataset\Normal\Normal_24.jpg",,"Normal","1","9c4a61b1b265cdda"
 "Borna","CC BY 4.0 License.","https://github.com/HananSaadat/ovarian_ultrasound_dataset","Borna-000002","ovarian_ultrasound_dataset\Normal\Normal_3.jpg",,"Normal","1","81c36b1b1b5b9273"
 "Borna","CC BY 4.0 License.","https://github.com/HananSaadat/ovarian_ultrasound_dataset","Borna-000003","ovarian_ultrasound_dataset\Dominant_Follicle\Dominant_Follicle_35.jpg",,"Dominant_Follicle","1","de96c0656d793868"
