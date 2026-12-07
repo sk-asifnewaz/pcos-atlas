@@ -6,7 +6,7 @@
     ],
     "n_images": 9996,
     "n_images_with_patient_key": 9996,
-    "pct_images_with_patient_key": 100.0,
+    "pct_images_with_patient_key": 100,
     "n_distinct_image_patients": 3110,
     "images_per_patient": {
       "min": 1,
@@ -39,14 +39,14 @@
   "check3_duplicates": {
     "status": "FAIL_DUPLICATES",
     "notes": [
-      "94.74% of images are near-duplicates of another image."
+      "95.27% of images are exact dihedral duplicates; 95.78% are near-duplicates at Hamming <= 5."
     ],
     "n_images_hashed": 9996,
     "n_corrupt": 0,
     "n_near_dup_groups": 435,
-    "n_within_dup_excess": 9470,
-    "pct_within_dup": 94.74,
-    "n_unique_after_dedup": 526,
+    "n_within_dup_excess": 9523,
+    "pct_within_dup": 95.27,
+    "n_unique_after_dedup": 473,
     "sample_groups": [
       [
         "healthy_0001.jpg",
@@ -118,7 +118,12 @@
         "healthy_0390.jpg",
         "healthy_0498.jpg"
       ]
-    ]
+    ],
+    "n_near_dup_groups_exact": 473,
+    "n_unique_after_dedup_permissive": 422,
+    "n_within_dup_excess_permissive": 9574,
+    "pct_within_dup_permissive": 95.78,
+    "n_near_dup_groups_permissive": 435
   },
   "check3_split_leakage": {
     "status": "NOT_APPLICABLE",
@@ -175,7 +180,7 @@
     "dominant_resolution_pct": 55.36,
     "n_distinct_jpeg_quant_tables": 3,
     "dominant_quant_table_pct": 184466.67,
-    "sequential_filename_fraction": 100.0,
+    "sequential_filename_fraction": 100,
     "filename_numbering": {
       "min": 1,
       "max": 3110,

@@ -38,6 +38,29 @@ Download the collection from `source_url`, then match each representative path a
 its pHash. For detection sets, pair images with the original YOLO annotation files; the
 YOLO class IDs are object classes (follicle, ovary), not PCOS status.
 
+## Loader
+
+The release includes a loader/verifier:
+
+```bash
+python ../code/load_image_manifest.py \
+  --root "/path/to/Image Datasets" \
+  --verify-phash
+```
+
+`--root` must contain the five dataset folders named in `load_image_manifest.py`.
+The loader reports clusters, represented files, missing representatives and pHash
+mismatches; it exits non-zero if anything is missing or mismatched. Use
+`--dataset Borna` to check one collection.
+
+## Exact vs permissive counts
+
+The manifest uses **exact** dihedral matching (Hamming distance 0). Its cluster counts are:
+Borna 296, researchworks 5,383, Busakorn 457, VanessaS 1,253, impro_yvqsf 292; total
+**7,681 clusters representing 8,357 files**. The atlas's `n_unique_after_dedup` column uses
+the permissive Hamming ≤ 5 count for some collections (e.g. Borna 295), so the two counts
+are not expected to be identical. The manifest is the exact-count reconstruction.
+
 Image bytes are not redistributed because the source archives are large and the
 licences' attribution/ShareAlike terms are best satisfied by pointing to the original
 hosts. The manifests are metadata and do not alter the source licences.

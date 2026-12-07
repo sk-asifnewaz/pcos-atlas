@@ -46,5 +46,5 @@ the dataset; it would invite the objection that the image half is decorative.
 |---|---:|---:|---|
 | Busakorn | 954 | 411 | CC BY 4.0 |
 | VanessaS | 1363 | 1181 | Public Domain |
-| impro_yvqsf | 302 | 297 | CC BY 4.0 |
+| impro_yvqsf | 302 | 282 | CC BY 4.0 |
 | researchworks | 5437 | 5256 | CC BY 4.0 |

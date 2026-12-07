@@ -1,5 +1,8 @@
 # PCOS-ATLAS data release
 
+**Version 1.2.1** corrects the image-manifest representative paths and labels and adds the
+image-manifest loader/verifier; the audit results are unchanged from v1.2.0.
+
 This folder contains the source data that the licences permit us to redistribute, plus
 deduplicated image manifests for the permitted image collections. It accompanies the
 manuscript's 4-collection / 1,267-record binary core and the audit chain
@@ -63,7 +66,8 @@ multimodal gate report and the plausibility/distance outputs.
 ## Code
 
 `code/` contains the audit pipeline (`Step_*.py`), the figure-generation script
-(`figures/make_figures.py`), and the harmonised build (`harmonized/*.py`), together with
+(`figures/make_figures.py`), the image-manifest loader/verifier
+(`load_image_manifest.py`), and the harmonised build (`harmonized/*.py`), together with
 `BUILD_REPORT.md`, `catalogue.csv`, `duplicate_registry.csv`, `licence_manifest.csv`,
 `splits_loco.csv`, `baseline_loco_results.csv`, `CITATION.cff`, and `.zenodo.json`.
 `fetch.py` verifies the original sources against the recorded SHA-256; `build_harmonized.py`

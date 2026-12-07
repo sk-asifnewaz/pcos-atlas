@@ -13,13 +13,15 @@ abstract: >-
   collections whose licences permit it: row-level tables for Kottarathil (CC BY-NC-SA 4.0),
   Chaabouni (CC BY 4.0), Gawron (CC0 1.0), Sahil Koli (CC0), and Kurdistan (CC BY 4.0);
   deduplicated image manifests for Borna, researchworks, Busakorn, VanessaS, and
-  impro_yvqsf. hasaanrana (licence unspecified) is loader-only. The release also contains
+  impro_yvqsf. hasaanrana (licence unspecified) is loader-only. Version 1.2.1 corrects
+  the image-manifest representative paths and labels and adds the image-manifest
+  loader/verifier; the audit results are unchanged from v1.2.0. The release also contains
   the harmonisation code, source manifest with SHA-256 hashes, the exclusion catalogue,
   the duplicate registry, the split definitions, the baseline, TableS1, the audit tables,
   and the audit and figure-generation scripts.
 type: software
-version: 1.2.0
-date-released: 2026-12-06
+version: 1.2.1
+date-released: 2026-12-07
 license: CC-BY-NC-SA-4.0
 identifiers:
   - type: doi

@@ -7,5 +7,5 @@ Shweta_2000,classification_no_splits,1987,0,1,default,1755,232,11.68,0,0,0.0,,,,
 researchworks,detection,5437,0,3,test;train;valid,5256,181,3.33,187,330,6.07,,,,5437.0,5437.0,0.0,0.0,0;1
 Busakorn,detection,954,0,3,test;train;valid,411,543,56.92,15,17,1.78,,,,954.0,1104.0,0.0,0.0,0;1
 VanessaS,detection,1363,0,3,test;train;valid,1181,182,13.35,1088,450,33.02,,,,1363.0,1363.0,0.0,0.0,0;1
-impro_yvqsf,detection,302,0,3,test;train;valid,297,5,1.66,9,16,5.3,,,,302.0,1715.0,1183.0,0.0,0;1
+impro_yvqsf,detection,302,0,3,test;train;valid,282,20,6.62,9,16,5.3,,,,302.0,1715.0,1183.0,0.0,0;1
 Borna,classification_no_splits,301,0,1,default,295,6,1.99,0,0,0.0,,,,,,,,
