@@ -4,7 +4,7 @@ Built from 33 catalogue entries.
 
 ## What survives
 
-- **4 collections** pass all six inclusion rules.
+- **3 collections** pass all six inclusion rules; `hasaanrana` is retained under an explicit licence limitation (no terms stated, rows not redistributed).
 - **1267 patient records**, of which **1266** carry a usable binary label (362 positive, 28.6%).
 
 ### Release tiers

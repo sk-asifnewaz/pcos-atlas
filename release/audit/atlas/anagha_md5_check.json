@@ -1,0 +1,13 @@
+﻿{
+    "checked_on":  "2026-12-13",
+    "dataset":  "Anagha_Choudhari",
+    "train_files":  1924,
+    "test_files":  1932,
+    "train_unique_md5":  1921,
+    "test_unique_md5":  1921,
+    "test_unique_md5_in_train":  1920,
+    "test_files_with_train_md5":  1922,
+    "zero_byte_train":  0,
+    "zero_byte_test":  10,
+    "script":  "PowerShell Get-FileHash MD5 over .jpg/.jpeg/.png under train/ and test/"
+}

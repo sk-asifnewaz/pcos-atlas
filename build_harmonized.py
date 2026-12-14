@@ -811,6 +811,7 @@ full = core_recs[core_recs["licence_tier"].isin(
     ["permissive", "noncommercial_sharealike", "noncommercial"])]
 n_full = len(full)
 n_full_pos = int((full["label_pcos"] == 1).sum())
+n_rule_compliant = int(full["collection"].nunique())
 
 lines = [
     "# PCOS-ATLAS build report",
@@ -819,7 +820,9 @@ lines = [
     "",
     "## What survives",
     "",
-    f"- **{n_core} collections** pass all six inclusion rules.",
+    f"- **{n_rule_compliant} collections** pass all six inclusion rules; "
+    "`hasaanrana` is retained under an explicit licence limitation "
+    "(no terms stated, rows not redistributed).",
     f"- **{n_rec} patient records**, of which **{n_lab}** carry a usable binary label "
     f"({n_pos} positive, {n_pos / max(n_lab,1):.1%}).",
     "",

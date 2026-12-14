@@ -1,0 +1,10 @@
+﻿{
+    "dataset":  "PCOS_ULTRASOUNG subset b",
+    "n":  5667,
+    "positive":  2239,
+    "negative":  3428,
+    "proxy_column":  "Hyperandrogenism_Proxy_Label",
+    "target":  "PCOS (Y/N)",
+    "auroc":  0.7802,
+    "source":  "D:\\Ongoing Research Works\\PCOS Journal [Ready]\\Paper-1\\Works\\Multimodal\\dataset\\1.PCOS_ULTRASOUNG_IMAGE_AND_CLINICAL_FEATURE_DATASET by unknown author\\data_set_b\\data_set_b\\clinical_data_b_ (2).csv"
+}

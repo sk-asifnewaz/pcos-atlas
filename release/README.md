@@ -1,7 +1,8 @@
 # PCOS-ATLAS data release
 
-**Version 1.2.1** corrects the image-manifest representative paths and labels and adds the
-image-manifest loader/verifier; the audit results are unchanged from v1.2.0.
+**Version 1.2.2** adds four verification outputs used in the manuscript revision (Anagha
+MD5 recount, Gawron tuple recount, taxonomy count check, multimodal proxy-label AUC); the
+audit results and released data are unchanged from v1.2.1.
 
 This folder contains the source data that the licences permit us to redistribute, plus
 deduplicated image manifests for the permitted image collections. It accompanies the
@@ -29,7 +30,7 @@ files in the cluster. Download the images from the `source_url` in
 
 ## Not released
 
-- `hasaanrana`: the deposit states no licence; only the loader and row hashes are provided.
+- `hasaanrana`: the deposit lists “Other (specified in description)” but states no licence terms; only the loader and row hashes are provided.
 - `Anagha_Choudhari`, `ibadeus`, `Shweta_2000`, `BORAN_TOKTAY`, `Indirani_A`, `PCOSGen`, and `MMOTU`: not released here (unknown licence, duplicates, or not PCOS).
 - `PCOS_ULTRASOUNG_IMAGE_AND_CLINICAL_FEATURE_DATASET`: licence unknown; not released.
 
@@ -61,7 +62,9 @@ URL for each file.
 `in_binary_core` flags. `audit/TableS1_summary.md` gives the chain and definitions.
 `audit/atlas/` contains the per-modality audit CSVs/JSONs and the per-file perceptual-hash
 caches (`cache_*.json`; eight dihedral pHashes per image). `audit/multimodal/` contains the
-multimodal gate report and the plausibility/distance outputs.
+multimodal gate report and the plausibility/distance outputs. The four revision checks are
+`audit/atlas/anagha_md5_check.json`, `audit/atlas/gawron_tuple_check.json`,
+`audit/atlas/taxonomy_check.json`, and `audit/multimodal/proxy_label_auc.json`.
 
 ## Code
 
@@ -78,6 +81,7 @@ figures.
 
 The per-file image record is a set of eight dihedral perceptual hashes per file
 (`audit/atlas/cache_*.json`); MD5 is recorded in `duplicate_registry.csv` for the
-byte-identity checks (notably `ibadeus` = `Indirani_A`). The source manifest records
-SHA-256 for every source used in the harmonised build.
+byte-identity checks (notably `ibadeus` = `Indirani_A`) and in
+`audit/atlas/anagha_md5_check.json` for the Anagha train/test recount. The source manifest
+records SHA-256 for every source used in the harmonised build.
 

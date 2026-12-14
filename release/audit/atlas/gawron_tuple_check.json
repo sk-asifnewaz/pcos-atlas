@@ -1,0 +1,59 @@
+{
+  "source": "D:/Ongoing Research Works/PCOS Journal [Ready]/Paper-1/Works/harmonized/sources/Gawron.xlsx",
+  "sheet": "Sheet1",
+  "patient_rows": 158,
+  "column_indices_1_based": {
+    "androgen": 52,
+    "hyperandrogenism": 50,
+    "hiperandrogenemia": 51,
+    "ovary": 56,
+    "pcom1": 18,
+    "pcom2": 53,
+    "pcosA": 2,
+    "pcosB": 3,
+    "pcosD": 4,
+    "hpod": 1
+  },
+  "three": {
+    "analysis": "three named columns (Androgen criteria, Ovary criterion, Policystic ovarian morphology)",
+    "n_rows": 158,
+    "n_distinct_tuples": 6,
+    "tuples": [
+      "0|0|0",
+      "0|1|0",
+      "0|1|1",
+      "1|0|0",
+      "1|1|0",
+      "1|1|1"
+    ],
+    "targets": {
+      "pcosA": "deterministic (purity 1.0000)",
+      "pcosB": "deterministic (purity 1.0000)",
+      "pcosD": "deterministic (purity 1.0000)",
+      "hpod": "deterministic (purity 1.0000)"
+    }
+  },
+  "six": {
+    "analysis": "full six-column criterion set",
+    "n_rows": 158,
+    "n_distinct_tuples": 10,
+    "tuples": [
+      "0|0|0|0|0|0",
+      "0|0|0|1|0|0",
+      "0|0|0|1|1|1",
+      "1|0|1|0|0|0",
+      "1|0|1|1|0|0",
+      "1|0|1|1|1|1",
+      "1|1|0|0|0|0",
+      "1|1|0|1|1|1",
+      "1|1|1|0|0|0",
+      "1|1|1|1|1|1"
+    ],
+    "targets": {
+      "pcosA": "deterministic (purity 1.0000)",
+      "pcosB": "deterministic (purity 1.0000)",
+      "pcosD": "deterministic (purity 1.0000)",
+      "hpod": "deterministic (purity 1.0000)"
+    }
+  }
+}
